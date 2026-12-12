@@ -1115,6 +1115,7 @@ https://systems-analysis.info/eng/AIME
 https://systems-analysis.info/eng/AI_Agent
 https://systems-analysis.info/eng/ARC-AGI-2
 https://systems-analysis.info/eng/ARC-AGI-3
+https://systems-analysis.info/eng/Abduction
 https://systems-analysis.info/eng/Activity
 https://systems-analysis.info/eng/AgentHarm
 https://systems-analysis.info/eng/Agentic_Workflows
@@ -1124,6 +1125,7 @@ https://systems-analysis.info/eng/Analytic_Hierarchy_Process_(AHP)
 https://systems-analysis.info/eng/Answer
 https://systems-analysis.info/eng/Anthropic%27s_large_language_models
 https://systems-analysis.info/eng/Arena-Hard
+https://systems-analysis.info/eng/Argument
 https://systems-analysis.info/eng/Artificial_Analysis_Intelligence_Index
 https://systems-analysis.info/eng/Assertion
 https://systems-analysis.info/eng/AutoGPT
@@ -1146,6 +1148,7 @@ https://systems-analysis.info/eng/Black_box
 https://systems-analysis.info/eng/Branch_and_bound
 https://systems-analysis.info/eng/BrowseComp
 https://systems-analysis.info/eng/CWE-bench
+https://systems-analysis.info/eng/Category
 https://systems-analysis.info/eng/Category:AI_Agents
 https://systems-analysis.info/eng/Category:Analysis_methods
 https://systems-analysis.info/eng/Category:Anthropic
@@ -1166,6 +1169,7 @@ https://systems-analysis.info/eng/Category:LLM_evaluation
 https://systems-analysis.info/eng/Category:LLM_families
 https://systems-analysis.info/eng/Category:Large_language_models
 https://systems-analysis.info/eng/Category:Literature
+https://systems-analysis.info/eng/Category:Logical_Forms_and_Reasoning
 https://systems-analysis.info/eng/Category:Machine_learning
 https://systems-analysis.info/eng/Category:Management
 https://systems-analysis.info/eng/Category:Marketing
@@ -1205,6 +1209,7 @@ https://systems-analysis.info/eng/CharXiv
 https://systems-analysis.info/eng/ChemBench
 https://systems-analysis.info/eng/Chinchilla_(language_model)
 https://systems-analysis.info/eng/Choice_(decision-making)
+https://systems-analysis.info/eng/Class
 https://systems-analysis.info/eng/Classical_methodologies_of_systems_analysis
 https://systems-analysis.info/eng/Classification_of_system_modeling_methods
 https://systems-analysis.info/eng/Classification_of_systems
@@ -1218,6 +1223,7 @@ https://systems-analysis.info/eng/Compositionality
 https://systems-analysis.info/eng/Concept
 https://systems-analysis.info/eng/Concept_of_a_system
 https://systems-analysis.info/eng/Conceptual_foundations_of_systems
+https://systems-analysis.info/eng/Conclusion
 https://systems-analysis.info/eng/Connections_in_systems
 https://systems-analysis.info/eng/Constitutional_AI
 https://systems-analysis.info/eng/Constraints
@@ -1248,9 +1254,12 @@ https://systems-analysis.info/eng/Decision_tree
 https://systems-analysis.info/eng/Decoder-only_models_(architecture)
 https://systems-analysis.info/eng/Decoder_(Transformer)
 https://systems-analysis.info/eng/Decomposition
+https://systems-analysis.info/eng/Deduction
 https://systems-analysis.info/eng/DeepSeek
+https://systems-analysis.info/eng/Definition
 https://systems-analysis.info/eng/Definitions_of_a_system
 https://systems-analysis.info/eng/Delphi_method
+https://systems-analysis.info/eng/Derivation
 https://systems-analysis.info/eng/Direct_Preference_Optimization_(DPO)
 https://systems-analysis.info/eng/Dynamic_programming
 https://systems-analysis.info/eng/Dynamic_properties
@@ -1264,6 +1273,7 @@ https://systems-analysis.info/eng/Encoder_(Transformer)
 https://systems-analysis.info/eng/Equifinality
 https://systems-analysis.info/eng/Evaluation_of_alternatives
 https://systems-analysis.info/eng/Explainable_AI
+https://systems-analysis.info/eng/Extension
 https://systems-analysis.info/eng/FLORES-200
 https://systems-analysis.info/eng/Falcon_(language_model_family)
 https://systems-analysis.info/eng/Feasible_region
@@ -1320,11 +1330,15 @@ https://systems-analysis.info/eng/IFBench
 https://systems-analysis.info/eng/IFEval_Benchmark
 https://systems-analysis.info/eng/Ideal_and_material_models
 https://systems-analysis.info/eng/In-Context_Learning
+https://systems-analysis.info/eng/Induction
+https://systems-analysis.info/eng/Inference
 https://systems-analysis.info/eng/Inputs_and_outputs_(systems_theory)
 https://systems-analysis.info/eng/Integer_programming
+https://systems-analysis.info/eng/Intension
 https://systems-analysis.info/eng/Jailbreaks_(LLM)
 https://systems-analysis.info/eng/Jais_(language_model)
 https://systems-analysis.info/eng/Jamba_(language_model)
+https://systems-analysis.info/eng/Judgment
 https://systems-analysis.info/eng/Kimi_(Moonshot_AI)
 https://systems-analysis.info/eng/LLM-as-a-Judge
 https://systems-analysis.info/eng/LLM_benchmarks
@@ -1352,6 +1366,7 @@ https://systems-analysis.info/eng/Linguistic_expression
 https://systems-analysis.info/eng/Literature_index
 https://systems-analysis.info/eng/LiveBench
 https://systems-analysis.info/eng/LiveCodeBench
+https://systems-analysis.info/eng/Logical_Consequence
 https://systems-analysis.info/eng/LongBench
 https://systems-analysis.info/eng/Low-Rank_Adaptation_(LoRA)
 https://systems-analysis.info/eng/MAI_(Microsoft)
@@ -1412,6 +1427,7 @@ https://systems-analysis.info/eng/Nemotron_(NVIDIA)
 https://systems-analysis.info/eng/Network_model_(operations_research)
 https://systems-analysis.info/eng/Neural_text_degeneration
 https://systems-analysis.info/eng/Nonlinear_programming
+https://systems-analysis.info/eng/Norm
 https://systems-analysis.info/eng/Nova_(Amazon)
 https://systems-analysis.info/eng/OSWorld
 https://systems-analysis.info/eng/Objective_and_subjective_in_systems_analysis
@@ -1448,11 +1464,13 @@ https://systems-analysis.info/eng/Perplexity_AI
 https://systems-analysis.info/eng/Phi_(Microsoft)
 https://systems-analysis.info/eng/Planning
 https://systems-analysis.info/eng/Pre-training_of_large_language_models
+https://systems-analysis.info/eng/Predicate
 https://systems-analysis.info/eng/Preferences
+https://systems-analysis.info/eng/Premise
 https://systems-analysis.info/eng/Probability_theory
 https://systems-analysis.info/eng/Problem
 https://systems-analysis.info/eng/Problem_in_the_context_of_systems_analysis
-https://systems-analysis.info/eng/Process
+https://systems-analysis.info/eng/Process_(systems_analysis)
 https://systems-analysis.info/eng/Program_of_Thoughts_Prompting
 https://systems-analysis.info/eng/Project_management
 https://systems-analysis.info/eng/Project_management_standards
@@ -1463,7 +1481,9 @@ https://systems-analysis.info/eng/Prompt_and_context
 https://systems-analysis.info/eng/Prompt_compression
 https://systems-analysis.info/eng/Prompt_engineering
 https://systems-analysis.info/eng/Prompt_engineering:_Section_catalog
+https://systems-analysis.info/eng/Proof
 https://systems-analysis.info/eng/Properties_of_systems
+https://systems-analysis.info/eng/Proposition
 https://systems-analysis.info/eng/Quality_standards
 https://systems-analysis.info/eng/Question
 https://systems-analysis.info/eng/Qwen_(Alibaba)
@@ -1473,6 +1493,7 @@ https://systems-analysis.info/eng/RULER
 https://systems-analysis.info/eng/Rational_choice_(decision_theory)
 https://systems-analysis.info/eng/ReAct_Prompting
 https://systems-analysis.info/eng/RealToxicityPrompts
+https://systems-analysis.info/eng/Reasoning
 https://systems-analysis.info/eng/Reference
 https://systems-analysis.info/eng/Regularities_of_systems
 https://systems-analysis.info/eng/Reinforcement_learning_from_human_feedback_(RLHF)
@@ -1493,6 +1514,8 @@ https://systems-analysis.info/eng/Seed_(ByteDance)
 https://systems-analysis.info/eng/Self-Refine_Prompting
 https://systems-analysis.info/eng/Self-consistency_prompting
 https://systems-analysis.info/eng/Self-organizing_systems
+https://systems-analysis.info/eng/Semantic_Primitives
+https://systems-analysis.info/eng/Semantic_Relation
 https://systems-analysis.info/eng/Semantic_relations
 https://systems-analysis.info/eng/Semantics
 https://systems-analysis.info/eng/Sense
@@ -1592,11 +1615,13 @@ https://systems-analysis.info/eng/Top-p_sampling
 https://systems-analysis.info/eng/Training_large_language_models
 https://systems-analysis.info/eng/Transformer_architecture
 https://systems-analysis.info/eng/Tree_of_Thoughts_(ToT)
+https://systems-analysis.info/eng/Truth
 https://systems-analysis.info/eng/TruthfulQA_Benchmark
 https://systems-analysis.info/eng/Uncertainty
 https://systems-analysis.info/eng/Uncertainty_in_a_system
 https://systems-analysis.info/eng/Utility_theory
 https://systems-analysis.info/eng/Utterance
+https://systems-analysis.info/eng/Validity
 https://systems-analysis.info/eng/Vector_database
 https://systems-analysis.info/eng/Vending-Bench
 https://systems-analysis.info/eng/Voting_(decision-making)
@@ -10539,6 +10564,7 @@ https://systems-analysis.info/wikidata/AIME
 https://systems-analysis.info/wikidata/AI_Agent
 https://systems-analysis.info/wikidata/ARC-AGI-2
 https://systems-analysis.info/wikidata/ARC-AGI-3
+https://systems-analysis.info/wikidata/Abduction
 https://systems-analysis.info/wikidata/Activity
 https://systems-analysis.info/wikidata/AgentHarm
 https://systems-analysis.info/wikidata/Agentic_Workflows
@@ -10548,6 +10574,7 @@ https://systems-analysis.info/wikidata/Analytic_Hierarchy_Process_(AHP)
 https://systems-analysis.info/wikidata/Answer
 https://systems-analysis.info/wikidata/Anthropic%27s_large_language_models
 https://systems-analysis.info/wikidata/Arena-Hard
+https://systems-analysis.info/wikidata/Argument
 https://systems-analysis.info/wikidata/Artificial_Analysis_Intelligence_Index
 https://systems-analysis.info/wikidata/Assertion
 https://systems-analysis.info/wikidata/AutoGPT
@@ -10570,6 +10597,7 @@ https://systems-analysis.info/wikidata/Black_box
 https://systems-analysis.info/wikidata/Branch_and_bound
 https://systems-analysis.info/wikidata/BrowseComp
 https://systems-analysis.info/wikidata/CWE-bench
+https://systems-analysis.info/wikidata/Category
 https://systems-analysis.info/wikidata/Category:AI_Agents
 https://systems-analysis.info/wikidata/Category:Analysis_methods
 https://systems-analysis.info/wikidata/Category:Anthropic
@@ -10590,6 +10618,7 @@ https://systems-analysis.info/wikidata/Category:LLM_evaluation
 https://systems-analysis.info/wikidata/Category:LLM_families
 https://systems-analysis.info/wikidata/Category:Large_language_models
 https://systems-analysis.info/wikidata/Category:Literature
+https://systems-analysis.info/wikidata/Category:Logical_Forms_and_Reasoning
 https://systems-analysis.info/wikidata/Category:Machine_learning
 https://systems-analysis.info/wikidata/Category:Management
 https://systems-analysis.info/wikidata/Category:Marketing
@@ -10629,6 +10658,7 @@ https://systems-analysis.info/wikidata/CharXiv
 https://systems-analysis.info/wikidata/ChemBench
 https://systems-analysis.info/wikidata/Chinchilla_(language_model)
 https://systems-analysis.info/wikidata/Choice_(decision-making)
+https://systems-analysis.info/wikidata/Class
 https://systems-analysis.info/wikidata/Classical_methodologies_of_systems_analysis
 https://systems-analysis.info/wikidata/Classification_of_system_modeling_methods
 https://systems-analysis.info/wikidata/Classification_of_systems
@@ -10642,6 +10672,7 @@ https://systems-analysis.info/wikidata/Compositionality
 https://systems-analysis.info/wikidata/Concept
 https://systems-analysis.info/wikidata/Concept_of_a_system
 https://systems-analysis.info/wikidata/Conceptual_foundations_of_systems
+https://systems-analysis.info/wikidata/Conclusion
 https://systems-analysis.info/wikidata/Connections_in_systems
 https://systems-analysis.info/wikidata/Constitutional_AI
 https://systems-analysis.info/wikidata/Constraints
@@ -10672,9 +10703,12 @@ https://systems-analysis.info/wikidata/Decision_tree
 https://systems-analysis.info/wikidata/Decoder-only_models_(architecture)
 https://systems-analysis.info/wikidata/Decoder_(Transformer)
 https://systems-analysis.info/wikidata/Decomposition
+https://systems-analysis.info/wikidata/Deduction
 https://systems-analysis.info/wikidata/DeepSeek
+https://systems-analysis.info/wikidata/Definition
 https://systems-analysis.info/wikidata/Definitions_of_a_system
 https://systems-analysis.info/wikidata/Delphi_method
+https://systems-analysis.info/wikidata/Derivation
 https://systems-analysis.info/wikidata/Direct_Preference_Optimization_(DPO)
 https://systems-analysis.info/wikidata/Dynamic_programming
 https://systems-analysis.info/wikidata/Dynamic_properties
@@ -10688,6 +10722,7 @@ https://systems-analysis.info/wikidata/Encoder_(Transformer)
 https://systems-analysis.info/wikidata/Equifinality
 https://systems-analysis.info/wikidata/Evaluation_of_alternatives
 https://systems-analysis.info/wikidata/Explainable_AI
+https://systems-analysis.info/wikidata/Extension
 https://systems-analysis.info/wikidata/FLORES-200
 https://systems-analysis.info/wikidata/Falcon_(language_model_family)
 https://systems-analysis.info/wikidata/Feasible_region
@@ -10744,11 +10779,15 @@ https://systems-analysis.info/wikidata/IFBench
 https://systems-analysis.info/wikidata/IFEval_Benchmark
 https://systems-analysis.info/wikidata/Ideal_and_material_models
 https://systems-analysis.info/wikidata/In-Context_Learning
+https://systems-analysis.info/wikidata/Induction
+https://systems-analysis.info/wikidata/Inference
 https://systems-analysis.info/wikidata/Inputs_and_outputs_(systems_theory)
 https://systems-analysis.info/wikidata/Integer_programming
+https://systems-analysis.info/wikidata/Intension
 https://systems-analysis.info/wikidata/Jailbreaks_(LLM)
 https://systems-analysis.info/wikidata/Jais_(language_model)
 https://systems-analysis.info/wikidata/Jamba_(language_model)
+https://systems-analysis.info/wikidata/Judgment
 https://systems-analysis.info/wikidata/Kimi_(Moonshot_AI)
 https://systems-analysis.info/wikidata/LLM-as-a-Judge
 https://systems-analysis.info/wikidata/LLM_benchmarks
@@ -10776,6 +10815,7 @@ https://systems-analysis.info/wikidata/Linguistic_expression
 https://systems-analysis.info/wikidata/Literature_index
 https://systems-analysis.info/wikidata/LiveBench
 https://systems-analysis.info/wikidata/LiveCodeBench
+https://systems-analysis.info/wikidata/Logical_Consequence
 https://systems-analysis.info/wikidata/LongBench
 https://systems-analysis.info/wikidata/Low-Rank_Adaptation_(LoRA)
 https://systems-analysis.info/wikidata/MAI_(Microsoft)
@@ -10836,6 +10876,7 @@ https://systems-analysis.info/wikidata/Nemotron_(NVIDIA)
 https://systems-analysis.info/wikidata/Network_model_(operations_research)
 https://systems-analysis.info/wikidata/Neural_text_degeneration
 https://systems-analysis.info/wikidata/Nonlinear_programming
+https://systems-analysis.info/wikidata/Norm
 https://systems-analysis.info/wikidata/Nova_(Amazon)
 https://systems-analysis.info/wikidata/OSWorld
 https://systems-analysis.info/wikidata/Objective_and_subjective_in_systems_analysis
@@ -10872,7 +10913,9 @@ https://systems-analysis.info/wikidata/Perplexity_AI
 https://systems-analysis.info/wikidata/Phi_(Microsoft)
 https://systems-analysis.info/wikidata/Planning
 https://systems-analysis.info/wikidata/Pre-training_of_large_language_models
+https://systems-analysis.info/wikidata/Predicate
 https://systems-analysis.info/wikidata/Preferences
+https://systems-analysis.info/wikidata/Premise
 https://systems-analysis.info/wikidata/Probability_theory
 https://systems-analysis.info/wikidata/Problem
 https://systems-analysis.info/wikidata/Problem_in_the_context_of_systems_analysis
@@ -10887,7 +10930,9 @@ https://systems-analysis.info/wikidata/Prompt_and_context
 https://systems-analysis.info/wikidata/Prompt_compression
 https://systems-analysis.info/wikidata/Prompt_engineering
 https://systems-analysis.info/wikidata/Prompt_engineering:_Section_catalog
+https://systems-analysis.info/wikidata/Proof
 https://systems-analysis.info/wikidata/Properties_of_systems
+https://systems-analysis.info/wikidata/Proposition
 https://systems-analysis.info/wikidata/Quality_standards
 https://systems-analysis.info/wikidata/Question
 https://systems-analysis.info/wikidata/Qwen_(Alibaba)
@@ -10897,6 +10942,7 @@ https://systems-analysis.info/wikidata/RULER
 https://systems-analysis.info/wikidata/Rational_choice_(decision_theory)
 https://systems-analysis.info/wikidata/ReAct_Prompting
 https://systems-analysis.info/wikidata/RealToxicityPrompts
+https://systems-analysis.info/wikidata/Reasoning
 https://systems-analysis.info/wikidata/Reference
 https://systems-analysis.info/wikidata/Regularities_of_systems
 https://systems-analysis.info/wikidata/Reinforcement_learning_from_human_feedback_(RLHF)
@@ -10917,6 +10963,8 @@ https://systems-analysis.info/wikidata/Seed_(ByteDance)
 https://systems-analysis.info/wikidata/Self-Refine_Prompting
 https://systems-analysis.info/wikidata/Self-consistency_prompting
 https://systems-analysis.info/wikidata/Self-organizing_systems
+https://systems-analysis.info/wikidata/Semantic_Primitives
+https://systems-analysis.info/wikidata/Semantic_Relation
 https://systems-analysis.info/wikidata/Semantic_relations
 https://systems-analysis.info/wikidata/Semantics
 https://systems-analysis.info/wikidata/Sense
@@ -11016,11 +11064,13 @@ https://systems-analysis.info/wikidata/Top-p_sampling
 https://systems-analysis.info/wikidata/Training_large_language_models
 https://systems-analysis.info/wikidata/Transformer_architecture
 https://systems-analysis.info/wikidata/Tree_of_Thoughts_(ToT)
+https://systems-analysis.info/wikidata/Truth
 https://systems-analysis.info/wikidata/TruthfulQA_Benchmark
 https://systems-analysis.info/wikidata/Uncertainty
 https://systems-analysis.info/wikidata/Uncertainty_in_a_system
 https://systems-analysis.info/wikidata/Utility_theory
 https://systems-analysis.info/wikidata/Utterance
+https://systems-analysis.info/wikidata/Validity
 https://systems-analysis.info/wikidata/Vector_database
 https://systems-analysis.info/wikidata/Vending-Bench
 https://systems-analysis.info/wikidata/Voting_(decision-making)
@@ -11900,6 +11950,7 @@ https://systems-analysis.info/md/eng/AIME.md
 https://systems-analysis.info/md/eng/AI_Agent.md
 https://systems-analysis.info/md/eng/ARC-AGI-2.md
 https://systems-analysis.info/md/eng/ARC-AGI-3.md
+https://systems-analysis.info/md/eng/Abduction.md
 https://systems-analysis.info/md/eng/Activity.md
 https://systems-analysis.info/md/eng/AgentHarm.md
 https://systems-analysis.info/md/eng/Agentic_Workflows.md
@@ -11909,6 +11960,7 @@ https://systems-analysis.info/md/eng/Analytic_Hierarchy_Process_(AHP).md
 https://systems-analysis.info/md/eng/Answer.md
 https://systems-analysis.info/md/eng/Anthropic%27s_large_language_models.md
 https://systems-analysis.info/md/eng/Arena-Hard.md
+https://systems-analysis.info/md/eng/Argument.md
 https://systems-analysis.info/md/eng/Artificial_Analysis_Intelligence_Index.md
 https://systems-analysis.info/md/eng/Assertion.md
 https://systems-analysis.info/md/eng/AutoGPT.md
@@ -11931,12 +11983,14 @@ https://systems-analysis.info/md/eng/Black_box.md
 https://systems-analysis.info/md/eng/Branch_and_bound.md
 https://systems-analysis.info/md/eng/BrowseComp.md
 https://systems-analysis.info/md/eng/CWE-bench.md
+https://systems-analysis.info/md/eng/Category.md
 https://systems-analysis.info/md/eng/Chain-of-Thought_Prompting.md
 https://systems-analysis.info/md/eng/Chain-of-Verification.md
 https://systems-analysis.info/md/eng/CharXiv.md
 https://systems-analysis.info/md/eng/ChemBench.md
 https://systems-analysis.info/md/eng/Chinchilla_(language_model).md
 https://systems-analysis.info/md/eng/Choice_(decision-making).md
+https://systems-analysis.info/md/eng/Class.md
 https://systems-analysis.info/md/eng/Classical_methodologies_of_systems_analysis.md
 https://systems-analysis.info/md/eng/Classification_of_system_modeling_methods.md
 https://systems-analysis.info/md/eng/Classification_of_systems.md
@@ -11950,6 +12004,7 @@ https://systems-analysis.info/md/eng/Compositionality.md
 https://systems-analysis.info/md/eng/Concept.md
 https://systems-analysis.info/md/eng/Concept_of_a_system.md
 https://systems-analysis.info/md/eng/Conceptual_foundations_of_systems.md
+https://systems-analysis.info/md/eng/Conclusion.md
 https://systems-analysis.info/md/eng/Connections_in_systems.md
 https://systems-analysis.info/md/eng/Constitutional_AI.md
 https://systems-analysis.info/md/eng/Constraints.md
@@ -11980,9 +12035,12 @@ https://systems-analysis.info/md/eng/Decision_tree.md
 https://systems-analysis.info/md/eng/Decoder-only_models_(architecture).md
 https://systems-analysis.info/md/eng/Decoder_(Transformer).md
 https://systems-analysis.info/md/eng/Decomposition.md
+https://systems-analysis.info/md/eng/Deduction.md
 https://systems-analysis.info/md/eng/DeepSeek.md
+https://systems-analysis.info/md/eng/Definition.md
 https://systems-analysis.info/md/eng/Definitions_of_a_system.md
 https://systems-analysis.info/md/eng/Delphi_method.md
+https://systems-analysis.info/md/eng/Derivation.md
 https://systems-analysis.info/md/eng/Direct_Preference_Optimization_(DPO).md
 https://systems-analysis.info/md/eng/Dynamic_programming.md
 https://systems-analysis.info/md/eng/Dynamic_properties.md
@@ -11996,6 +12054,7 @@ https://systems-analysis.info/md/eng/Encoder_(Transformer).md
 https://systems-analysis.info/md/eng/Equifinality.md
 https://systems-analysis.info/md/eng/Evaluation_of_alternatives.md
 https://systems-analysis.info/md/eng/Explainable_AI.md
+https://systems-analysis.info/md/eng/Extension.md
 https://systems-analysis.info/md/eng/FLORES-200.md
 https://systems-analysis.info/md/eng/Falcon_(language_model_family).md
 https://systems-analysis.info/md/eng/Feasible_region.md
@@ -12052,11 +12111,15 @@ https://systems-analysis.info/md/eng/IFBench.md
 https://systems-analysis.info/md/eng/IFEval_Benchmark.md
 https://systems-analysis.info/md/eng/Ideal_and_material_models.md
 https://systems-analysis.info/md/eng/In-Context_Learning.md
+https://systems-analysis.info/md/eng/Induction.md
+https://systems-analysis.info/md/eng/Inference.md
 https://systems-analysis.info/md/eng/Inputs_and_outputs_(systems_theory).md
 https://systems-analysis.info/md/eng/Integer_programming.md
+https://systems-analysis.info/md/eng/Intension.md
 https://systems-analysis.info/md/eng/Jailbreaks_(LLM).md
 https://systems-analysis.info/md/eng/Jais_(language_model).md
 https://systems-analysis.info/md/eng/Jamba_(language_model).md
+https://systems-analysis.info/md/eng/Judgment.md
 https://systems-analysis.info/md/eng/Kimi_(Moonshot_AI).md
 https://systems-analysis.info/md/eng/LLM-as-a-Judge.md
 https://systems-analysis.info/md/eng/LLM_benchmarks.md
@@ -12084,6 +12147,7 @@ https://systems-analysis.info/md/eng/Linguistic_expression.md
 https://systems-analysis.info/md/eng/Literature_index.md
 https://systems-analysis.info/md/eng/LiveBench.md
 https://systems-analysis.info/md/eng/LiveCodeBench.md
+https://systems-analysis.info/md/eng/Logical_Consequence.md
 https://systems-analysis.info/md/eng/LongBench.md
 https://systems-analysis.info/md/eng/Low-Rank_Adaptation_(LoRA).md
 https://systems-analysis.info/md/eng/MAI_(Microsoft).md
@@ -12144,6 +12208,7 @@ https://systems-analysis.info/md/eng/Nemotron_(NVIDIA).md
 https://systems-analysis.info/md/eng/Network_model_(operations_research).md
 https://systems-analysis.info/md/eng/Neural_text_degeneration.md
 https://systems-analysis.info/md/eng/Nonlinear_programming.md
+https://systems-analysis.info/md/eng/Norm.md
 https://systems-analysis.info/md/eng/Nova_(Amazon).md
 https://systems-analysis.info/md/eng/OSWorld.md
 https://systems-analysis.info/md/eng/Objective_and_subjective_in_systems_analysis.md
@@ -12180,11 +12245,13 @@ https://systems-analysis.info/md/eng/Perplexity_AI.md
 https://systems-analysis.info/md/eng/Phi_(Microsoft).md
 https://systems-analysis.info/md/eng/Planning.md
 https://systems-analysis.info/md/eng/Pre-training_of_large_language_models.md
+https://systems-analysis.info/md/eng/Predicate.md
 https://systems-analysis.info/md/eng/Preferences.md
+https://systems-analysis.info/md/eng/Premise.md
 https://systems-analysis.info/md/eng/Probability_theory.md
 https://systems-analysis.info/md/eng/Problem.md
 https://systems-analysis.info/md/eng/Problem_in_the_context_of_systems_analysis.md
-https://systems-analysis.info/md/eng/Process.md
+https://systems-analysis.info/md/eng/Process_(systems_analysis).md
 https://systems-analysis.info/md/eng/Program_of_Thoughts_Prompting.md
 https://systems-analysis.info/md/eng/Project_management.md
 https://systems-analysis.info/md/eng/Project_management_standards.md
@@ -12195,7 +12262,9 @@ https://systems-analysis.info/md/eng/Prompt_and_context.md
 https://systems-analysis.info/md/eng/Prompt_compression.md
 https://systems-analysis.info/md/eng/Prompt_engineering.md
 https://systems-analysis.info/md/eng/Prompt_engineering__Section_catalog.md
+https://systems-analysis.info/md/eng/Proof.md
 https://systems-analysis.info/md/eng/Properties_of_systems.md
+https://systems-analysis.info/md/eng/Proposition.md
 https://systems-analysis.info/md/eng/Quality_standards.md
 https://systems-analysis.info/md/eng/Question.md
 https://systems-analysis.info/md/eng/Qwen_(Alibaba).md
@@ -12205,6 +12274,7 @@ https://systems-analysis.info/md/eng/RULER.md
 https://systems-analysis.info/md/eng/Rational_choice_(decision_theory).md
 https://systems-analysis.info/md/eng/ReAct_Prompting.md
 https://systems-analysis.info/md/eng/RealToxicityPrompts.md
+https://systems-analysis.info/md/eng/Reasoning.md
 https://systems-analysis.info/md/eng/Reference.md
 https://systems-analysis.info/md/eng/Regularities_of_systems.md
 https://systems-analysis.info/md/eng/Reinforcement_learning_from_human_feedback_(RLHF).md
@@ -12225,6 +12295,8 @@ https://systems-analysis.info/md/eng/Seed_(ByteDance).md
 https://systems-analysis.info/md/eng/Self-Refine_Prompting.md
 https://systems-analysis.info/md/eng/Self-consistency_prompting.md
 https://systems-analysis.info/md/eng/Self-organizing_systems.md
+https://systems-analysis.info/md/eng/Semantic_Primitives.md
+https://systems-analysis.info/md/eng/Semantic_Relation.md
 https://systems-analysis.info/md/eng/Semantic_relations.md
 https://systems-analysis.info/md/eng/Semantics.md
 https://systems-analysis.info/md/eng/Sense.md
@@ -12324,11 +12396,13 @@ https://systems-analysis.info/md/eng/Top-p_sampling.md
 https://systems-analysis.info/md/eng/Training_large_language_models.md
 https://systems-analysis.info/md/eng/Transformer_architecture.md
 https://systems-analysis.info/md/eng/Tree_of_Thoughts_(ToT).md
+https://systems-analysis.info/md/eng/Truth.md
 https://systems-analysis.info/md/eng/TruthfulQA_Benchmark.md
 https://systems-analysis.info/md/eng/Uncertainty.md
 https://systems-analysis.info/md/eng/Uncertainty_in_a_system.md
 https://systems-analysis.info/md/eng/Utility_theory.md
 https://systems-analysis.info/md/eng/Utterance.md
+https://systems-analysis.info/md/eng/Validity.md
 https://systems-analysis.info/md/eng/Vector_database.md
 https://systems-analysis.info/md/eng/Vending-Bench.md
 https://systems-analysis.info/md/eng/Voting_(decision-making).md
@@ -22084,6 +22158,7 @@ https://systems-analysis.info/md/wikidata/AIME.md
 https://systems-analysis.info/md/wikidata/AI_Agent.md
 https://systems-analysis.info/md/wikidata/ARC-AGI-2.md
 https://systems-analysis.info/md/wikidata/ARC-AGI-3.md
+https://systems-analysis.info/md/wikidata/Abduction.md
 https://systems-analysis.info/md/wikidata/Activity.md
 https://systems-analysis.info/md/wikidata/AgentHarm.md
 https://systems-analysis.info/md/wikidata/Agentic_Workflows.md
@@ -22093,6 +22168,7 @@ https://systems-analysis.info/md/wikidata/Analytic_Hierarchy_Process_(AHP).md
 https://systems-analysis.info/md/wikidata/Answer.md
 https://systems-analysis.info/md/wikidata/Anthropic%27s_large_language_models.md
 https://systems-analysis.info/md/wikidata/Arena-Hard.md
+https://systems-analysis.info/md/wikidata/Argument.md
 https://systems-analysis.info/md/wikidata/Artificial_Analysis_Intelligence_Index.md
 https://systems-analysis.info/md/wikidata/Assertion.md
 https://systems-analysis.info/md/wikidata/AutoGPT.md
@@ -22115,12 +22191,14 @@ https://systems-analysis.info/md/wikidata/Black_box.md
 https://systems-analysis.info/md/wikidata/Branch_and_bound.md
 https://systems-analysis.info/md/wikidata/BrowseComp.md
 https://systems-analysis.info/md/wikidata/CWE-bench.md
+https://systems-analysis.info/md/wikidata/Category.md
 https://systems-analysis.info/md/wikidata/Chain-of-Thought_Prompting.md
 https://systems-analysis.info/md/wikidata/Chain-of-Verification.md
 https://systems-analysis.info/md/wikidata/CharXiv.md
 https://systems-analysis.info/md/wikidata/ChemBench.md
 https://systems-analysis.info/md/wikidata/Chinchilla_(language_model).md
 https://systems-analysis.info/md/wikidata/Choice_(decision-making).md
+https://systems-analysis.info/md/wikidata/Class.md
 https://systems-analysis.info/md/wikidata/Classical_methodologies_of_systems_analysis.md
 https://systems-analysis.info/md/wikidata/Classification_of_system_modeling_methods.md
 https://systems-analysis.info/md/wikidata/Classification_of_systems.md
@@ -22134,6 +22212,7 @@ https://systems-analysis.info/md/wikidata/Compositionality.md
 https://systems-analysis.info/md/wikidata/Concept.md
 https://systems-analysis.info/md/wikidata/Concept_of_a_system.md
 https://systems-analysis.info/md/wikidata/Conceptual_foundations_of_systems.md
+https://systems-analysis.info/md/wikidata/Conclusion.md
 https://systems-analysis.info/md/wikidata/Connections_in_systems.md
 https://systems-analysis.info/md/wikidata/Constitutional_AI.md
 https://systems-analysis.info/md/wikidata/Constraints.md
@@ -22164,9 +22243,12 @@ https://systems-analysis.info/md/wikidata/Decision_tree.md
 https://systems-analysis.info/md/wikidata/Decoder-only_models_(architecture).md
 https://systems-analysis.info/md/wikidata/Decoder_(Transformer).md
 https://systems-analysis.info/md/wikidata/Decomposition.md
+https://systems-analysis.info/md/wikidata/Deduction.md
 https://systems-analysis.info/md/wikidata/DeepSeek.md
+https://systems-analysis.info/md/wikidata/Definition.md
 https://systems-analysis.info/md/wikidata/Definitions_of_a_system.md
 https://systems-analysis.info/md/wikidata/Delphi_method.md
+https://systems-analysis.info/md/wikidata/Derivation.md
 https://systems-analysis.info/md/wikidata/Direct_Preference_Optimization_(DPO).md
 https://systems-analysis.info/md/wikidata/Dynamic_programming.md
 https://systems-analysis.info/md/wikidata/Dynamic_properties.md
@@ -22180,6 +22262,7 @@ https://systems-analysis.info/md/wikidata/Encoder_(Transformer).md
 https://systems-analysis.info/md/wikidata/Equifinality.md
 https://systems-analysis.info/md/wikidata/Evaluation_of_alternatives.md
 https://systems-analysis.info/md/wikidata/Explainable_AI.md
+https://systems-analysis.info/md/wikidata/Extension.md
 https://systems-analysis.info/md/wikidata/FLORES-200.md
 https://systems-analysis.info/md/wikidata/Falcon_(language_model_family).md
 https://systems-analysis.info/md/wikidata/Feasible_region.md
@@ -22236,11 +22319,15 @@ https://systems-analysis.info/md/wikidata/IFBench.md
 https://systems-analysis.info/md/wikidata/IFEval_Benchmark.md
 https://systems-analysis.info/md/wikidata/Ideal_and_material_models.md
 https://systems-analysis.info/md/wikidata/In-Context_Learning.md
+https://systems-analysis.info/md/wikidata/Induction.md
+https://systems-analysis.info/md/wikidata/Inference.md
 https://systems-analysis.info/md/wikidata/Inputs_and_outputs_(systems_theory).md
 https://systems-analysis.info/md/wikidata/Integer_programming.md
+https://systems-analysis.info/md/wikidata/Intension.md
 https://systems-analysis.info/md/wikidata/Jailbreaks_(LLM).md
 https://systems-analysis.info/md/wikidata/Jais_(language_model).md
 https://systems-analysis.info/md/wikidata/Jamba_(language_model).md
+https://systems-analysis.info/md/wikidata/Judgment.md
 https://systems-analysis.info/md/wikidata/Kimi_(Moonshot_AI).md
 https://systems-analysis.info/md/wikidata/LLM-as-a-Judge.md
 https://systems-analysis.info/md/wikidata/LLM_benchmarks.md
@@ -22268,6 +22355,7 @@ https://systems-analysis.info/md/wikidata/Linguistic_expression.md
 https://systems-analysis.info/md/wikidata/Literature_index.md
 https://systems-analysis.info/md/wikidata/LiveBench.md
 https://systems-analysis.info/md/wikidata/LiveCodeBench.md
+https://systems-analysis.info/md/wikidata/Logical_Consequence.md
 https://systems-analysis.info/md/wikidata/LongBench.md
 https://systems-analysis.info/md/wikidata/Low-Rank_Adaptation_(LoRA).md
 https://systems-analysis.info/md/wikidata/MAI_(Microsoft).md
@@ -22328,6 +22416,7 @@ https://systems-analysis.info/md/wikidata/Nemotron_(NVIDIA).md
 https://systems-analysis.info/md/wikidata/Network_model_(operations_research).md
 https://systems-analysis.info/md/wikidata/Neural_text_degeneration.md
 https://systems-analysis.info/md/wikidata/Nonlinear_programming.md
+https://systems-analysis.info/md/wikidata/Norm.md
 https://systems-analysis.info/md/wikidata/Nova_(Amazon).md
 https://systems-analysis.info/md/wikidata/OSWorld.md
 https://systems-analysis.info/md/wikidata/Objective_and_subjective_in_systems_analysis.md
@@ -22364,7 +22453,9 @@ https://systems-analysis.info/md/wikidata/Perplexity_AI.md
 https://systems-analysis.info/md/wikidata/Phi_(Microsoft).md
 https://systems-analysis.info/md/wikidata/Planning.md
 https://systems-analysis.info/md/wikidata/Pre-training_of_large_language_models.md
+https://systems-analysis.info/md/wikidata/Predicate.md
 https://systems-analysis.info/md/wikidata/Preferences.md
+https://systems-analysis.info/md/wikidata/Premise.md
 https://systems-analysis.info/md/wikidata/Probability_theory.md
 https://systems-analysis.info/md/wikidata/Problem.md
 https://systems-analysis.info/md/wikidata/Problem_in_the_context_of_systems_analysis.md
@@ -22379,7 +22470,9 @@ https://systems-analysis.info/md/wikidata/Prompt_and_context.md
 https://systems-analysis.info/md/wikidata/Prompt_compression.md
 https://systems-analysis.info/md/wikidata/Prompt_engineering.md
 https://systems-analysis.info/md/wikidata/Prompt_engineering__Section_catalog.md
+https://systems-analysis.info/md/wikidata/Proof.md
 https://systems-analysis.info/md/wikidata/Properties_of_systems.md
+https://systems-analysis.info/md/wikidata/Proposition.md
 https://systems-analysis.info/md/wikidata/Quality_standards.md
 https://systems-analysis.info/md/wikidata/Question.md
 https://systems-analysis.info/md/wikidata/Qwen_(Alibaba).md
@@ -22389,6 +22482,7 @@ https://systems-analysis.info/md/wikidata/RULER.md
 https://systems-analysis.info/md/wikidata/Rational_choice_(decision_theory).md
 https://systems-analysis.info/md/wikidata/ReAct_Prompting.md
 https://systems-analysis.info/md/wikidata/RealToxicityPrompts.md
+https://systems-analysis.info/md/wikidata/Reasoning.md
 https://systems-analysis.info/md/wikidata/Reference.md
 https://systems-analysis.info/md/wikidata/Regularities_of_systems.md
 https://systems-analysis.info/md/wikidata/Reinforcement_learning_from_human_feedback_(RLHF).md
@@ -22409,6 +22503,8 @@ https://systems-analysis.info/md/wikidata/Seed_(ByteDance).md
 https://systems-analysis.info/md/wikidata/Self-Refine_Prompting.md
 https://systems-analysis.info/md/wikidata/Self-consistency_prompting.md
 https://systems-analysis.info/md/wikidata/Self-organizing_systems.md
+https://systems-analysis.info/md/wikidata/Semantic_Primitives.md
+https://systems-analysis.info/md/wikidata/Semantic_Relation.md
 https://systems-analysis.info/md/wikidata/Semantic_relations.md
 https://systems-analysis.info/md/wikidata/Semantics.md
 https://systems-analysis.info/md/wikidata/Sense.md
@@ -22508,11 +22604,13 @@ https://systems-analysis.info/md/wikidata/Top-p_sampling.md
 https://systems-analysis.info/md/wikidata/Training_large_language_models.md
 https://systems-analysis.info/md/wikidata/Transformer_architecture.md
 https://systems-analysis.info/md/wikidata/Tree_of_Thoughts_(ToT).md
+https://systems-analysis.info/md/wikidata/Truth.md
 https://systems-analysis.info/md/wikidata/TruthfulQA_Benchmark.md
 https://systems-analysis.info/md/wikidata/Uncertainty.md
 https://systems-analysis.info/md/wikidata/Uncertainty_in_a_system.md
 https://systems-analysis.info/md/wikidata/Utility_theory.md
 https://systems-analysis.info/md/wikidata/Utterance.md
+https://systems-analysis.info/md/wikidata/Validity.md
 https://systems-analysis.info/md/wikidata/Vector_database.md
 https://systems-analysis.info/md/wikidata/Vending-Bench.md
 https://systems-analysis.info/md/wikidata/Voting_(decision-making).md
