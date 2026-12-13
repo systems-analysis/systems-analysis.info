@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Optners metodik för systemanalys</title>
+<meta name="description" content="Ett väl formulerat problem kan vara halva framgången i dess lösning. Av denna anledning ägnar systemanalytikern särskild uppmärksamhet åt att så tidigt som möjligt bedöma problemets parametrar, egenskaper och samband.">
+<meta name="keywords" content="Systemanalys,Optners metodik,problem,system,lösning,alternativ,krav">
+<link rel="canonical" href="https://systems-analysis.info/sv/optner_method.html">
+<link rel="alternate" hreflang="ru" href="https://systems-analysis.info/ru/optner_method.html">
+<link rel="alternate" hreflang="en" href="https://systems-analysis.info/optner_method.html">
+<link rel="alternate" hreflang="sv" href="https://systems-analysis.info/sv/optner_method.html">
+<meta property="og:title" content="Optners metodik för systemanalys">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://systems-analysis.info/sv/optner_method.html">
+<meta property="og:image" content="https://systems-analysis.info/assets/mesh_1440-illustration.jpg">
+<meta property="og:description" content="Ett väl formulerat problem kan vara halva framgången i dess lösning. Av denna anledning ägnar systemanalytikern särskild uppmärksamhet åt att så tidigt som möjligt bedöma problemets parametrar, egenskaper och samband.">
+<meta property="og:site_name" content="systems-analysis.info">
+<meta property="og:locale" content="sv_SE">
+<meta name="theme-color" content="#fff" id="theme-color">
+<link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="shortcut icon" href="/images/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="System">
+<link rel="manifest" href="/images/site.webmanifest">
+<script src="../js/theme-init.js"></script>
+<link rel="stylesheet" href="../css/styles.css">
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://systems-analysis.info/sv/optner_method.html#article",
+    "headline": "Optners metodik för systemanalys",
+    "description": "Ett väl formulerat problem kan vara halva framgången i dess lösning. Av denna anledning ägnar systemanalytikern särskild uppmärksamhet åt att så tidigt som möjligt bedöma problemets parametrar, egenskaper och samband.",
+    "url": "https://systems-analysis.info/sv/optner_method.html",
+    "image": "https://systems-analysis.info/assets/mesh_1440-illustration.jpg",
+    "inLanguage": "sv",
+    "author": {
+        "@id": "https://dmitrishin.github.io/#yuriy-dmitrishin"
+    },
+    "publisher": {
+        "@id": "https://systems-analysis.info/#org"
+    },
+    "isPartOf": {
+        "@id": "https://systems-analysis.info/sv/#website"
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://systems-analysis.info/sv/optner_method.html"
+    },
+    "keywords": [
+        "Systemanalys",
+        "Optners metodik",
+        "problem",
+        "system",
+        "lösning",
+        "alternativ",
+        "krav"
+    ],
+    "editor": {
+        "@type": "Person",
+        "name": "Yuriy Dmitrishin",
+        "url": "https://dmitrishin.github.io/"
+    },
+    "citation": {
+        "@type": "Book",
+        "name": "Systems Analysis for Business and Industrial Problem Solving",
+        "author": {
+            "@type": "Person",
+            "name": "Optner S.L."
+        },
+        "datePublished": "1965",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Prentice-Hall"
+        },
+        "inLanguage": "en"
+    },
+    "datePublished": "2018-01-01",
+    "dateModified": "2026-04-01",
+    "mainEntity": {
+        "@type": "Book",
+        "name": "Systems Analysis for Business and Industrial Problem Solving",
+        "author": {
+            "@type": "Person",
+            "name": "Optner S.L."
+        },
+        "datePublished": "1965",
+        "inLanguage": "en"
+    }
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Start",
+            "item": "https://systems-analysis.info/sv/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Systemanalys",
+            "item": "https://systems-analysis.info/sv/systems_analysis.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Optners metodik"
+        }
+    ]
+}
+</script>
+</head>
+<body>
+<div class="wrap" id="top" tabindex="-1">
+
+  <header class="header">
+    <nav class="nav" aria-label="Huvudnavigering">
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false">Meny</button>
+      <div class="nav-links" data-template-slot="nav-links">
+        <a href="/sv/">Start</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/sections.html">Avsnitt</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/int/">Wiki</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/books.html">Böcker</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/catalog.html">Katalog</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/optner_method.html">English</a>
+        <span aria-hidden="true">&middot;</span>
+        <button type="button" class="theme-toggle nav-theme-toggle" id="theme-toggle-nav" aria-label="Växla tema"></button>
+        <span aria-hidden="true">&middot;</span>
+        <button type="button" class="font-toggle nav-font-toggle" id="font-toggle-nav" aria-label="Växla typsnitt"></button>
+      </div>
+    </nav>
+    <h1 class="article-title" data-template-slot="page-heading">Optners metodik för systemanalys</h1>
+    <div class="article-desc" data-template-slot="page-intro"></div>
+  </header>
+
+  <main>
+    <div class="content">
+      <article class="note">
+<div class="note-text" data-template-slot="article-content">
+          <p>Stanford L. Optner. Systems Analysis for Business and Industrial <a href="/sv/problem.html" class="text-link">Problem</a> Solving</p>
+<p><strong>Steg i Optners systemanalysmetodik</strong>:</p>
+<ol>
+  <li>Identifiera symtom.</li>
+  <li>Bestäm om problemet är relevant.</li>
+  <li>Definiera målet.</li>
+  <li>Uppdag systemets struktur och dess defekta element.</li>
+  <li>Bestäm möjligheternas struktur.</li>
+  <li>Identifiera alternativ.</li>
+  <li>Utvärdera alternativ.</li>
+  <li>Välj ett alternativ.</li>
+  <li>Formulera lösningen.</li>
+  <li>Erhåll acceptans av lösningen från utförare och chefer.</li>
+  <li>Starta implementeringsprocessen.</li>
+  <li>Hantera implementeringsprocessen.</li>
+  <li>Bedöm resultaten och konsekvenserna av implementeringen.</li>
+</ol>
+<p>Ett problem definieras som en situation som innefattar två tillstånd: ett som kallas det befintliga tillståndet och det andra det föreslagna tillståndet. Det befintliga tillståndet representeras av det aktuella systemet; det föreslagna tillståndet representeras av ett hypotetiskt eller önskat system. Varje tillstånd innehåller en mängd objekt, egenskaper och samband förenade inom en process, och var och ett kan beskrivas som ett <a href="/sv/system.html" class="text-link">system</a>. För att flytta sig från det befintliga tillståndet till det föreslagna måste den aktuella mängden av objekt, egenskaper och samband förändras. En förändring av objekt kan innebära att en utrustningsdel ersätts snarare än att personalen omorganiseras; en förändring av egenskaper kan anta formen av en ökning av personalstyrkan; en förändring av samband kan införa en ny ansvarsfördelning.</p>
+<p>Ett problem kännetecknas av de okända det innehåller och av sina villkor. Det kan finnas ett eller många områden av det okända. En okänd storhet kan vara definierbar i kvalitativa men inte kvantitativa termer. En kvantitativ känneteckning kan anta formen av ett intervall av uppskattningar som representerar det antagna tillståndet hos det okända. I klassisk mening är okända storheter som ska bestämmas. Att definiera en okänd storhet i termer av en annan kan därför vara motsägelsefullt eller överflödigt. Okända storheter kan endast uttryckas i termer av det som är känt — det vill säga i termer av sådant vars objekt, egenskaper och samband har fastställts. Det kända definieras som en storhet vars värde har bestämts.</p>
+<p>Det befintliga tillståndet (det aktuella systemet) kan innehålla både kända och okända storheter; detta betyder att närvaron av okända inte behöver hindra systemet från att fungera. Det befintliga systemet är per definition logiskt sammansatt, men det kan underlåta att tillfredsställa en begränsning. Sålunda är systemets blotta funktion inte den yttersta måttstocken på dess adekvathet, eftersom vissa system kan fungera helt väl och likväl underlåta att uppnå sina mål. Mål kan endast definieras i termer av systemkrav. Systemkrav fastställs medelst ett villkor som specificerar objekt och egenskaper i deras rätta samband.</p>
+<p>Systemkrav tjänar som ett medel att registrera entydiga påståenden som definierar <a href="/sv/goal.html" class="text-link">målet</a>. Även om systemkrav uttalas i termer av objekt, egenskaper och samband, kan mål uttryckas i termer av ett önskat tillstånd. För en given uppsättning systemkrav kan målen och det önskade tillståndet sammanfalla helt. Om de skiljer sig, sägs kraven representera det önskade systemet. I allmänhet identifieras mål med det önskade systemet.</p>
+<p>Klyftan mellan det befintliga och det önskade systemet utgör problemet. Åtgärdens syfte är att minimera denna klyfta. Att upprätthålla eller förbättra systemets funktion förstås i termer av denna klyfta mellan det befintliga och det önskade tillståndet. Att upprätthålla det befintliga tillståndet betyder att hålla systemets utdata inom föreskrivna gränser. Att förbättra systemets tillstånd betyder att erhålla utdata som är överlägsen, eller bortom, det som produceras under det befintliga tillståndet.</p>
+<p>En lösning bestämmer hur klyftan mellan det befintliga och det önskade tillståndet ska överbryggas. En lösning är därför medlet varigenom det ena tillståndet förvandlas till det andra. Den beskriver skillnaderna mellan de två tillståndena i termer av objekt, egenskaper och samband, och specificerar hur denna överbryggande struktur måste införas för att erhålla det föreslagna tillståndet. Lösningen implementeras genom återkopplingsstyrning som består av en utdata<a href="/sv/model.html" class="text-link">modell</a>, en överensstämmelsekontroll och en åtgärdsmodell.</p>
+<p>Problemlösning genomförs genom en inlärningsprocess. Inlärning definieras som en kognitiv akt som uppkommer till följd av stimuli. Kognition omfattar ett brett spektrum av intellektuella aktiviteter, innefattande igenkänningen av nuvarande eller framtida mönster. Igenkänning uppnås genom att tillämpa ett kriterium på utdata. Kognition är en av de grundläggande funktioner som krävs för att överbrygga klyftan mellan det befintliga och det önskade systemet. Andra funktioner som deltar i inlärningen innefattar formuleringen av de medel varigenom ett systemtillstånd förvandlas till ett annat, samt idén som a priori indikerar hur det önskade tillståndet kan nås genom förändringar av befintliga objekt, egenskaper och samband.</p>
+<p>En framgångsrik formulering av problemet kan motsvara halva dess lösning. Av denna anledning ägnar systemanalytikern särskild uppmärksamhet åt en så tidig bedömning som möjligt av problemets parametrar, egenskaper och samband. Det är inte alltid möjligt att införa "färdiga" mål i ett problem; mål som föreslås av någon annan kan visa sig otillräckliga. Dessutom kan systemanalytikern acceptera ett föreslaget mål först efter att ha fastställt, genom problemformulering, att det är fritt från överflöd och motsägelser. Ett problem som är "halvt löst" genom formulering är inte ett löst problem i strikt mening, men dess formulering innebär att problemets huvudelement har identifierats och relaterats på rätt sätt. Av denna anledning kan problemformuleringen också kallas problemdefinition.</p>
+<p>De inledande stegen i formuleringen av ett problem syftar till: 1) att komponera en inledande problemställning; 2) att tolka denna ställning i förhållande till problemets olika delar; 3) att tolka de fakta som rör problemet; och 4) att förfinera den inledande problemställningen. Under den inledande undersökningen åtskiljer analytikern det kända från det okända för att göra den inledande ställningen meningsfull.</p>
+<p>Motsvarigheten till problemformuleringen är utvecklingen av en måldefinition. Termen "mål" beskriver resultatet som ska uppnås. Ett mål kan anta formen av ett maximum (eller minimum) vars storlek ännu inte har bestämts, eller det kan specificera ett intervall av värden inom vilket lösningen måste falla. I alla fall är ett mål ett önskat utfall av verksamhet.</p>
+<p>Kombinationen av mål som bestämmer handlingsgången och de begränsande samband som inskränker dem bildar den begränsningsram inom vilken studien av problemet inleds. En begränsning är summan av regler, föreskrifter och riktlinjer — vare sig självpåtvingade eller externt påtvingade — som definierar problemets gränser. Varje problem måste ha en definierbar uppsättning begränsningar. Förenligheten mellan mål och begränsande samband är väsentlig. Utan enighet om begränsningar är enighet om lösningar högst osannolik. Det är meningslöst att tala om en "lösning" om de intresserade parterna inte kan enas om problemet eller om de begränsningar som definierar det.</p>
+<p>När systemanalytikern fastställer problemets villkor, sätter han undersökningens gränser och, i förlängningen, begränsningsramens gränser. I matematiska termer kan villkor vara tillräckliga, överflödiga eller motsägelsefulla; de kan inte anta några andra former.</p>
+<p>Ett villkor är överflödigt om det innehåller onödiga element — element som tenderar att orsaka slöseri. Ett villkor kan också innehålla en motsägelse. Ett motsägelsefullt element är ett som är så nära förknippat med ett annat att om det ena är sant, måste det andra vara falskt. Följden av ett motsägelsefullt villkor är att delar av problemet är oförenliga med varandra och därför inbördes motståndare.</p>
+<p>Ett tillräckligt villkor är uppfyllt när begränsningarna är förenliga med det föreslagna målet och målet är adekvat definierat i förhållande till systemkraven. Tillräcklighet implicerar exakthet: det innehåller allt som är nödvändigt för att tillfredsställa kravet, utan brist och utan överflöd.</p>
+<p>Problem med dåligt definierade strukturer "löses" i allmänhet genom att acceptera relativa i stället för absoluta bedömningar utan bevis. Problem av mycket bred omfattning, problem vars lösningar beror på sådant som ännu inte har utvecklats, och problem som innefattar hypoteser om att kombinera system som ännu inte kan definieras under befintliga omständigheter — alla dessa är problem med dåligt definierade strukturer.</p>
+<p>Vid formuleringen (eller ställandet) av ett problem måste systemanalytikern fullgöra följande uppgifter: för det första, beskriva hur problemet upptäcktes; för det andra, fastställa varför det betraktas som ett problem; för det tredje, åtskilja det från ett blott "symtom" på besläktade problem; och för det fjärde, tillhandahålla operationella definitioner av problemets oönskade konsekvenser. Analytikern begår ett allvarligt fel om han under problemformuleringen föreslår lösningar eller tilldelar orsaker. Utarbetandet av en problemställning syftar framför allt till att skärpa problemets kontur. Inga krav ställs på hypoteser vid formuleringsteget. För att upprätthålla kontrollen över problemet är det önskvärt att ha logiskt sammanlänkade, tydligt identifierbara fakta till hands.</p>
+<p>Att undersöka problemets historiska aspekter har sina förtjänster. Den tidpunkt vid vilken problemet först blev uppenbart kan tjäna som värdefull bevisning, vilket gör det möjligt att länka det till föregående, identifierbara åtgärder. Ibland är det viktigt att fastställa de omständigheter som gav upphov till problemet.</p>
+<p>Samma fenomen uppfattas kanske inte som ett problem av alla. Det är därför nödvändigt att fastställa motiveringen för att behandla ett givet fenomen som ett problem. Fenomen inom företags-, stats- och militära institutioner kan klassificeras som problem om de tenderar att störa vinstförväntningarna eller minska den operativa effektiviteten. Emellertid kan vissa icke uppenbara problem förutsägas endast genom analytiska metoder. I fall där problem inte är uppenbara sker inte störningen av systemets funktion omedelbart utan blir en möjlighet.</p>
+<p>Vid lösningen av ett problem är den första uppgiften att bestämma mängden av objekt som ska analyseras. Denna mängd av objekt, tagen som en helhet, utgör ett alternativ. Att utvärdera alternativ är ett medel att välja lösningar eller mål. Ett givet problem kan lösas genom många olika alternativa procedurer. Alternativ kan ha eller sakna kvantifierbara aspekter. Antalet människor eller utrustningsdelar i ett alternativ är exempelvis kvantifierbart, medan typen av marknad, graden av marknadsinflytande eller en marknads lokalisering kan vara endast delvis kvantifierbara. Existensen av alternativ implicerar förmågan att välja mellan två eller flera acceptabla lösningar. Alternativens substans definierar de villkor under vilka ett val kan göras.</p>
+<p>Antaganden är påståenden om den trott tillståndet hos ett objekt, en egenskap eller ett samband. Propositioner är hypoteser eller postulat. Om propositionerna är falska, är antagandena falska och problemets villkor är motsägelsefullt. Antaganden används för att hantera svåra realiteter som tenderar att störa problemlösningsproceduren. Om antagandena inte förändrar risknivån eller kostnadseffektivitetsförhållandet hos ett givet alternativ, utgör de en användbar och väsentlig del av problemet. Antaganden ålägger systemanalytikern bördan att säkerställa konsekvens.</p>
+<p>Ett antagande tillåter slutsatsen av ett icke med säkerhet känt faktum ur existensen av andra kända fakta.</p>
+<p>Ett kriterium är medlet varigenom alternativ mäts eller väljs. Ett kriterium tvingar systemanalytikern att uppvisa logiskt resonerande vid valet av preferenser. Ett kriterium indikerar ett alternativs relativa prestanda i termer av andra mått, såsom tid, kostnad eller effektivitet. Det är en standard mot vilken ett omdöme kan fällas om ett vals relativa förtjänst.</p>
+<p>Risk är ett mått på potentiell exponering för brister. Hög risk kan också kännetecknas av låg statistisk sannolikhet, även om riskens precisa mått inte alltid är kvantifierbart. För att beskriva risk i komplexa problem med både kvantitativa och kvalitativa dimensioner används termen "osäkerhet".</p>
+<p>I denna användning syftar "osäkerhet" på den relativa plausibiliteten hos en händelse som faktiskt har inträffat. Risk eller osäkerhet kan visa sig genom hela problemlösningsprocessen. Risken ökar om exempelvis kriterierna i sig är olämplade att mäta det de är avsedda att mäta. Risken ökar också om antaganden som accepterats som sanna visar sig vara falska. Risk kan framträda som ett dominerande kännetecken hos ett alternativ som valdes till följd av oupptäckta återkopplingsfel från utdata till indata.</p>
+<p>Ett alternativ är en av två eller flera möjligheter att välja mellan. För att ett alternativ ska kunna övervägas måste det representera en acceptabel potentiell lösning på det ställda problemet. När alternativ är jämförbara, fastställs åtskillnaden mellan dem. När de inte är jämförbara, identifieras de avseenden i vilka de skiljer sig. I enlighet med denna definition kan alternativ skilja sig i grad eller i slag.</p>
+<p>Det finns två allmänna former av alternativ: funktionellt olika och operationellt olika. Den funktionella formen kan illustreras av en segelbåt och ett enmotorigt flygplan, som båda kan betraktas som alternativa lösningar på samma problem. Den operationella formen kan illustreras av tre varianter av samma bil, var och en avsedd att lösa samma problem. Funktionella alternativ skiljer sig i hur de löser problem. Operationella alternativ skiljer sig i hur objekt, egenskaper och samband sammanfogas till ett system. Alternativ utvärderas genom sina totala resurskrav och kostnad, samt genom den förväntade avkastningen. Syftet med att definiera alternativ kan vara att maximera, minimera eller optimera systemets effektivitet.</p>
+<p>Inom matematiken och statistiken finns en regel att endast ett mått logiskt kan maximeras eller minimeras åt gången. Denna regel gäller med samma styrka för blandade kvantitativt-kvalitativa problem. Det är exempelvis osannolikt att både tiden och kostnaden för att lösa ett problem kunde minimeras utan att systemets effektivitet degraderas. En variabel kan maximeras medan andra optimeras — det vill säga de kommer att nära närma sig, men inte uppnå, sina ideala tillstånd givet maximum av den ena variabeln. Optimum betyder det bästa i meningen "allt beaktat". Det betyder inte "det allra bästa". Det kan betyda de mest gynnsamma förhållandena för att uppnå ett givet mål. Optima kan uppfattas som så "gynnsamma" att en specialist skulle beskriva dem som "ideala", "utmärkta" eller "de allra bästa". Denna känneteckning är dock a posteriori, och den utgör inte en del av den logiska konstruktionen av alternativ.</p>
+<p>I de flesta fall kan maximum och minimum hos en problems lösning vara okända; följaktligen kommer också optimum att vara okänt. Dessa överväganden visar att det är möjligt att konstruera ett alternativ vars maximum eller minimum är av föga praktisk användning. Även när systemanalytikern saknar en förståelse av det absoluta värdet av varje alternativ, är det likväl möjligt att fastställa en uppsättning uppskattningar som gör det möjligt att beskriva problemlösningen.</p>
+</div>
+      </article>
+    </div>
+
+    <div class="links">
+  <div class="links-section">
+    <h2>Metodiker för systemanalys</h2>
+    <ul>
+      <li><a href="/sv/methodology_sa.html">Metodik för systemanalys</a></li>
+      <li><a href="/sv/quade_method.html">Quades metodik för systemanalys</a></li>
+      <li><a href="/sv/chernyak_method.html">Tjernjaks metodik för systemanalys</a></li>
+      <li><a href="/sv/young_method.html">Youngs metodik för systemanalys</a></li>
+      <li><a href="/sv/golubkov_method.html">Golubkovs metodik för systemanalys</a></li>
+    </ul>
+  </div>
+  <div class="links-section">
+    <h2>Litteratur</h2>
+    <ul>
+      <li><a href="/assets/systems_analysis_optner.pdf">Ladda ner boken: Systems Analysis for Business and Industrial Problem Solving. Optner</a></li>
+      <li><a href="/sv/systems_analysis_book.html">Ladda ner litteratur om systemanalys</a></li>
+    </ul>
+  </div>
+  <div class="links-section">
+    <h2>Relaterade artiklar</h2>
+    <ul>
+      <li><a href="/sv/systems_analysis.html">Systemanalys</a></li>
+      <li><a href="/sv/decision_theory.html">Beslutsteori</a></li>
+      <li><a href="/sv/decision_making.html">Beslutsfattande</a></li>
+      <li><a href="/sv/choice.html">Beslut och val</a></li>
+      <li><a href="/sv/management.html">Styrning</a></li>
+    </ul>
+  </div>
+</div>
+  </main>
+
+  <nav class="breadcrumbs" aria-label="Brödsmuler">
+    <a href="/sv/">Start</a> <span aria-hidden="true">/</span>
+    <a href="/sv/systems_analysis.html">Systemanalys</a> <span aria-hidden="true">/</span>
+    <a href="#top" id="scroll-to-top" class="breadcrumb-current" aria-current="page">Optners metodik</a>
+  </nav>
+
+  <footer class="footer">
+    <button type="button" class="theme-toggle theme-toggle-mobile" id="theme-toggle-mobile" aria-label="Växla tema"></button>
+    <span class="footer-info">systems-analysis.info 2026</span> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://t.me/systems_analysis_en">Telegram</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://www.youtube.com/@systems_analysis">YouTube</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/optner_method.html">English</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/languages.html">Languages</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/sv/map.html">sitemap</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Växla tema"></button>
+  </footer>
+
+</div>
+
+<script src="../js/main.js"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112335795', 'ym');
+
+    ym(112335795, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/112335795" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HBP7T426JN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HBP7T426JN');
+</script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ye96gtm77k");
+</script>
+</body>
+</html>

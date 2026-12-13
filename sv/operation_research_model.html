@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Modeller inom operationsanalys</title>
+<meta name="description" content="Att konstruera en operationsmodell är nyckelsteget i operationsanalysen. Operationen förenklas och schematiseras, och väsentliga faktorer identifieras. Standardmodellen och problemklassificeringen beskrivs.">
+<meta name="keywords" content="Modellering,modell,operationsanalys,målfunktion,programmering,problem,effektivitet,optimal,matematisk,system,analys,lösning">
+<link rel="canonical" href="https://systems-analysis.info/sv/operation_research_model.html">
+<link rel="alternate" hreflang="ru" href="https://systems-analysis.info/ru/operation_research_model.html">
+<link rel="alternate" hreflang="en" href="https://systems-analysis.info/operation_research_model.html">
+<link rel="alternate" hreflang="sv" href="https://systems-analysis.info/sv/operation_research_model.html">
+<meta property="og:title" content="Modeller inom operationsanalys">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://systems-analysis.info/sv/operation_research_model.html">
+<meta property="og:image" content="https://systems-analysis.info/assets/mesh_1440-illustration.jpg">
+<meta property="og:description" content="Att konstruera en operationsmodell är nyckelsteget i operationsanalysen. Operationen förenklas och schematiseras, och väsentliga faktorer identifieras. Standardmodellen och problemklassificeringen beskrivs.">
+<meta property="og:site_name" content="systems-analysis.info">
+<meta property="og:locale" content="sv_SE">
+<meta name="theme-color" content="#fff" id="theme-color">
+<link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="shortcut icon" href="/images/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="System">
+<link rel="manifest" href="/images/site.webmanifest">
+<script src="../js/theme-init.js"></script>
+<link rel="stylesheet" href="../css/styles.css">
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://systems-analysis.info/sv/operation_research_model.html#article",
+    "headline": "Modeller inom operationsanalys",
+    "description": "Att konstruera en operationsmodell är nyckelsteget i operationsanalysen. Operationen förenklas och schematiseras, och väsentliga faktorer identifieras. Standardmodellen och problemklassificeringen beskrivs.",
+    "url": "https://systems-analysis.info/sv/operation_research_model.html",
+    "image": "https://systems-analysis.info/assets/mesh_1440-illustration.jpg",
+    "inLanguage": "sv",
+    "author": {
+        "@id": "https://dmitrishin.github.io/#yuriy-dmitrishin"
+    },
+    "publisher": {
+        "@id": "https://systems-analysis.info/#org"
+    },
+    "isPartOf": {
+        "@id": "https://systems-analysis.info/sv/#website"
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://systems-analysis.info/sv/operation_research_model.html"
+    },
+    "keywords": [
+        "Modellering",
+        "modell",
+        "operationsanalys",
+        "målfunktion",
+        "programmering",
+        "problem",
+        "effektivitet",
+        "optimal",
+        "matematisk",
+        "system",
+        "analys",
+        "lösning"
+    ],
+    "datePublished": "2018-01-01",
+    "dateModified": "2026-04-01",
+    "about": {
+        "@type": "DefinedTerm",
+        "name": "Operationsmodell",
+        "description": "En tillräckligt precis matematisk beskrivning av en operation uttryckt genom funktioner, ekvationer, ekvationssystem och olikheter.",
+        "sameAs": [
+            "https://systems-analysis.info/wiki/Модели_исследования_операций",
+            "https://systems-analysis.info/eng/Operations_research_models"
+        ]
+    }
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Start",
+            "item": "https://systems-analysis.info/sv/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Operationsanalys",
+            "item": "https://systems-analysis.info/sv/operation_research.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Modeller inom operationsanalys"
+        }
+    ]
+}
+</script>
+</head>
+<body>
+<div class="wrap" id="top" tabindex="-1">
+
+  <header class="header">
+    <nav class="nav" aria-label="Huvudnavigering">
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false">Meny</button>
+      <div class="nav-links" data-template-slot="nav-links">
+        <a href="/sv/">Start</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/sections.html">Avsnitt</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/int/">Wiki</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/books.html">Böcker</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/catalog.html">Katalog</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/operation_research_model.html">English</a>
+        <span aria-hidden="true">&middot;</span>
+        <button type="button" class="theme-toggle nav-theme-toggle" id="theme-toggle-nav" aria-label="Växla tema"></button>
+        <span aria-hidden="true">&middot;</span>
+        <button type="button" class="font-toggle nav-font-toggle" id="font-toggle-nav" aria-label="Växla typsnitt"></button>
+      </div>
+    </nav>
+    <h1 class="article-title" data-template-slot="page-heading">Modeller inom operationsanalys</h1>
+    <div class="article-desc" data-template-slot="page-intro"></div>
+  </header>
+
+  <main>
+    <div class="content">
+      <article class="note">
+<div class="note-text" data-template-slot="article-content">
+          <p>För att tillämpa kvantitativa forskningsmetoder är det nödvändigt att konstruera en matematisk modell av operationen. Vid byggandet av en modell förenklas och schematiseras operationen typiskt, och det resulterande schemat beskrivs med matematiska verktyg. En modell av en operation är en tillräckligt precis matematisk beskrivning av operationen uttryckt genom funktioner, ekvationer, ekvationssystem och olikheter. Effektiviteten hos en operation är den grad i vilken den uppnår sitt mål.</p>
+
+<h2>Allmän formulering av operationsanalysproblemet</h2>
+
+<p>Inom operationsanalys omfattar en styrningssituation mål och beslut. Beslut fattas för att uppnå ett mål. Styrningssituationen beskrivs av en modell. Modellen innehåller ett effektivitetsmått, med vilket det bestäms hur nära ett beslut är målet. Effektivitetsmåttet beror av de faktorer som påverkar operationen. Alla faktorer som ingår i beskrivningen av en operation kan delas in i två grupper: konstanta faktorer som inte kan påverkas, och kontrollerbara faktorer.</p>
+
+<p>Modellens begreppsliga element representeras som en "svart låda", där huvudfokus ligger på att definiera indata och utdata. Indata är det som modellen behandlar; utdata är det som modellen producerar. Kontrollerbara och okontrollerbara variabler tillförs som indata. Utdata är effektivitetskriteriet. Modellen innehåller ett uttryckligt effektivitetsmått, med vilket det bestäms hur nära ett beslut är målet. Vid konstruktionen av en modell är det viktigt att specificera hur indataparametrarna kommer att påverka det angivna måttet.</p>
+
+<p>Effektivitetskriteriet, uttryckt genom en viss funktion som kallas målfunktionen, beror av faktorer från båda grupperna. Det matematiska uttrycket för effektivitetskriteriet kallas målfunktionen. Målfunktionen är en matematiskt formulerad (formaliserad) effektivitetsåtgärd som behöver maximeras eller minimeras.</p>
+
+<p>Kontrollerbara variabler är de parametrar som hanteras av beslutsfattaren.</p>
+
+<p>Okontrollerbara variabler är externa faktorer som ledaren inte kan styra, men som är väsentliga för att uppnå målen.</p>
+
+<p>Effektivitetskriteriet, eller målfunktionen, är en funktion av beslutsvariablerna som uttrycker närmandegraden till målet.</p>
+
+<p>Definition av en matematisk modell: en matematisk modell förstås som varje operator som, givet motsvarande värden på indataparametrar, fastställer utdatavärdena hos parametrarna för det modellerade objektet inom mängden av tillåtna värden på in- och utdataparametrar för det modellerade objektet.</p>
+
+<h2>Operationsanalysmodeller och beslutsfattande</h2>
+
+<p>Operationsanalysen är orienterad mot den kvantitativa motiveringen av rationellt beslutsfattande. Sådana modeller skär sig nära med en stor klass av problem inom beslutsteorin och optimeringsproblem.</p>
+
+<p>Vid utvecklingen av en operationsanalysmodell är det nödvändigt att besvara följande frågor:</p>
+<ul>
+<li>vad som i det specifika fallet ska betraktas som alternativa lösningar?</li>
+<li>efter vilket kriterium alternativa lösningar väljs?</li>
+<li>vilka begränsningar de genomförbara lösningarna måste uppfylla?</li>
+</ul>
+
+<p>Den standardmatematiska modellen inom operationsanalysen presenteras i följande formulering: maximering eller minimering av målfunktionen, under förutsättning att begränsningarna uppfylls.</p>
+
+<p>Vid valet av en lösning föredras den som maximerar eller minimerar målfunktionen. Exempel på maximering av målfunktionen är vinst och produktivitet. Minimering av målfunktionen kan avse kostnader, utgifter, tid och så vidare. Valet av effektivitetskriteriet är studiens centrala, mest kritiska ögonblick. Det är vida bättre att finna en icke-optimal lösning för ett korrekt valt kriterium än en optimal lösning för ett felaktigt valt kriterium.</p>
+
+<p>En genomförbar lösning är en som uppfyller alla modellens begränsningar. Det kan finnas ett oändligt antal genomförbara lösningar.</p>
+
+<p>En optimal lösning är en som, utöver att vara genomförbar, får målfunktionen att nå sitt maximala eller minimala värde.</p>
+
+<p>Lösningar kallas optimala om de, enligt ett eller annat kännetecken, är att föredra framför andra. Varje val av det bästa alternativet är specifikt, eftersom det bygger på överensstämmelse med uppställda kriterier. När man talar om ett optimalt alternativ specificerar man dessa kriterier ("optimalt med avseende på…"). Det som är optimalt enligt ett kriterium är inte nödvändigtvis det enligt ett annat.</p>
+
+<p>En begränsning är ett matematiskt uttryck i form av en olikhet eller en likhet som modellens variabler måste uppfylla.</p>
+
+<p>Begränsningar avsmalar mängden av genomförbara lösningar. I vissa fall kan det överhuvudtaget inte finnas någon optimal lösning givet de angivna begränsningarna. Detta betyder att kvaliteten på det slutliga beslutet, som fattas på grundval av problemlösningen, beror på hur adekvat modellen representerar den verkliga situation som den formellt beskriver genom begränsningar. Begränsningar innefattar kvoter, fordons lastkapacitet, planerade uppgiftsvolymer, viktkännetecken hos utrustning, resursbegränsningar och så vidare.</p>
+
+<p>När begränsningarnas konfiguration ändras kan en annan lösning bli den bästa. I den verkliga världen kan begränsningar ha fysisk, ekonomisk eller politisk natur och är inte nödvändigtvis tillgängliga för formalisering. En specifik lösning kommer att vara den bästa endast för den givna modellen, under det uppställda systemet av begränsningar. Ju mer träffande modellen återspeglar situationen, desto närmare det optimala är problemlösningen.</p>
+
+<h2>Klassificering av operationsanalysmodeller</h2>
+
+<p>Alla operationsanalysmodeller kan klassificeras beroende på operationens natur och egenskaper, karaktären hos de problem som ska lösas och de matematiska metoder som används:</p>
+<ul>
+<li>Om effektivitetskriteriet är en linjär funktion och funktionerna i begränsningssystemet också är linjära, är problemet ett linjärt programmeringsproblem.</li>
+<li>Om lösningarna enligt sin innehållsliga mening måste vara heltal, är det ett heltals linjärt programmeringsproblem.</li>
+<li>Om effektivitetskriteriet och/eller begränsningssystemet specificeras av icke-linjära funktioner, har vi ett icke-linjärt programmeringsproblem. I synnerhet, om de angivna funktionerna besitter konvexitetsegenskaper, är det resulterande problemet ett konvext programmeringsproblem.</li>
+<li>Om ett matematiskt programmeringsproblem innehåller en tidsvariabel och effektivitetskriteriet uttrycks inte uttryckligen som en funktion av variablerna, utan indirekt — genom ekvationer som beskriver operationernas förlopp över tiden — är problemet ett dynamiskt programmeringsproblem.</li>
+<li>Om det är omöjligt att algoritmiskt finna det exakta optimum på grund av ett alltför stort antal lösningsvarianter, används heuristiska programmeringsmetoder, som gör det möjligt att väsentligt minska antalet undersökta varianter och finna, om inte den optimala, så en tillräckligt god lösning som är tillfredsställande ur praktisk synpunkt.</li>
+</ul>
+
+<p>Enligt sin innehållsliga formulering kan en mängd andra typiska operationsanalysproblem delas in i flera klasser:</p>
+<ul>
+<li>Problem med projektschemaläggning (PERT/CPM) undersöker sambanden mellan slutdatumen för ett stort komplex av operationer (uppgifter) och starttidpunkterna för alla operationer i komplexet. Dessa problem består i att finna de minimala varaktigheterna för operationskomplexet och det optimala sambandet mellan kostnader och sluttider.</li>
+<li>Köproblem ägnas åt studiet och analysen av betjäningssystem med köer av förfrågningar eller krav, och består i att bestämma systemens prestandamått och deras optimala kännetecken — till exempel bestämning av antalet betjäningskanaler, betjäningstid och liknande.</li>
+<li>Problem med lagerstyrning består i att finna de optimala värdena på lagernivån (beställningspunkten) och orderstorleken. Det särskiljande draget hos sådana problem är att när lagernivån ökar, å ena sidan ökar lagerhållningskostnaderna, men å andra sidan minskar förlusterna till följd av möjliga brister på den lagrade produkten.</li>
+<li>Problem med resursfördelning uppkommer när det finns en viss uppsättning operationer (uppgifter) som måste utföras med begränsade tillgängliga resurser, och det är nödvändigt att finna den optimala fördelningen av resurser mellan operationer eller den optimala sammansättningen av operationer.</li>
+<li>Problem med underhåll och ersättning är relevanta i samband med utrustningens slitage och åldrande och behovet av dess ersättning.</li>
+<li>Bland operationsanalysmodeller urskiljs särskilt modeller för fattande av optimala beslut i konfliktsituationer, som studeras av spelteorin. Konfliktsituationer, i vilka intressena hos två (eller flera) parter som följer olika mål kolliderar, innefattar ett antal situationer inom områdena ekonomi, rätt, militärväsende och liknande. I spelteoriproblem är det nödvändigt att utveckla rekommendationer för konfliktens deltagares rationella beteende och att bestämma deras optimala strategier.</li>
+</ul>
+</div>
+      </article>
+    </div>
+
+    <div class="links">
+  <div class="links-section">
+    <h2>Operationsanalys</h2>
+    <ul>
+      <li><a href="/sv/operation_research_caa.html">Operationsanalys: Churchman, Ackoff och Arnoff</a></li>
+      <li><a href="/sv/operation_research_as.html">Grunderna i operationsanalys: Ackoff och Sasieni</a></li>
+      <li><a href="/sv/operation_research_me.html">Operationsanalys: Moder och Elmaghraby</a></li>
+      <li><a href="/sv/operation_research_vg.html">Operationsanalys: Wagner</a></li>
+      <li><a href="/sv/operation_research_gv.html">Operationsanalys: Gvishiani</a></li>
+      <li><a href="/sv/operation_research_ve.html">Operationsanalys: Wentzel</a></li>
+      <li><a href="/sv/methodology_or.html">Metodologi för operationsanalys</a></li>
+    </ul>
+  </div>
+</div>
+  </main>
+
+  <nav class="breadcrumbs" aria-label="Brödsmuler">
+    <a href="/sv/">Start</a> <span aria-hidden="true">/</span>
+    <a href="/sv/operation_research.html">Operationsanalys</a> <span aria-hidden="true">/</span>
+    <a href="#top" id="scroll-to-top" class="breadcrumb-current" aria-current="page">Modeller inom operationsanalys</a>
+  </nav>
+
+  <footer class="footer">
+    <button type="button" class="theme-toggle theme-toggle-mobile" id="theme-toggle-mobile" aria-label="Växla tema"></button>
+    <span class="footer-info">systems-analysis.info 2026</span> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://t.me/systems_analysis_en">Telegram</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://www.youtube.com/@systems_analysis">YouTube</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/operation_research_model.html">English</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/languages.html">Languages</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/sv/map.html">sitemap</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Växla tema"></button>
+  </footer>
+
+</div>
+
+<script src="../js/main.js"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112335795', 'ym');
+
+    ym(112335795, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/112335795" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HBP7T426JN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HBP7T426JN');
+</script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ye96gtm77k");
+</script>
+</body>
+</html>

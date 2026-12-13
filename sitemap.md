@@ -12,6 +12,7 @@ Generated list of XML sitemap paths for systems-analysis.info.
 - [`/assets/sitemap.xml`](https://systems-analysis.info/assets/sitemap.xml)
 - [`/bg/sitemap.xml`](https://systems-analysis.info/bg/sitemap.xml)
 - [`/bn/sitemap.xml`](https://systems-analysis.info/bn/sitemap.xml)
+- [`/cs/sitemap.xml`](https://systems-analysis.info/cs/sitemap.xml)
 - [`/de/sitemap.xml`](https://systems-analysis.info/de/sitemap.xml)
 - [`/es/sitemap.xml`](https://systems-analysis.info/es/sitemap.xml)
 - [`/fa/sitemap.xml`](https://systems-analysis.info/fa/sitemap.xml)

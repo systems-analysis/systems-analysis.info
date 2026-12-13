@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tjernjaks metodik</title>
+<meta name="description" content="Ju.I. Tjernjaks systemanalysmetod omfattar 12 sekventiella steg — från analys av problemet och definitionen av systemet till byggandet av ett heltäckande utvecklingsprogram. Varje steg beskrivs i detalj.">
+<meta name="keywords" content="systemanalys,Tjernjaks metod,mål,system,problem,styrning,beslut">
+<link rel="canonical" href="https://systems-analysis.info/sv/chernyak_method.html">
+<link rel="alternate" hreflang="ru" href="https://systems-analysis.info/ru/chernyak_method.html">
+<link rel="alternate" hreflang="en" href="https://systems-analysis.info/chernyak_method.html">
+<link rel="alternate" hreflang="sv" href="https://systems-analysis.info/sv/chernyak_method.html">
+<meta property="og:title" content="Tjernjaks metodik">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://systems-analysis.info/sv/chernyak_method.html">
+<meta property="og:image" content="https://systems-analysis.info/assets/mesh_1440-illustration.jpg">
+<meta property="og:description" content="Ju.I. Tjernjaks systemanalysmetod omfattar 12 sekventiella steg — från analys av problemet och definitionen av systemet till byggandet av ett heltäckande utvecklingsprogram. Varje steg beskrivs i detalj.">
+<meta property="og:site_name" content="systems-analysis.info">
+<meta property="og:locale" content="sv_SE">
+<meta name="theme-color" content="#fff" id="theme-color">
+<link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="shortcut icon" href="/images/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="System">
+<link rel="manifest" href="/images/site.webmanifest">
+<script src="../js/theme-init.js"></script>
+<link rel="stylesheet" href="../css/styles.css">
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://systems-analysis.info/sv/chernyak_method.html#article",
+    "headline": "Tjernjaks metodik",
+    "description": "Ju.I. Tjernjaks systemanalysmetod omfattar 12 sekventiella steg — från analys av problemet och definitionen av systemet till byggandet av ett heltäckande utvecklingsprogram. Varje steg beskrivs i detalj.",
+    "url": "https://systems-analysis.info/sv/chernyak_method.html",
+    "image": "https://systems-analysis.info/assets/mesh_1440-illustration.jpg",
+    "inLanguage": "sv",
+    "author": {
+        "@id": "https://dmitrishin.github.io/#yuriy-dmitrishin"
+    },
+    "publisher": {
+        "@id": "https://systems-analysis.info/#org"
+    },
+    "isPartOf": {
+        "@id": "https://systems-analysis.info/sv/#website"
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://systems-analysis.info/sv/chernyak_method.html"
+    },
+    "keywords": [
+        "systemanalys",
+        "Tjernjaks metod",
+        "mål",
+        "system",
+        "problem",
+        "styrning",
+        "beslut"
+    ],
+    "editor": {
+        "@type": "Person",
+        "name": "Yuriy Dmitrishin",
+        "url": "https://dmitrishin.github.io/"
+    },
+    "citation": {
+        "@type": "Book",
+        "name": "Systemanalys inom ekonomisk styrning",
+        "author": {
+            "@type": "Person",
+            "name": "Chernyak Yu.I."
+        },
+        "datePublished": "1975",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Ekonomika"
+        },
+        "inLanguage": "ru"
+    },
+    "datePublished": "2018-01-01",
+    "dateModified": "2026-04-01",
+    "mainEntity": {
+        "@type": "Book",
+        "name": "Systemanalys inom ekonomisk styrning",
+        "author": {
+            "@type": "Person",
+            "name": "Chernyak Yu.I."
+        },
+        "datePublished": "1975",
+        "inLanguage": "ru"
+    }
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Start",
+            "item": "https://systems-analysis.info/sv/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Systemanalys",
+            "item": "https://systems-analysis.info/sv/systems_analysis.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Tjernjaks metodik"
+        }
+    ]
+}
+</script>
+</head>
+<body>
+<div class="wrap" id="top" tabindex="-1">
+
+  <header class="header">
+    <nav class="nav" aria-label="Huvudnavigering">
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false">Meny</button>
+      <div class="nav-links" data-template-slot="nav-links">
+        <a href="/sv/">Start</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/sections.html">Avsnitt</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/int/">Wiki</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/books.html">Böcker</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/catalog.html">Katalog</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/chernyak_method.html">English</a>
+        <span aria-hidden="true">&middot;</span>
+        <button type="button" class="theme-toggle nav-theme-toggle" id="theme-toggle-nav" aria-label="Växla tema"></button>
+        <span aria-hidden="true">&middot;</span>
+        <button type="button" class="font-toggle nav-font-toggle" id="font-toggle-nav" aria-label="Växla typsnitt"></button>
+      </div>
+    </nav>
+    <h1 class="article-title" data-template-slot="page-heading">Tjernjaks metodik</h1>
+    <div class="article-desc" data-template-slot="page-intro"></div>
+  </header>
+
+  <main>
+    <div class="content">
+      <article class="note">
+<div class="note-text" data-template-slot="article-content">
+          <p>Med tanke på den enorma och i grunden obegränsade mångfalden av problem som löses med systemanalysmetoder, skulle det vara svårt att förvänta sig utvecklingen av en enda uppsättning verktyg som passar alla fall. Vid olika stadier av forskningen — som framskrider från en intuitiv och ganska löst formulerad problemställning till valet av optimala lösningar med rigorösa matematiska metoder — används naturligt nog ett högst varierat vetenskapligt verktyg. Det förefaller därför lämpligt att först fastställa den grundläggande sekvensen av steg i systemanalysen.</p>
+<p>En analys av metoder som föreslagits av olika författare leder till slutsatsen att det finns en grundläggande enhet i sekvensen för genomförandet av systemanalys, oavsett <a href="/sv/goal.html" class="text-link">mål</a> eller det studerade objektet. Vi anser emellertid inte att ett eklektiskt förhållningssätt är tillräckligt acceptabelt i detta fall och föreslår en ny klassificering av systemanalysens steg. Den beaktar alla huvudsakliga steg i olika klassificeringar, följer principen om logisk sekvens och är förbunden med de grundläggande satserna i systemteorin som ligger till grund för systemanalysen. Lämpligheten och bekvämligheten hos den föreslagna klassificeringen har verifierats i en serie systemstudier på alla huvudnivåer i styrningen.</p>
+<p>Den grundläggande sekvensen av steg och uppgifter i systemanalysen</p>
+<ol>
+  <li>Analys av problemet.</li>
+  <li>Definition av systemet.</li>
+  <li>Analys av systemets struktur.</li>
+  <li>Formulering av det övergripande målet och systemkriteriet.</li>
+  <li>Målnedbrytning, identifiering av resurs- och processkrav.</li>
+  <li>Identifiering av resurser och processer; målsyntes nerifrån och upp.</li>
+  <li>Prognostisering och analys av framtida förhållanden.</li>
+  <li>Utvärdering av mål och medel.</li>
+  <li>Val av alternativ.</li>
+  <li>Diagnos av det befintliga systemet.</li>
+  <li>Konstruktion av ett heltäckande utvecklingsprogram.</li>
+  <li>Design av en organisation för målets uppnående.</li>
+</ol>
+<p>Beskrivning av stegen</p>
+<p>Steg 1. <strong>Analys av problemet</strong></p>
+<ul>
+  <li>Finns problemet?</li>
+  <li>Precis formulering av problemet.</li>
+  <li>Analys av problemets logiska struktur.</li>
+  <li>Problemets utveckling i dåtid och framtid.</li>
+  <li>Problemets externa förbindelser med andra problem.</li>
+  <li>Problemets grundläggande lösbarhet.</li>
+</ul>
+<p>Frågan huruvida ett <a href="/sv/problem.html" class="text-link">problem</a> faktiskt existerar är av yttersta vikt, eftersom tillämpningen av enorma ansträngningar på att lösa icke-existerande problem på intet sätt är ett undantag utan ett ganska typiskt fall. Korrekt och precis formulering av problemet är det första och nödvändiga steget i varje systemstudie. Som välkänt kan en framgångsrik formulering av problemet vara likvärdig med halva lösningen.</p>
+<p>Steg 2. <strong>Definition av systemet</strong></p>
+<ul>
+  <li>Specificering av uppgifter.</li>
+  <li>Bestämning av observatörens position.</li>
+  <li>Definition av objektet.</li>
+  <li>Identifiering av element (bestämning av gränserna för systemets nedbrytning).</li>
+  <li>Identifiering av delsystem.</li>
+  <li>Definition av miljön.</li>
+</ul>
+<p>För att konstruera ett <a href="/sv/system.html" class="text-link">system</a> måste problemet sönderdelas i en mängd tydligt formulerade uppgifter. Vid ett stort system bildar dessa uppgifter en hierarki; vid ett komplext system bildar de ett spektrum — vilket betyder att helt olika uppgifter på olika språk kommer att lösas i förhållande till ett enda objekt. Observatörens position bestämmer i grunden kriteriet för problemets lösning. Att definiera objektet är bara vid första anblicken en lätt uppgift; i vissa fall utgör den studiens största svårighet.</p>
+<p>Steg 3. <strong>Analys av systemets struktur</strong></p>
+<ul>
+  <li>Bestämning av hierarkins nivåer (i stora system).</li>
+  <li>Bestämning av aspekter och språk (i komplexa system).</li>
+  <li>Bestämning av processer och funktioner (i dynamiska system).</li>
+  <li>Identifiering och specificering av styrningsprocesser och informationskanaler.</li>
+  <li>Specificering av delsystem.</li>
+  <li>Specificering av rutinprocesser (aktuella operationer) och utvecklingsprocesser (målinriktade).</li>
+</ul>
+<p>Godtycklig identifiering av delsystem och deras tillhörande processer dömer oundvikligen en systemstudie till misslyckande. Medan strukturen hos delsystemen i tekniska system — åtminstone i deras materiella del — är tydligt urskiljbar, är i system för ekonomisk styrning alla strukturella samband inte bara icke uppenbara utan också starkt dolda bakom relationer av administrativ underordning. Vid lösningen av aktuella problem i ekonomisk styrning fördunklar rutinprocedurer — både objektivt, i fråga om den kvantitativa fördelningen av ansträngningar, och subjektivt, i de organisatoriska befattningshavarnas medvetande — målen och utvecklingsprocesserna. Att identifiera och urskilja dessa mål och processer från rutinoperationer kräver inte bara rigorös logisk analys utan också effektiv kommunikation med styrningspersonalen.</p>
+<p>Steg 4. <strong>Formulering av det övergripande målet och systemkriteriet</strong></p>
+<ul>
+  <li>Identifiering av de mål som ålagts av supersystemet.</li>
+  <li>Identifiering av miljöns mål och begränsningar.</li>
+  <li>Formulering av det övergripande målet.</li>
+  <li>Bestämning av kriteriet.</li>
+  <li>Nedbrytning av mål och kriterier över delsystem.</li>
+  <li>Syntes av det övergripande kriteriet ur delsystemkriterier.</li>
+</ul>
+<p>Formuleringen av en organisations övergripande mål och särskilt konstruktionen av ett kriterium för systemets effektivitet är på intet sätt möjlig genom opinionsundersökningar; den utgör en komplex logisk procedur inom ramen för systemteorins begrepp, en som likväl kräver en subtil kunskap om det studerade objektets specifika ekonomi och teknik.</p>
+<p>Steg 5. <strong>Målnedbrytning, identifiering av resurs- och processkrav</strong></p>
+<ul>
+  <li>Formulering av mål av högsta rang.</li>
+  <li>Formulering av mål för aktuella processer.</li>
+  <li>Formulering av effektivitetsmål.</li>
+  <li>Formulering av utvecklingsmål.</li>
+  <li>Formulering av externa mål och begränsningar.</li>
+  <li>Identifiering av resurs- och processkrav.</li>
+</ul>
+<p>I stora och komplexa ekonomiska enheter (och det är just med sådana enheter som systemanalysen arbetar) är systemets övergripande mål så avlägset från de specifika medlen för dess uppnående att valet av en lösning kräver omfattande, arbetskrävande arbete för att länka samman målet med medlen för dess implementering genom målnedbrytning. Detta viktiga och arbetskrävande arbete är som regel centralt i systemanalysen. Det gav upphov till målträdsmetoden, som är systemanalysens främsta — om inte enda — instrumentella landvinning.</p>
+<p>Steg 6. <strong>Identifiering av resurser och processer; målsyntes nerifrån och upp</strong></p>
+<ul>
+  <li>Bedömning av befintlig teknologi och kapacitet.</li>
+  <li>Bedömning av resursernas aktuella tillstånd.</li>
+  <li>Bedömning av projekt som implementeras och planeras.</li>
+  <li>Bedömning av möjligheter till interaktion med andra system.</li>
+  <li>Bedömning av sociala faktorer.</li>
+  <li>Målsyntes nerifrån och upp.</li>
+</ul>
+<p>I ett betydande antal fall, särskilt vid hantering av icke-produktiva och särskilt icke-ekonomiska system (sjukvård, utbildning och en hel rad andra), är det inte möjligt att uttrycka målet och kriteriet för utvecklingseffektivitet uttryckligen genom logiskt resonerande. Analysvägen från "naturliga mänskliga behov" är oacceptabel för forskaren på grund av deras kontinuerliga utveckling och förändring. I sådana fall måste man i viss mån gå den traditionella vägen: från en analys av den aktuella situationen och den uppnådda nivån, genom sekventiell prognostisering.</p>
+<p>Steg 7. <strong>Prognostisering och analys av framtida förhållanden</strong></p>
+<ul>
+  <li>Analys av stabila trender i systemets utveckling.</li>
+  <li>Prognostisering av miljöns utveckling och förändring.</li>
+  <li>Förutsägelse av uppkomsten av nya faktorer som starkt påverkar systemets utveckling.</li>
+  <li>Analys av framtida resurser.</li>
+  <li>Heltäckande analys av interaktionen mellan framtida utvecklingsfaktorer.</li>
+  <li>Analys av möjliga förskjutningar i mål och kriterier.</li>
+</ul>
+<p>Systemanalysen arbetar som regel med utvecklingsperspektiv, ibland ganska avlägsna. Därför fäster sig det största intresset vid all information om framtiden — om framtida situationer, resurser, vetenskapliga och tekniska upptäckter och uppfinningar som fundamentalt kommer att förvandla ekonomiska system och de processer som sker inom dem, samt framtida system av sociala värderingar som väsentligt kommer att påverka förändringar i balansen och, i ett antal fall, transformationen av mål och kriterier. Av denna anledning är prognostisering — att erhålla information om framtiden med vetenskapliga metoder — den viktigaste och otvivelaktigt mest komplexa delen av systemanalysen.</p>
+<p>Steg 8. <strong>Utvärdering av mål och medel</strong></p>
+<ul>
+  <li>Beräkning av kriteriebaserade utvärderingar.</li>
+  <li>Bedömning av måls inbördes beroenden.</li>
+  <li>Bedömning av måls relativa betydelse.</li>
+  <li>Bedömning av resursbrist och kostnad.</li>
+  <li>Bedömning av externa faktorers inflytande.</li>
+  <li>Beräkning av heltäckande beräknade utvärderingar.</li>
+</ul>
+<p>En hel rad sociala, politiska, moraliska, etiska och andra faktorer som inte kan försummas i systemanalysen — eftersom de ibland utövar ett avgörande inflytande på formuleringen av mål och valet av medel för deras implementering, samt på bedömningen av resurser — kan i princip inte mätas kvantitativt. Det enda sättet att beakta dem är att erhålla experters och specialisters subjektiva bedömningar, både beträffande det aktuella problemet och beträffande ett brett spektrum av sammanlänkade problem. Eftersom systemanalysen som regel arbetar med ostrukturerade eller svagt strukturerade problem — det vill säga problem som saknar kvantitativa bedömningar — framstår erhållandet av expertutvärderingar och deras bearbetning som ett nödvändigt steg i systemanalysen för de flesta problem.</p>
+<p>Steg 9. <strong>Val av alternativ</strong></p>
+<ul>
+  <li>Analys av måls förenlighet.</li>
+  <li>Verifiering av måls fullständighet.</li>
+  <li>Eliminering av överflödiga mål.</li>
+  <li>Planering av alternativ för uppnåendet av enskilda mål.</li>
+  <li>Utvärdering och jämförelse av alternativ.</li>
+  <li>Kombinering av en uppsättning sammanlänkade alternativ.</li>
+</ul>
+<p>Diskrepansen mellan behoven och medlen för att tillfredsställa dem utgör en lag och den viktigaste stimulansen av ekonomisk utveckling. Eftersom målbegreppet är oskiljaktigt från begreppet medel för dess uppnående, är den centrala punkten i beslutsfattandet i systemanalysen beskärningen av mål — eliminering av de mål som bedöms som oväsentliga eller som saknar medel för uppnående — samt valet av specifika alternativ för uppnåendet av en sammanlänkad uppsättning av de viktigaste målen.</p>
+<p>I systemstudier av "ingenjörs"-typ och av relativt liten skala betraktas "val av alternativ" som den viktigaste, om inte enda, uppgiften i systemanalysen. Vid problem av ekonomisk styrning representerar beskärning av målträdet och valet av en sammanlänkad uppsättning alternativ en viktig uppgift, särskilt med tanke på att den vetenskapliga och tekniska utvecklingen, tillsammans med förändrade miljöförhållanden, genererar ett enormt antal alternativa åtgärder för att uppnå en uppsättning ekonomiska mål. Dessa åtgärder måste rymmas inom resursbegränsningarna, eftersom lagen om planerad utveckling av folkhushållet ålägger strikta gränser för fördelningen av resurser till stöd för enskilda delsystem i folkhushållet.</p>
+<p>Steg 10. <strong>Diagnos av det befintliga systemet</strong></p>
+<ul>
+  <li>Modellering av den teknologiska och ekonomiska processen.</li>
+  <li>Beräkning av potentiell och faktisk kapacitet.</li>
+  <li>Analys av kapacitetsförluster.</li>
+  <li>Identifiering av brister i organisationen av produktion och styrning.</li>
+  <li>Identifiering och analys av åtgärder för förbättring av organisationen.</li>
+</ul>
+<p>Problemen inom folkhushållets styrning som löses med systemanalysmetoder uppkommer inte i ett vacuum utan inom faktiskt existerande styrningsorgan, vanligtvis i deras sammanlänkade komplex. Systemanalysens uppgift är till största delen inte skapandet av ett nytt styrningsorgan utan förbättrandet av befintliga, att orientera dem mot problemlösning. I sådana fall behövs en diagnostisk analys av styrningsorganen för att identifiera deras möjligheter, brister och flaskhalsar i insamlingen och bearbetningen av information och i beslutsfattandet, med målet att eliminera dessa brister och bättre orientera systemet.</p>
+<p>Ett nytt system kommer att implementeras effektivt om det underlättar styrningsorganets arbete, hjälper att lösa aktuella problem och främjar uppnåendet av omedelbara mål. Därför är identifieringen av aktuella styrningsproblem och omedelbara mål också ett föremål för diagnostisk undersökning och analys av styrningsorgan. Denna undersökning innefattar en massundersökning av personalen hos det aktuella styrningsorganet, dess motparter, överordnade organisationer och underordnade organisationer, genom vilken den nödvändiga informationen identifieras och därefter analyseras. Detta ger grunden för att konstruera en välgrundad organisationsplan för implementeringen av det nydesignade systemet.</p>
+<p>Steg 11. <strong>Konstruktion av ett heltäckande utvecklingsprogram</strong></p>
+<ul>
+  <li>Formulering av åtgärder, projekt och program.</li>
+  <li>Bestämning av prioriteten hos mål och åtgärder för deras uppnående.</li>
+  <li>Fördelning av verksamhetsområden.</li>
+  <li>Fördelning av kompetensområden.</li>
+  <li>Utveckling av en heltäckande plan av åtgärder inom resurs- och tidsbegränsningar.</li>
+  <li>Tilldelning till ansvariga organisationer, chefer och genomförande parter.</li>
+</ul>
+<p>Som noterats tidigare erhålls systemanalysens resultat inom ramen för systemiska begrepp, och för att övergå till den praktiska planeringen av åtgärder måste de översättas till de ekonomiska kategoriernas språk. Som ett resultat av lösningen av systemanalysproblem för större folkhushållsfrågor — innefattande planer för vetenskaplig forskning, utveckling, kapitalinvesteringar och byggnation, samt utvecklingen av branscher och territorier — skapas heltäckande utvecklingsprogram. Dessa program fördelas över tiden, tilldelas olika genomförande parter; en struktur för styrning och samordning upprättas, och ett system av ansvar skapas.</p>
+<p>Steg 12. <strong>Design av en organisation för målets uppnående</strong></p>
+<ul>
+  <li>Definition av organisatoriska mål.</li>
+  <li>Formulering av organisatoriska funktioner.</li>
+  <li>Design av den organisatoriska strukturen.</li>
+  <li>Design av informationsmekanismer.</li>
+  <li>Design av driftslägen.</li>
+  <li>Design av mekanismer för materiella och moraliska incitament.</li>
+</ul>
+<p>I vissa fall kräver implementeringen av sådana heltäckande program skapandet av ett permanent eller tillfälligt styrningsorgan; i andra är systemanalysens mål att omkonstruera ett givet styrningsorgan. Systemanalysen har en uppsättning specifika metoder och tekniker för att designa effektiva, målinriktade styrningsorgan — det vill säga inriktade på skapandet och användningen av ett visst system inom folkhushållet.</p>
+</div>
+      </article>
+    </div>
+
+    <div class="links">
+  <div class="links-section">
+    <h2>Metodiker för systemanalys</h2>
+    <ul>
+      <li><a href="/sv/methodology_sa.html">Metodik för systemanalys</a></li>
+      <li><a href="/sv/quade_method.html">Quades metodik för systemanalys</a></li>
+      <li><a href="/sv/optner_method.html">Optners metodik för systemanalys</a></li>
+      <li><a href="/sv/young_method.html">Youngs metodik för systemanalys</a></li>
+      <li><a href="/sv/golubkov_method.html">Golubkovs metodik för systemanalys</a></li>
+    </ul>
+  </div>
+  <div class="links-section">
+    <h2>Litteratur</h2>
+    <ul>
+      <li><a href="/assets/systems_analysis_chernyak.pdf">Ladda ner boken: Systemanalys inom ekonomisk styrning. Tjernjak</a></li>
+      <li><a href="/sv/systems_analysis_book.html">Ladda ner litteratur om systemanalys</a></li>
+    </ul>
+  </div>
+  <div class="links-section">
+    <h2>Relaterade artiklar</h2>
+    <ul>
+      <li><a href="/sv/systems_analysis.html">Systemanalys</a></li>
+      <li><a href="/sv/decision_theory.html">Beslutsteori</a></li>
+      <li><a href="/sv/decision_making.html">Beslutsfattande</a></li>
+      <li><a href="/sv/choice.html">Beslut och val</a></li>
+      <li><a href="/sv/management.html">Styrning</a></li>
+    </ul>
+  </div>
+</div>
+  </main>
+
+  <nav class="breadcrumbs" aria-label="Brödsmuler">
+    <a href="/sv/">Start</a> <span aria-hidden="true">/</span>
+    <a href="/sv/systems_analysis.html">Systemanalys</a> <span aria-hidden="true">/</span>
+    <a href="#top" id="scroll-to-top" class="breadcrumb-current" aria-current="page">Tjernjaks metodik</a>
+  </nav>
+
+  <footer class="footer">
+    <button type="button" class="theme-toggle theme-toggle-mobile" id="theme-toggle-mobile" aria-label="Växla tema"></button>
+    <span class="footer-info">systems-analysis.info 2026</span> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://t.me/systems_analysis_en">Telegram</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://www.youtube.com/@systems_analysis">YouTube</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/chernyak_method.html">English</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/languages.html">Languages</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/sv/map.html">sitemap</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Växla tema"></button>
+  </footer>
+
+</div>
+
+<script src="../js/main.js"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112335795', 'ym');
+
+    ym(112335795, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/112335795" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HBP7T426JN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HBP7T426JN');
+</script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ye96gtm77k");
+</script>
+</body>
+</html>

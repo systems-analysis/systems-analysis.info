@@ -28,6 +28,9 @@
     <loc>https://systems-analysis.info/bn/sitemap.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://systems-analysis.info/cs/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://systems-analysis.info/de/sitemap.xml</loc>
   </sitemap>
   <sitemap>
@@ -86,6 +89,9 @@
   </sitemap>
   <sitemap>
     <loc>https://systems-analysis.info/sitemap/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://systems-analysis.info/sv/sitemap.xml</loc>
   </sitemap>
   <sitemap>
     <loc>https://systems-analysis.info/th/sitemap.xml</loc>

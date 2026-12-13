@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Beslutsproblem</title>
+<meta name="description" content="Beslutsproblemet består i att bilda en mängd möjliga alternativ som löser en problemsituation under befintliga begränsningar, och att bland dem välja det enda bästa eller flera föredragna alternativ som uppfyller kraven.">
+<meta name="keywords" content="alternativ,beslut,systemanalys,begränsningar,problem,mål,val,kriterium,preferenser">
+<link rel="canonical" href="https://systems-analysis.info/sv/decision_theory_model.html">
+<link rel="alternate" hreflang="ru" href="https://systems-analysis.info/ru/decision_theory_model.html">
+<link rel="alternate" hreflang="en" href="https://systems-analysis.info/decision_theory_model.html">
+<link rel="alternate" hreflang="sv" href="https://systems-analysis.info/sv/decision_theory_model.html">
+<meta property="og:title" content="Beslutsproblem">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://systems-analysis.info/sv/decision_theory_model.html">
+<meta property="og:image" content="https://systems-analysis.info/assets/mesh_1440-illustration.jpg">
+<meta property="og:description" content="Beslutsproblemet består i att bilda en mängd möjliga alternativ som löser en problemsituation under befintliga begränsningar, och att bland dem välja det enda bästa eller flera föredragna alternativ som uppfyller kraven.">
+<meta property="og:site_name" content="systems-analysis.info">
+<meta property="og:locale" content="sv_SE">
+<meta name="theme-color" content="#fff" id="theme-color">
+<link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="shortcut icon" href="/images/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="System">
+<link rel="manifest" href="/images/site.webmanifest">
+<script src="../js/theme-init.js"></script>
+<link rel="stylesheet" href="../css/styles.css">
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://systems-analysis.info/sv/decision_theory_model.html#article",
+    "headline": "Beslutsproblem",
+    "description": "Beslutsproblemet består i att bilda en mängd möjliga alternativ som löser en problemsituation under befintliga begränsningar, och att bland dem välja det enda bästa eller flera föredragna alternativ som uppfyller kraven.",
+    "url": "https://systems-analysis.info/sv/decision_theory_model.html",
+    "image": "https://systems-analysis.info/assets/mesh_1440-illustration.jpg",
+    "inLanguage": "sv",
+    "author": {
+        "@id": "https://dmitrishin.github.io/#yuriy-dmitrishin"
+    },
+    "publisher": {
+        "@id": "https://systems-analysis.info/#org"
+    },
+    "isPartOf": {
+        "@id": "https://systems-analysis.info/sv/#website"
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://systems-analysis.info/sv/decision_theory_model.html"
+    },
+    "keywords": [
+        "alternativ",
+        "beslut",
+        "systemanalys",
+        "begränsningar",
+        "problem",
+        "mål",
+        "val",
+        "kriterium",
+        "preferenser"
+    ],
+    "datePublished": "2018-01-01",
+    "dateModified": "2026-04-01",
+    "about": {
+        "@type": "DefinedTerm",
+        "name": "Beslutsproblem",
+        "description": "Att bilda en mängd möjliga alternativ som löser en problemsituation under befintliga begränsningar, och att bland dem välja det bästa.",
+        "sameAs": [
+            "https://systems-analysis.info/wiki/Задача_принятия_решения",
+            "https://systems-analysis.info/eng/Decision_problem"
+        ]
+    }
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Start",
+            "item": "https://systems-analysis.info/sv/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Beslutsteori",
+            "item": "https://systems-analysis.info/sv/decision_theory.html"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Beslutsproblem"
+        }
+    ]
+}
+</script>
+</head>
+<body>
+<div class="wrap" id="top" tabindex="-1">
+
+  <header class="header">
+    <nav class="nav" aria-label="Huvudnavigering">
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false">Meny</button>
+      <div class="nav-links" data-template-slot="nav-links">
+        <a href="/sv/">Start</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/sections.html">Avsnitt</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/int/">Wiki</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/books.html">Böcker</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/sv/catalog.html">Katalog</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/decision_theory_model.html">English</a>
+        <span aria-hidden="true">&middot;</span>
+        <button type="button" class="theme-toggle nav-theme-toggle" id="theme-toggle-nav" aria-label="Växla tema"></button>
+        <span aria-hidden="true">&middot;</span>
+        <button type="button" class="font-toggle nav-font-toggle" id="font-toggle-nav" aria-label="Växla typsnitt"></button>
+      </div>
+    </nav>
+    <h1 class="article-title" data-template-slot="page-heading">Beslutsproblem</h1>
+    <div class="article-desc" data-template-slot="page-intro"></div>
+  </header>
+
+  <main>
+    <div class="content">
+      <article class="note">
+<div class="note-text" data-template-slot="article-content">
+          <p>Formulering av <strong>beslutsproblemet</strong></p>
+<p>Beslutsproblemet består i att bilda en mängd möjliga alternativ som löser en problemsituation under befintliga begränsningar, och att bland dessa alternativ välja ett enda bästa eller flera föredragna alternativ som uppfyller de krav som ställs på dem. Formellt kan beslutsproblemet D skrivas i följande generaliserade form:</p>
+<p>D = ⟨F, A, X, G, P⟩</p>
+<p>Där:</p>
+<p>F är formuleringen av beslutsproblemet, som innefattar en innehållslig beskrivning av det aktuella <a href="/sv/problem.html" class="text-link">problemet</a> och, om nödvändigt, dess modellrepresentation, definitionen av det mål eller de mål som ska uppnås samt krav på formen av det slutliga resultatet;</p>
+<p>A är mängden av möjliga alternativ bland vilka valet görs. Dessa kan vara faktiskt existerande alternativ, som beroende på problemets kontext antar formen av objekt, kandidater, sätt att uppnå målet, åtgärder, beslut och liknande, eller en hypotetisk mängd av alla teoretiskt möjliga alternativ, som till och med kan vara oändlig. Ett val uppstår endast när det finns minst två möjliga alternativ för att lösa problemet;</p>
+<p>X är mängden av attribut (egenskaper, parametrar) som beskriver alternativen och deras särskiljande kännetecken. Attributen innefattar dels objektiva indikatorer som kännetecknar vissa egenskaper inneboende i alternativen och som som regel kan mätas, dels subjektiva bedömningar som vanligtvis görs enligt speciellt utvalda eller konstruerade kriterier och som återspeglar drag hos alternativen som är viktiga för deltagarna i valet;</p>
+<p>G är mängden av villkor som begränsar domänen av tillåtna alternativ för lösning av problemet. Begränsningar kan beskrivas antingen innehållsligt eller specificeras i form av vissa formella krav på alternativen och/eller deras attribut. Det kan till exempel vara begränsningar på värdena hos ett givet attribut, varierande grad av attributets relevans (uttryckskraft) för olika alternativ, eller omöjligheten att samtidigt kombinera vissa attributvärden för faktiskt existerande alternativ;</p>
+<p>P representerar preferenserna hos en eller flera beslutsfattare, vilka tjänar som grund för att utvärdera och jämföra möjliga alternativ för lösning av problemet, att välja tillåtna alternativ samt att finna det bästa eller acceptabla alternativet. Ganska ofta omvandlas, för att förenkla formuleringen av beslutsproblemet, en del av informationen som beskriver beslutsfattarens preferenser till begränsningar.</p>
+<p>Faktorerna som kännetecknar en problemsituation indelas konventionellt i två grupper: kontrollerbara och okontrollerbara.</p>
+<ul>
+  <li>Kontrollerbara faktorer, vars val beror på beslutsfattaren, är i grunden de uppställda målen, alternativen för att uppnå dem, de subjektiva bedömningarna av alternativen samt graden av målets uppnående.</li>
+</ul>
+<ul>
+  <li>Okontrollerbara faktorer beror inte av beslutsfattaren. De bestämmer alternativens objektiva attribut och fastställer delvis begränsningar på valet av möjliga alternativ.</li>
+</ul>
+<p><strong>Faktorer indelas också i:</strong></p>
+<ul>
+  <li>deterministiska, med kända och/eller förutbestämda exakta kännetecken;</li>
+  <li>probabilistiska, eller stokastiska, med kända och/eller förutbestämda slumpmässiga kännetecken;</li>
+  <li>osäkra, eller okända, med vagt definierade och/eller okända kännetecken, men ibland med ett känt variationsområde för sina värden.</li>
+</ul>
+</div>
+      </article>
+    </div>
+    <div class="links">
+  <div class="links-section">
+    <h2>Relaterade artiklar</h2>
+    <ul>
+      <li><a href="/sv/decision_theory.html">Beslutsteori</a></li>
+    </ul>
+  </div>
+</div>
+  </main>
+
+  <nav class="breadcrumbs" aria-label="Brödsmuler">
+    <a href="/sv/">Start</a> <span aria-hidden="true">/</span>
+    <a href="/sv/decision_theory.html">Beslutsteori</a> <span aria-hidden="true">/</span>
+    <a href="#top" id="scroll-to-top" class="breadcrumb-current" aria-current="page">Beslutsproblem</a>
+  </nav>
+
+  <footer class="footer">
+    <button type="button" class="theme-toggle theme-toggle-mobile" id="theme-toggle-mobile" aria-label="Växla tema"></button>
+    <span class="footer-info">systems-analysis.info 2026</span> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://t.me/systems_analysis_en">Telegram</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://www.youtube.com/@systems_analysis">YouTube</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/decision_theory_model.html">English</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/languages.html">Languages</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/sv/map.html">sitemap</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Växla tema"></button>
+  </footer>
+
+</div>
+
+<script src="../js/main.js"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112335795', 'ym');
+
+    ym(112335795, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/112335795" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HBP7T426JN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HBP7T426JN');
+</script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ye96gtm77k");
+</script>
+</body>
+</html>

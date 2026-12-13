@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Požadavky</title>
+<meta name="description" content="Požadavky definují, co musí produkt dělat — dokumentované očekávání výsledku realizace projektu.">
+<meta name="keywords" content="požadavky,systémové inženýrství">
+<link rel="canonical" href="https://systems-analysis.info/cs/requirements.html">
+<link rel="alternate" hreflang="ru" href="https://systems-analysis.info/ru/requirements.html">
+<link rel="alternate" hreflang="en" href="https://systems-analysis.info/requirements.html">
+<link rel="alternate" hreflang="cs" href="https://systems-analysis.info/cs/requirements.html">
+<meta property="og:title" content="Požadavky">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://systems-analysis.info/cs/requirements.html">
+<meta property="og:image" content="https://systems-analysis.info/assets/mesh_1440-illustration.jpg">
+<meta property="og:description" content="Požadavky definují, co musí produkt dělat — dokumentované očekávání výsledku realizace projektu.">
+<meta property="og:site_name" content="systems-analysis.info">
+<meta property="og:locale" content="cs_CZ">
+<meta name="theme-color" content="#fff" id="theme-color">
+<link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="shortcut icon" href="/images/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="System">
+<link rel="manifest" href="/images/site.webmanifest">
+<script src="../js/theme-init.js"></script>
+<link rel="stylesheet" href="../css/styles.css">
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://systems-analysis.info/cs/requirements.html#article",
+    "headline": "Požadavky",
+    "description": "Požadavky definují, co musí produkt dělat — dokumentované očekávání výsledku realizace projektu.",
+    "url": "https://systems-analysis.info/cs/requirements.html",
+    "image": "https://systems-analysis.info/assets/mesh_1440-illustration.jpg",
+    "inLanguage": "cs",
+    "author": {
+        "@id": "https://dmitrishin.github.io/#yuriy-dmitrishin"
+    },
+    "publisher": {
+        "@id": "https://systems-analysis.info/#org"
+    },
+    "isPartOf": {
+        "@id": "https://systems-analysis.info/cs/#website"
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://systems-analysis.info/cs/requirements.html"
+    },
+    "keywords": [
+        "požadavky",
+        "systémové inženýrství"
+    ],
+    "datePublished": "2018-01-01",
+    "dateModified": "2026-12-12"
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Hlavní strana",
+            "item": "https://systems-analysis.info/cs/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Požadavky"
+        }
+    ]
+}
+</script>
+</head>
+<body>
+<div class="wrap" id="top" tabindex="-1">
+
+  <header class="header">
+    <nav class="nav" aria-label="Hlavní navigace">
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false">Menu</button>
+      <div class="nav-links" data-template-slot="nav-links">
+        <a href="/cs/">Hlavní strana</a>
+        <span aria-hidden="true">·</span>
+        <a href="/cs/sections.html">Oddíly</a>
+        <span aria-hidden="true">·</span>
+        <a href="/int/">Wiki</a>
+        <span aria-hidden="true">·</span>
+        <a href="/cs/books.html">Knihy</a>
+        <span aria-hidden="true">·</span>
+        <a href="/cs/catalog.html">Katalog</a>
+        <span aria-hidden="true">·</span>
+        <a href="/requirements.html">English</a>
+        <span aria-hidden="true">·</span>
+        <button type="button" class="theme-toggle nav-theme-toggle" id="theme-toggle-nav" aria-label="Změnit motiv"></button>
+        <span aria-hidden="true">·</span>
+        <button type="button" class="font-toggle nav-font-toggle" id="font-toggle-nav" aria-label="Změnit písmo"></button>
+      </div>
+    </nav>
+    <h1 class="article-title" data-template-slot="page-heading">Požadavky</h1>
+    <div class="article-desc" data-template-slot="page-intro"></div>
+  </header>
+
+  <main>
+    <div class="content">
+      <article class="note">
+<div class="note-text" data-template-slot="article-content">
+<p><strong>Požadavky</strong> definují, co musí produkt dělat — dokumentované očekávání výsledku realizace projektu. Tento dokument zachycuje očekávání zákazníka i vývojáře ohledně programu, jeho funkcí a projektu jako celku. Požadavky zahrnují charakteristiky, náklady, harmonogram a rizika. Požadavky tedy představují vyjádření toho, co je třeba vyvinout, nebo přesný kvantitativní popis toho, co očekáváte získat v důsledku realizace projektu. Špatná definice požadavků je hlavní příčinou problémů při provádění projektu.</p>
+<p>Požadavky specifikují, co je třeba udělat, jak dobře a za jakých omezení. Jsou-li požadavky chybné, budou chybné projekt i produkt. Požadavky, omezení a předpoklady rozkládají problém na části. To určuje celkový úspěch projektu.</p>
+<p><strong>Druhy požadavků:</strong></p>
+<ul>
+  <li>Funkční požadavky definují, co musí daný prvek systému dělat.</li>
+  <li>Výkonnostní požadavky definují kvantitativní parametry odpovídajících funkcí prováděných systémem.</li>
+  <li>Omezující požadavky vyplývají z omezení provozního režimu, podmínek prostředí, bezpečnostních hledisek nebo regulatorních požadavků.</li>
+  <li>Verifikační požadavky poskytují jistotu, že systém má specifikované charakteristiky ve svém skutečném provozním prostředí.</li>
+  <li>Rozhranové požadavky definují funkce, charakteristiky, tolerance a omezení všech rozhraní.</li>
+  <li>Provozní požadavky specifikují provozní připravenost systému se zaměřením na výkonnost systému a zároveň definují, jak systém interaguje s uživateli.</li>
+</ul>
+<p>V anglicky psané literatuře se pro zapamatování charakteristik dobrých požadavků používá akronym SMART.</p>
+<ul>
+  <li>Specific (konkrétní) — požadavky se musí týkat jen jedné vlastnosti projektu či charakteristiky systému. Mají být formulovány v pojmech toho, co je třeba udělat a jak dobře, nikdy však v pojmech možného řešení — jak to udělat.</li>
+  <li>Measurable (měřitelné) — měřitelný parametr je vyjádřen objektivně a kvantitativně.</li>
+  <li>Achievable (dosažitelné) — požadavek musí být technicky dosažitelný za přiměřené náklady.</li>
+  <li>Relevant (relevantní) — požadavek musí odpovídat zvolené úrovni systému.</li>
+  <li>Traceable (sledovatelné) — požadavky nižší úrovně musí explicitně vyplývat z požadavků vyšší úrovně a/nebo být jimi podporovány. Požadavky bez „rodičovských“ požadavků se považují za „sirotky“ a musí být posouzeny z hlediska nutnosti jejich implementace.</li>
+</ul>
+<p>Nezbytnost. Existuje-li pochybnost, zda je požadavek potřebný, stačí se zeptat: „Jaká újma postihne systém, není-li tento požadavek zahrnut do seznamu?“ Nemáte-li odpověď, je požadavek pravděpodobně zbytečný.</p>
+<p>Ověřitelnost. Jakmile je požadavek formulován, je třeba určit, jak jej lze ověřit. K tomu je nutné zvolit odpovídající kritérium shody.</p>
+<p>Dosažitelnost. Aby byl požadavek dosažitelný, musí být technicky proveditelný v daném harmonogramu a rozpočtu s přihlédnutím k doplňkovým omezením. Existuje-li nejistota o technické proveditelnosti požadavku, je třeba provést odpovídající studii či další zkoumání. Přetrvává-li nejistota i poté, je třeba formulovat <a href="/cs/goal.html" class="text-link">cíl</a>, nikoli požadavek. Je zřejmé, že i když je požadavek technicky proveditelný, může být nedosažitelný kvůli nákladům, harmonogramu či jiným omezením, jako je hmotnost. Je bezpředmětné formulovat požadavek na něco, co je nemožné provést; je třeba být pragmatický.</p>
+<p>Srozumitelnost. Každý požadavek musí vyjadřovat jedinou myšlenku a být stručný a jednoduchý. Je důležité, aby požadavek byl jasný a jednoznačný. Dobré požadavky často nepotřebují nic víc než jednoduché věty.</p>
+<p>Požadavek by měl být vyjádřen pozitivním způsobem a nikdy by neměl začínat negací. Musí být gramaticky správný, bez tiskových chyb a opomenutí. Na všech úrovních <a href="/cs/system.html" class="text-link">systému</a> je třeba používat konzistentní terminologii.</p>
+</div>
+      </article>
+    </div>
+<div class="links">
+  <div class="links-section">
+    <h2>Související články</h2>
+    <ul>
+      <li><a href="/cs/systems_engineering.html">Systémové inženýrství</a></li>
+      <li><a href="/cs/life_cycle.html">Životní cyklus</a></li>
+    </ul>
+  </div>
+</div>
+  </main>
+
+  <nav class="breadcrumbs" aria-label="Popis navigace">
+    <a href="/cs/">Hlavní strana</a> <span aria-hidden="true">/</span>
+    <a href="#top" id="scroll-to-top" class="breadcrumb-current" aria-current="page">Požadavky</a>
+  </nav>
+
+  <footer class="footer">
+    <button type="button" class="theme-toggle theme-toggle-mobile" id="theme-toggle-mobile" aria-label="Změnit motiv"></button>
+    <span class="footer-info">systems-analysis.info 2026</span> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://t.me/systems_analysis_en">Telegram</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://www.youtube.com/@systems_analysis">YouTube</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/requirements.html">English</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/languages.html">Languages</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/cs/map.html">sitemap</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Změnit motiv"></button>
+  </footer>
+
+</div>
+
+<script src="../js/main.js"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112335795','ym');
+
+    ym(112335795, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/112335795" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HBP7T426JN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HBP7T426JN');
+</script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ye96gtm77k");
+</script>
+</body>
+</html>

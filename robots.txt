@@ -59,6 +59,7 @@ Sitemap: https://systems-analysis.info/ar/sitemap.xml
 Sitemap: https://systems-analysis.info/assets/sitemap.xml
 Sitemap: https://systems-analysis.info/bg/sitemap.xml
 Sitemap: https://systems-analysis.info/bn/sitemap.xml
+Sitemap: https://systems-analysis.info/cs/sitemap.xml
 Sitemap: https://systems-analysis.info/de/sitemap.xml
 Sitemap: https://systems-analysis.info/es/sitemap.xml
 Sitemap: https://systems-analysis.info/fa/sitemap.xml
@@ -72,12 +73,14 @@ Sitemap: https://systems-analysis.info/ko/sitemap.xml
 Sitemap: https://systems-analysis.info/md/eng/sitemap.xml
 Sitemap: https://systems-analysis.info/md/int/sitemap.xml
 Sitemap: https://systems-analysis.info/md/wiki/sitemap.xml
+Sitemap: https://systems-analysis.info/md/wikidata/sitemap.xml
 Sitemap: https://systems-analysis.info/pl/sitemap.xml
 Sitemap: https://systems-analysis.info/pt/sitemap.xml
 Sitemap: https://systems-analysis.info/publications/sitemap.xml
 Sitemap: https://systems-analysis.info/ro/sitemap.xml
 Sitemap: https://systems-analysis.info/ru/sitemap.xml
 Sitemap: https://systems-analysis.info/sitemap/sitemap.xml
+Sitemap: https://systems-analysis.info/sv/sitemap.xml
 Sitemap: https://systems-analysis.info/th/sitemap.xml
 Sitemap: https://systems-analysis.info/tl/sitemap.xml
 Sitemap: https://systems-analysis.info/tr/sitemap.xml

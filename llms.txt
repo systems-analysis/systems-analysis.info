@@ -4,7 +4,7 @@
 
 This file is a detailed routing layer for language models and agents. Select the user's language first, then select the content layer and the subject. Use the static public site for authored overviews, classical methodologies, literature pages, publications, and stable thematic reading paths. Use the wiki branches for encyclopedic expansion, section catalogs, semantic networks, literature indexes, categories, terminology, and multilingual discovery.
 
-Russian content uses the public root and `/wiki/`; English content uses `/` and `/eng/`; Spanish combines `/es/` with the Spanish master catalog in `/int/`; Japanese combines `/ja/` with the Japanese master catalog in `/int/`; Arabic combines `/ar/` with the Arabic master catalog in `/int/`; Persian combines `/fa/` with the Persian master catalog in `/int/`; other languages primarily use `/int/`, language categories, and language-specific sitemap routes. Russian, English, Spanish, Arabic, and Persian have developed static article trees. The Japanese static branch provides a complete static article tree with the same subject coverage as the other full static languages, so prefer the `/ja/` page for a topic when it exists and fall back to `/int/` otherwise. Several other languages have compact public landing pages, but a language listed in the global sitemap must not be assumed to have a complete static article tree.
+Russian content uses the public root and `/wiki/`; English content uses `/` and `/eng/`; Spanish combines `/es/` with the Spanish master catalog in `/int/`; Japanese combines `/ja/` with the Japanese master catalog in `/int/`; Arabic combines `/ar/` with the Arabic master catalog in `/int/`; Persian combines `/fa/` with the Persian master catalog in `/int/`; Swedish combines `/sv/` with the Swedish master catalog in `/int/`; Czech combines `/cs/` with the Czech master catalog in `/int/`; other languages primarily use `/int/`, language categories, and language-specific sitemap routes. Russian, English, and every other public language folder — Spanish, Japanese, Portuguese, French, German, Chinese, Korean, Turkish, Italian, Indonesian, Hindi, Bengali, Polish, Tagalog, Vietnamese, Romanian, Hungarian, Bulgarian, Thai, Arabic, Persian, Swedish, and Czech — have developed complete static article trees with the same subject coverage, so prefer a language's static page for a topic when it exists and fall back to `/int/` otherwise. A language present only in the international wiki must not be assumed to have a complete static article tree.
 
 Choose the routing structure by task: use a section catalog for a curated subject overview; a semantic network for concept relationships; a literature page for sources and further reading; a category for broad discovery of all classified pages; a local static map for the authored article hierarchy; a language sitemap for language-specific routing; and XML sitemaps only for exhaustive crawling. To find every language version of one topic, open its hub page at `/wikidata/<English_title>` instead of searching each wiki separately. AI and LLM content is one peer subject branch within the wider systems-analysis architecture and must not be treated as the default route for unrelated requests. `/wikidata/` is not Wikidata.org.
 
@@ -62,7 +62,7 @@ Per-branch mirror inventory as of 2026-11-25; each branch's Markdown sitemap lin
 
 Mirror inventories and wiki XML sitemaps are built differently: a wiki sitemap also enumerates non-article routes such as `Category:` pages, so an XML sitemap total is not a count of Markdown files. Use each branch's Markdown sitemap to know what is readable as Markdown.
 
-Routing structure reviewed against the site's global, Russian-wiki, English-wiki, international-wiki, and local static maps on 2026-08-22. The `/wikidata/` hub section was added on 2026-11-22. The static folder structure, the per-branch Markdown-mirror inventory, the hub inventory, the Japanese article sections, and the Chinese Data Science page were verified against the live site on 2026-11-25.
+Routing structure reviewed against the site's global, Russian-wiki, English-wiki, international-wiki, and local static maps on 2026-08-22. The `/wikidata/` hub section was added on 2026-11-22. The static folder structure, the per-branch Markdown-mirror inventory, the hub inventory, the Japanese article sections, and the Chinese Data Science page were verified against the live site on 2026-11-25. The Swedish static branch sections were added on 2026-12-12; the developed-tree language list and the Spanish-folder exception note were corrected the same day. The Czech static branch sections were added on 2026-12-12.
 
 ## Language hub (`/wikidata/`)
 
@@ -1915,6 +1915,164 @@ Hub inventory as of 2026-11-25: 253 hub pages, one per topic, each named by the 
 - [Requirements](https://systems-analysis.info/fa/requirements.html): Requirements definition, analysis, and management for systems.
 
 
+## Static public site — Swedish entry points
+- [Swedish home](https://systems-analysis.info/sv/): Main entry point to the Swedish static public site.
+- [Swedish public catalog](https://systems-analysis.info/sv/catalog.html): Compact top-level router to the Swedish static collection and Swedish international-wiki catalog.
+- [Swedish static sections](https://systems-analysis.info/sv/sections.html): Thematic taxonomy of the Swedish authored article collection.
+- [Swedish static site map](https://systems-analysis.info/sv/map.html): Hierarchical index of the seven principal Swedish static branches and their individual articles.
+- [Swedish books](https://systems-analysis.info/sv/books.html): Swedish-language book and literature catalog for systems analysis and operations research.
+- [Data Science — Swedish](https://systems-analysis.info/sv/data_science.html): Swedish static introduction to data science and its relationship to analysis and decision-making.
+
+## Static public site — Swedish: Systems analysis
+- [Systems analysis overview](https://systems-analysis.info/sv/systems_analysis.html): Core authored overview of systems analysis as a discipline and method of inquiry.
+- [Systems-analysis methodology](https://systems-analysis.info/sv/methodology_sa.html): General methodology and sequence of systems-analysis work.
+- [Chernyak's systems analysis](https://systems-analysis.info/sv/systems_analysis_ch.html): Presentation of A. Ya. Chernyak's treatment of systems analysis.
+- [Cleland and King's systems analysis](https://systems-analysis.info/sv/systems_analysis_clelandking.html): Presentation of the systems-analysis approach associated with David Cleland and William King.
+- [Golubkov's systems analysis](https://systems-analysis.info/sv/systems_analysis_golubkov.html): Presentation of E. P. Golubkov's approach to systems analysis.
+- [Nikanorov's systems analysis](https://systems-analysis.info/sv/systems_analysis_nikanorov.html): Presentation of S. P. Nikanorov's conceptual and methodological approach.
+- [Optner's systems analysis](https://systems-analysis.info/sv/systems_analysis_optner.html): Presentation of Stanford Optner's systems-analysis approach.
+- [Pospelov's systems analysis](https://systems-analysis.info/sv/systems_analysis_pospelov.html): Presentation of G. S. Pospelov's approach to systems analysis.
+- [Peregudov and Tarasenko's systems analysis](https://systems-analysis.info/sv/systems_analysis_pt.html): Presentation of the systems-analysis approach of F. I. Peregudov and F. P. Tarasenko.
+- [Quade's systems analysis](https://systems-analysis.info/sv/systems_analysis_q.html): Presentation of Edward Quade's systems-analysis approach.
+- [Systems-analysis literature](https://systems-analysis.info/sv/systems_analysis_book.html): Books and literature supporting the static systems-analysis branch.
+- [Chernyak methodology](https://systems-analysis.info/sv/chernyak_method.html): Detailed routing page for Chernyak's systems-analysis methodology.
+- [Golubkov methodology](https://systems-analysis.info/sv/golubkov_method.html): Detailed routing page for Golubkov's systems-analysis methodology.
+- [Optner methodology](https://systems-analysis.info/sv/optner_method.html): Detailed routing page for Optner's systems-analysis methodology.
+- [Quade methodology](https://systems-analysis.info/sv/quade_method.html): Detailed routing page for Quade's systems-analysis methodology.
+- [Young methodology](https://systems-analysis.info/sv/young_method.html): Detailed routing page for Young's systems-analysis methodology.
+- [Systems analysis in economics](https://systems-analysis.info/sv/economics.html): Application of systems analysis to economic problems and economic systems.
+- [Problem](https://systems-analysis.info/sv/problem.html): Concept of a problem as an initiating construct in systems analysis.
+- [Goal](https://systems-analysis.info/sv/goal.html): Concept of a goal and goal formulation in systems analysis.
+
+## Static public site — Swedish: Operations research
+- [Operations research overview](https://systems-analysis.info/sv/operation_research.html): Core authored overview of operations research, its purpose, and its problem classes.
+- [Operations-research methodology](https://systems-analysis.info/sv/methodology_or.html): Methodological structure and stages of operations-research studies.
+- [Operations-research models](https://systems-analysis.info/sv/operation_research_model.html): Model types and modeling principles used in operations research.
+- [Ackoff and Sasieni](https://systems-analysis.info/sv/operation_research_as.html): Operations-research concepts and methodology associated with Russell Ackoff and Maurice Sasieni.
+- [Churchman, Ackoff, and Arnoff](https://systems-analysis.info/sv/operation_research_caa.html): Classical operations-research treatment associated with Churchman, Ackoff, and Arnoff.
+- [Gvishiani](https://systems-analysis.info/sv/operation_research_gv.html): Presentation of D. M. Gvishiani's account of operations research and systems methods.
+- [Moder and Elmaghraby](https://systems-analysis.info/sv/operation_research_me.html): Project-network and operations-research treatment associated with Moder and Elmaghraby.
+- [Wentzel](https://systems-analysis.info/sv/operation_research_ve.html): Presentation of E. S. Wentzel's approach to operations research.
+- [Wagner](https://systems-analysis.info/sv/operation_research_vg.html): Presentation of Harvey Wagner's principles of operations research.
+- [Operations-research literature](https://systems-analysis.info/sv/operation_research_book.html): Books and literature supporting the static operations-research branch.
+- [Operation](https://systems-analysis.info/sv/operation.html): Definition of an operation as the central object of operations research.
+
+## Static public site — Swedish: Decision theory
+- [Decision theory overview](https://systems-analysis.info/sv/decision_theory.html): Core authored overview of decision theory and decision problems.
+- [Decision-making](https://systems-analysis.info/sv/decision_making.html): Decision-making as a process, activity, and subject of analysis.
+- [Decision-making problem](https://systems-analysis.info/sv/decision_theory_model.html): Formal structure and model of a decision-making problem.
+- [Decision and choice](https://systems-analysis.info/sv/choice.html): Concepts of decision, choice, alternatives, and selection.
+- [Criterion](https://systems-analysis.info/sv/criterion.html): Definition and role of a criterion in evaluation and choice.
+- [System evaluation criteria](https://systems-analysis.info/sv/criterion_system.html): Criteria systems and multi-criterion evaluation of alternatives or systems.
+- [Optimization](https://systems-analysis.info/sv/optimization.html): Optimization as a decision and operations-research procedure.
+
+## Static public site — Swedish: Modeling
+- [Modeling overview](https://systems-analysis.info/sv/modelling.html): Core authored overview of modeling and its role in systems research.
+- [Model](https://systems-analysis.info/sv/model.html): Definition, purpose, properties, and uses of a model.
+- [Ideal and material models](https://systems-analysis.info/sv/model_am.html): Classification and comparison of ideal and material models.
+- [Modeling process](https://systems-analysis.info/sv/modeling_process.html): Stages and logic of the general modeling process.
+- [Mathematical-modeling process](https://systems-analysis.info/sv/mathmodeling_process.html): Stages of constructing, studying, validating, and applying a mathematical model.
+
+## Static public site — Swedish: Systems theory and systems thinking
+- [System](https://systems-analysis.info/sv/system.html): Core authored overview of the system concept and systems theory.
+- [Concept of system](https://systems-analysis.info/sv/system_terminus.html): Origin, meaning, and use of the term and concept of a system.
+- [Definitions of a system](https://systems-analysis.info/sv/system_def.html): Comparison of definitions and interpretations of a system.
+- [Regularities of systems](https://systems-analysis.info/sv/system_ol.html): General regularities, properties, and patterns observed in systems.
+- [Systems research](https://systems-analysis.info/sv/systems_research.html): Systems research as an interdisciplinary mode of inquiry.
+- [Systems approach](https://systems-analysis.info/sv/systems_thinking.html): Systems approach and systems thinking as principles for studying complex objects.
+
+## Static public site — Swedish: Management and planning
+- [Management](https://systems-analysis.info/sv/management.html): Core authored overview of management, control, and organized activity.
+- [Planning](https://systems-analysis.info/sv/planning.html): Planning as a management function and decision process.
+- [Plan](https://systems-analysis.info/sv/plan.html): Definition, structure, and role of a plan.
+- [Activity](https://systems-analysis.info/sv/action.html): Activity as a purposeful system and object of management.
+
+## Static public site — Swedish: Systems engineering
+- [Systems engineering overview](https://systems-analysis.info/sv/systems_engineering.html): Core authored overview of systems engineering for complex technical and organizational systems.
+- [Systems-engineering management](https://systems-analysis.info/sv/management_se.html): Management processes and coordination within systems engineering.
+- [System concept](https://systems-analysis.info/sv/conception.html): Concept development and conceptual definition of a system.
+- [System life cycle](https://systems-analysis.info/sv/life_cycle.html): Life-cycle stages and their role in systems engineering.
+- [Requirements](https://systems-analysis.info/sv/requirements.html): Requirements definition, analysis, and management for systems.
+
+## Static public site — Czech entry points
+- [Czech home](https://systems-analysis.info/cs//): Main entry point to the Czech static public site.
+- [Czech public catalog](https://systems-analysis.info/cs/catalog.html): Compact top-level router to the Czech static collection and Czech international-wiki catalog.
+- [Czech static sections](https://systems-analysis.info/cs/sections.html): Thematic taxonomy of the Czech authored article collection.
+- [Czech static site map](https://systems-analysis.info/cs/map.html): Hierarchical index of the principal Czech static branches and their individual articles.
+- [Czech books](https://systems-analysis.info/cs/books.html): Czech-language book and literature catalog for systems analysis and operations research.
+- [Data Science — Czech](https://systems-analysis.info/cs/data_science.html): Czech static introduction to data science and its relationship to analysis and decision-making.
+
+## Static public site — Czech: Systems analysis
+- [Systems analysis overview](https://systems-analysis.info/cs/systems_analysis.html): Core authored overview of systems analysis as a discipline and method of inquiry.
+- [Systems-analysis methodology](https://systems-analysis.info/cs/methodology_sa.html): General methodology and sequence of systems-analysis work.
+- [Chernyak's systems analysis](https://systems-analysis.info/cs/systems_analysis_ch.html): Presentation of Yu. I. Chernyak's treatment of systems analysis.
+- [Cleland and King's systems analysis](https://systems-analysis.info/cs/systems_analysis_clelandking.html): Presentation of the systems-analysis approach associated with David Cleland and William King.
+- [Golubkov's systems analysis](https://systems-analysis.info/cs/systems_analysis_golubkov.html): Presentation of E. P. Golubkov's approach to systems analysis.
+- [Nikanorov's systems analysis](https://systems-analysis.info/cs/systems_analysis_nikanorov.html): Presentation of S. P. Nikanorov's conceptual and methodological approach.
+- [Optner's systems analysis](https://systems-analysis.info/cs/systems_analysis_optner.html): Presentation of Stanford Optner's systems-analysis approach.
+- [Pospelov's systems analysis](https://systems-analysis.info/cs/systems_analysis_pospelov.html): Presentation of G. S. Pospelov's approach to systems analysis.
+- [Peregudov and Tarasenko's systems analysis](https://systems-analysis.info/cs/systems_analysis_pt.html): Presentation of the systems-analysis approach of F. I. Peregudov and F. P. Tarasenko.
+- [Quade's systems analysis](https://systems-analysis.info/cs/systems_analysis_q.html): Presentation of Edward Quade's systems-analysis approach.
+- [Systems-analysis literature](https://systems-analysis.info/cs/systems_analysis_book.html): Books and literature supporting the static systems-analysis branch.
+- [Chernyak methodology](https://systems-analysis.info/cs/chernyak_method.html): Detailed routing page for Chernyak's twelve-stage systems-analysis methodology.
+- [Golubkov methodology](https://systems-analysis.info/cs/golubkov_method.html): Detailed routing page for Golubkov's systems-analysis methodology.
+- [Optner methodology](https://systems-analysis.info/cs/optner_method.html): Detailed routing page for Optner's systems-analysis methodology.
+- [Quade methodology](https://systems-analysis.info/cs/quade_method.html): Detailed routing page for Quade's systems-analysis methodology.
+- [Young methodology](https://systems-analysis.info/cs/young_method.html): Detailed routing page for Young's ten-stage decision-making methodology.
+- [Systems analysis in economics](https://systems-analysis.info/cs/economics.html): Application of systems analysis to economic problems and economic systems.
+- [Problem](https://systems-analysis.info/cs/problem.html): Concept of a problem as an initiating construct in systems analysis.
+- [Goal](https://systems-analysis.info/cs/goal.html): Concept of a goal and goal formulation in systems analysis.
+
+## Static public site — Czech: Operations research
+- [Operations research overview](https://systems-analysis.info/cs/operation_research.html): Core authored overview of operations research, its purpose, and its problem classes.
+- [Operations-research methodology](https://systems-analysis.info/cs/methodology_or.html): Methodological structure and stages of operations-research studies.
+- [Operations-research models](https://systems-analysis.info/cs/operation_research_model.html): Model types and modeling principles used in operations research.
+- [Ackoff and Sasieni](https://systems-analysis.info/cs/operation_research_as.html): Operations-research concepts and methodology associated with Russell Ackoff and Maurice Sasieni.
+- [Churchman, Ackoff, and Arnoff](https://systems-analysis.info/cs/operation_research_caa.html): Classical operations-research treatment associated with Churchman, Ackoff, and Arnoff.
+- [Gvishiani](https://systems-analysis.info/cs/operation_research_gv.html): Presentation of D. M. Gvishiani's account of operations research and systems methods.
+- [Moder and Elmaghraby](https://systems-analysis.info/cs/operation_research_me.html): Project-network and operations-research treatment associated with Moder and Elmaghraby.
+- [Wentzel](https://systems-analysis.info/cs/operation_research_ve.html): Presentation of E. S. Wentzel's approach to operations research.
+- [Wagner](https://systems-analysis.info/cs/operation_research_vg.html): Presentation of Harvey Wagner's principles of operations research.
+- [Operations-research literature](https://systems-analysis.info/cs/operation_research_book.html): Books and literature supporting the static operations-research branch.
+- [Operation](https://systems-analysis.info/cs/operation.html): Definition of an operation as the central object of operations research.
+
+## Static public site — Czech: Decision theory
+- [Decision theory overview](https://systems-analysis.info/cs/decision_theory.html): Core authored overview of decision theory and decision problems.
+- [Decision-making](https://systems-analysis.info/cs/decision_making.html): Decision-making as a process, activity, and subject of analysis.
+- [Decision-making problem](https://systems-analysis.info/cs/decision_theory_model.html): Formal structure and model of a decision-making problem.
+- [Decision and choice](https://systems-analysis.info/cs/choice.html): Concepts of decision, choice, alternatives, and selection.
+- [Criterion](https://systems-analysis.info/cs/criterion.html): Definition and role of a criterion in evaluation and choice.
+- [System evaluation criteria](https://systems-analysis.info/cs/criterion_system.html): Criteria systems and multi-criterion evaluation of alternatives or systems.
+- [Optimization](https://systems-analysis.info/cs/optimization.html): Optimization as a decision and operations-research procedure.
+
+## Static public site — Czech: Modeling
+- [Modeling overview](https://systems-analysis.info/cs/modelling.html): Core authored overview of modeling and its role in systems research.
+- [Model](https://systems-analysis.info/cs/model.html): Definition, purpose, properties, and uses of a model.
+- [Abstract and material models](https://systems-analysis.info/cs/model_am.html): Classification and comparison of abstract and material models.
+- [Modeling process](https://systems-analysis.info/cs/modeling_process.html): Stages and logic of the general modeling process.
+- [Mathematical-modeling process](https://systems-analysis.info/cs/mathmodeling_process.html): Stages of constructing, studying, validating, and applying a mathematical model.
+
+## Static public site — Czech: Systems theory and systems thinking
+- [System](https://systems-analysis.info/cs/system.html): Core authored overview of the system concept and systems theory.
+- [Concept of system](https://systems-analysis.info/cs/system_terminus.html): Origin, meaning, and use of the term and concept of a system.
+- [Definitions of a system](https://systems-analysis.info/cs/system_def.html): Comparison of definitions and interpretations of a system.
+- [Regularities of systems](https://systems-analysis.info/cs/system_ol.html): General regularities, properties, and patterns observed in systems.
+- [Systems research](https://systems-analysis.info/cs/systems_research.html): Systems-research yearbook of the USSR Academy of Sciences (1969–1988) with downloadable issues.
+- [Systems approach](https://systems-analysis.info/cs/systems_thinking.html): Systems approach and systems thinking as principles for studying complex objects.
+
+## Static public site — Czech: Management and planning
+- [Management](https://systems-analysis.info/cs/management.html): Core authored overview of management, control, and organized activity.
+- [Planning](https://systems-analysis.info/cs/planning.html): Planning as a management function and decision process.
+- [Plan](https://systems-analysis.info/cs/plan.html): Definition, structure, and role of a plan.
+- [Activity](https://systems-analysis.info/cs/action.html): Activity as a purposeful system and object of management.
+
+## Static public site — Czech: Systems engineering
+- [Systems engineering overview](https://systems-analysis.info/cs/systems_engineering.html): Core authored overview of systems engineering for complex technical and organizational systems.
+- [Systems-engineering management](https://systems-analysis.info/cs/management_se.html): Management processes and coordination within systems engineering.
+- [System concept](https://systems-analysis.info/cs/conception.html): Concept development and conceptual definition of a system.
+- [System life cycle](https://systems-analysis.info/cs/life_cycle.html): Life-cycle stages and their role in systems engineering.
+- [Requirements](https://systems-analysis.info/cs/requirements.html): Requirements definition, analysis, and management for systems.
+
 ## Additional working public-language landing pages
 - [Português](https://systems-analysis.info/pt/): Compact Portuguese public entry page linking major systems-analysis subjects and the Portuguese international-wiki catalog.
 - [Français](https://systems-analysis.info/fr/): Compact French public entry page linking major systems-analysis subjects and the French international-wiki catalog.
@@ -1935,6 +2093,8 @@ Hub inventory as of 2026-11-25: 253 hub pages, one per topic, each named by the 
 - [Magyar](https://systems-analysis.info/hu/): Compact Hungarian public entry page linking major systems-analysis subjects and the Hungarian international-wiki catalog.
 - [Български](https://systems-analysis.info/bg/): Compact Bulgarian public entry page linking major systems-analysis subjects and the Bulgarian international-wiki catalog.
 - [ไทย](https://systems-analysis.info/th/): Compact Thai public entry page linking major systems-analysis subjects and the Thai international-wiki catalog.
+- [Svenska](https://systems-analysis.info/sv/): Swedish public home page of the complete Swedish static article tree; also links the Swedish international-wiki catalog.
+- [Čeština](https://systems-analysis.info/cs/): Czech public home page of the Czech static article tree; also links the Czech international-wiki catalog.
 
 ## Russian wiki — entry points and peer subject catalogs
 - [Russian wiki main page](https://systems-analysis.info/wiki/): Primary entry point to the Russian encyclopedic knowledge base.
@@ -2356,6 +2516,7 @@ Hub inventory as of 2026-11-25: 253 hub pages, one per topic, each named by the 
 - [Hungarian sitemap route](https://systems-analysis.info/sitemap/sitemap-hu.md): Primary machine route for Hungarian content, centered on the Hungarian international-wiki catalog and language category. This `.md` file is a navigation map, not a Markdown content edition.
 - [Bulgarian sitemap route](https://systems-analysis.info/sitemap/sitemap-bg.md): Primary machine route for Bulgarian content, centered on the Bulgarian international-wiki catalog and language category. This `.md` file is a navigation map, not a Markdown content edition.
 - [Thai sitemap route](https://systems-analysis.info/sitemap/sitemap-th.md): Primary machine route for Thai content, centered on the Thai international-wiki catalog and language category. This `.md` file is a navigation map, not a Markdown content edition.
+- [Czech sitemap route](https://systems-analysis.info/sitemap/sitemap-cs.md): Czech static article tree and Czech international-wiki navigation. This `.md` file is a navigation map, not a Markdown content edition.
 
 ## Deep branch sitemap files
 - [Russian wiki deep Markdown sitemap](https://systems-analysis.info/sitemap/sitemap-wiki.md): Machine-readable navigation map of the Russian wiki; use for deeper discovery after the curated catalogs and categories.
@@ -2406,6 +2567,8 @@ Hub inventory as of 2026-11-25: 253 hub pages, one per topic, each named by the 
 - [Korean static-site XML sitemap](https://systems-analysis.info/ko/sitemap.xml): Exhaustive XML index of the Korean public branch.
 - [Arabic static-site XML sitemap](https://systems-analysis.info/ar/sitemap.xml): Exhaustive XML index of the Arabic public branch.
 - [Persian static-site XML sitemap](https://systems-analysis.info/fa/sitemap.xml): Exhaustive XML index of the Persian public branch.
+- [Swedish static-site XML sitemap](https://systems-analysis.info/sv/sitemap.xml): Exhaustive XML index of the Swedish public branch.
+- [Czech static-site XML sitemap](https://systems-analysis.info/cs/sitemap.xml): Exhaustive XML index of the Czech public branch.
 
 ## Static site map pages — additional public languages
 - [Portuguese static site map](https://systems-analysis.info/pt/map.html): HTML sitemap page of the Portuguese public site.
@@ -2427,12 +2590,14 @@ Hub inventory as of 2026-11-25: 253 hub pages, one per topic, each named by the 
 - [Korean static site map](https://systems-analysis.info/ko/map.html): HTML sitemap page of the Korean public site.
 - [Arabic static site map](https://systems-analysis.info/ar/map.html): HTML sitemap page of the Arabic public site.
 - [Persian static site map](https://systems-analysis.info/fa/map.html): HTML sitemap page of the Persian public site.
+- [Swedish static site map](https://systems-analysis.info/sv/map.html): HTML sitemap page of the Swedish public site.
+- [Czech static site map](https://systems-analysis.info/cs/map.html): HTML sitemap page of the Czech public site.
 
 ## Static-site folder structure
 The static public site is a folder tree at the site root, separate from the four MediaWiki branches (`/wiki/`, `/eng/`, `/int/`, `/wikidata/`). Layout verified on 2026-11-25:
 
 - Root level: the English public pages shared by all editions, together with the global files — `index.html`, `404.html`, `robots.txt`, `llms.txt`, `sitemap.html`, `sitemap.md`, `sitemap.txt`, `sitemap.xml`, `sitemap-general.xml`, `catalog.html`, `sections.html`, `books.html`, `map.html`, `languages.html`, `links.html`, `multilingual_map.html`, `x_en.html`, and `systems_analysis_video.html`.
-- Language folders, one per language: `ar`, `bg`, `bn`, `de`, `es`, `fa`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ko`, `pl`, `pt`, `ro`, `ru`, `th`, `tl`, `tr`, `vi`, `zh`. Each carries one `index.html` home page, the four shared navigation pages (`catalog.html`, `sections.html`, `books.html`, `map.html`), its own `sitemap.xml`, and 58 article files: one Data Science introduction page plus 57 subject articles. The Spanish folder is the exception: without `data_science.html` it carries 57 article files and 61 pages besides its home page. The Russian folder additionally carries Russian-only channel indexes: `telegram_ru.html`, `medium_ru.html`, `teletype_ru.html`, `dzen_ru.html`, `systems_analysis_video_ru.html`, and `links.html`.
+- Language folders, one per language: `ar`, `bg`, `bn`, `cs`, `de`, `es`, `fa`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ko`, `pl`, `pt`, `ro`, `ru`, `sv`, `th`, `tl`, `tr`, `vi`, `zh`. Each carries one `index.html` home page, the four shared navigation pages (`catalog.html`, `sections.html`, `books.html`, `map.html`), its own `sitemap.xml`, and 58 article files: one Data Science introduction page plus 57 subject articles. The Russian folder additionally carries Russian-only channel indexes: `telegram_ru.html`, `medium_ru.html`, `teletype_ru.html`, `dzen_ru.html`, `systems_analysis_video_ru.html`, and `links.html`.
 - `assets`: downloadable source materials — PDF books and DJVU documents, 48 files, inventoried by their XML sitemap.
 - `files`: AI company model and system cards — 7 OpenAI system-card PDFs under `openai/` and 13 Anthropic model-card PDFs under `anthropic/`; the `google/` subfolder is currently empty.
 - `publications`: Russian publications branch, 23 publication pages, inventoried by its XML sitemap.

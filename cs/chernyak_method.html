@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Černjakova metodika</title>
+<meta name="description" content="Metoda systémové analýzy Ju. I. Černjaka zahrnuje 12 po sobě jdoucích etap — od analýzy problému a definice systému po sestavení komplexního programu rozvoje. Každá etapa je podrobně popsána.">
+<meta name="keywords" content="systémová analýza,Černjakova metoda,cíl,systém,problém,řízení,rozhodnutí">
+<link rel="canonical" href="https://systems-analysis.info/cs/chernyak_method.html">
+<link rel="alternate" hreflang="ru" href="https://systems-analysis.info/ru/chernyak_method.html">
+<link rel="alternate" hreflang="en" href="https://systems-analysis.info/chernyak_method.html">
+<link rel="alternate" hreflang="cs" href="https://systems-analysis.info/cs/chernyak_method.html">
+<meta property="og:title" content="Černjakova metodika">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://systems-analysis.info/cs/chernyak_method.html">
+<meta property="og:image" content="https://systems-analysis.info/assets/mesh_1440-illustration.jpg">
+<meta property="og:description" content="Metoda systémové analýzy Ju. I. Černjaka zahrnuje 12 po sobě jdoucích etap — od analýzy problému a definice systému po sestavení komplexního programu rozvoje. Každá etapa je podrobně popsána.">
+<meta property="og:site_name" content="systems-analysis.info">
+<meta property="og:locale" content="cs_CZ">
+<meta name="theme-color" content="#fff" id="theme-color">
+<link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="shortcut icon" href="/images/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="System">
+<link rel="manifest" href="/images/site.webmanifest">
+<script src="../js/theme-init.js"></script>
+<link rel="stylesheet" href="../css/styles.css">
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://systems-analysis.info/cs/chernyak_method.html#article",
+    "headline": "Černjakova metodika",
+    "description": "Metoda systémové analýzy Ju. I. Černjaka zahrnuje 12 po sobě jdoucích etap — od analýzy problému a definice systému po sestavení komplexního programu rozvoje. Každá etapa je podrobně popsána.",
+    "url": "https://systems-analysis.info/cs/chernyak_method.html",
+    "image": "https://systems-analysis.info/assets/mesh_1440-illustration.jpg",
+    "inLanguage": "cs",
+    "author": {
+        "@id": "https://dmitrishin.github.io/#yuriy-dmitrishin"
+    },
+    "publisher": {
+        "@id": "https://systems-analysis.info/#org"
+    },
+    "isPartOf": {
+        "@id": "https://systems-analysis.info/cs/#website"
+    },
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://systems-analysis.info/cs/chernyak_method.html"
+    },
+    "keywords": [
+        "systémová analýza",
+        "Černjakova metoda",
+        "cíl",
+        "systém",
+        "problém",
+        "řízení",
+        "rozhodnutí"
+    ],
+    "datePublished": "2018-01-01",
+    "dateModified": "2026-12-12"
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Hlavní strana",
+            "item": "https://systems-analysis.info/cs/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Černjakova metodika"
+        }
+    ]
+}
+</script>
+</head>
+<body>
+<div class="wrap" id="top" tabindex="-1">
+
+  <header class="header">
+    <nav class="nav" aria-label="Hlavní navigace">
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false">Menu</button>
+      <div class="nav-links" data-template-slot="nav-links">
+        <a href="/cs/">Hlavní strana</a>
+        <span aria-hidden="true">·</span>
+        <a href="/cs/sections.html">Oddíly</a>
+        <span aria-hidden="true">·</span>
+        <a href="/int/">Wiki</a>
+        <span aria-hidden="true">·</span>
+        <a href="/cs/books.html">Knihy</a>
+        <span aria-hidden="true">·</span>
+        <a href="/cs/catalog.html">Katalog</a>
+        <span aria-hidden="true">·</span>
+        <a href="/chernyak_method.html">English</a>
+        <span aria-hidden="true">·</span>
+        <button type="button" class="theme-toggle nav-theme-toggle" id="theme-toggle-nav" aria-label="Změnit motiv"></button>
+        <span aria-hidden="true">·</span>
+        <button type="button" class="font-toggle nav-font-toggle" id="font-toggle-nav" aria-label="Změnit písmo"></button>
+      </div>
+    </nav>
+    <h1 class="article-title" data-template-slot="page-heading">Černjakova metodika</h1>
+    <div class="article-desc" data-template-slot="page-intro"></div>
+  </header>
+
+  <main>
+    <div class="content">
+      <article class="note">
+<div class="note-text" data-template-slot="article-content">
+<p>Vzhledem k obrovské a v podstatě neomezené různorodosti problémů řešených metodami systémové analýzy by bylo těžké očekávat vznik jediné sady nástrojů vhodných pro všechny případy. V různých etapách výzkumu — který postupuje od intuitivního a dosti volně formulovaného zadání problému k výběru optimálních řešení pomocí přísných matematických metod — se přirozeně uplatňuje velmi různorodá vědecká výbava. Proto se zdá vhodné nejprve ustavit základní posloupnost etap systémové analýzy.</p>
+<p>Analýza metod navržených různými autory vede k závěru, že existuje zásadní jednota v posloupnosti provádění systémové analýzy bez ohledu na <a href="/cs/goal.html" class="text-link">cíl</a> či zkoumaný objekt. Přesto nepovažujeme eklektický přístup v tomto případě za dostatečně přijatelný a navrhujeme novou klasifikaci etap systémové analýzy. Zohledňuje všechny hlavní etapy různých klasifikací, řídí se principem logické posloupnosti a je vázána na základní teze teorie systémů, které systémové analýze slouží jako základ. Vhodnost a praktičnost navrhované klasifikace byla ověřena řadou systémových výzkumů na všech hlavních úrovních řízení.</p>
+<p>Základní posloupnost etap a úkolů systémové analýzy</p>
+<ol>
+  <li>Analýza problému.</li>
+  <li>Definice systému.</li>
+  <li>Analýza struktury systému.</li>
+  <li>Formulace celkového cíle a kritéria systému.</li>
+  <li>Dekompozice cílů, identifikace požadavků na zdroje a procesy.</li>
+  <li>Identifikace zdrojů a procesů; syntéza cílů zdola nahoru.</li>
+  <li>Prognózování a analýza budoucích podmínek.</li>
+  <li>Hodnocení cílů a prostředků.</li>
+  <li>Výběr alternativ.</li>
+  <li>Diagnostika existujícího systému.</li>
+  <li>Sestavení komplexního programu rozvoje.</li>
+  <li>Navrhování organizace pro dosažení cíle.</li>
+</ol>
+<p>Popis etap</p>
+<p>Etapa 1. <strong>Analýza problému</strong></p>
+<ul>
+  <li>Existuje problém vůbec?</li>
+  <li>Přesná formulace problému.</li>
+  <li>Analýza logické struktury problému.</li>
+  <li>Vývoj problému v minulosti a budoucnosti.</li>
+  <li>Vnější vazby problému na jiné problémy.</li>
+  <li>Zásadní řešitelnost problému.</li>
+</ul>
+<p>Otázka, zda <a href="/cs/problem.html" class="text-link">problém</a> skutečně existuje, má zásadní význam, protože vynaložení obrovského úsilí na řešení neexistujících problémů není nijak výjimečné, nýbrž docela typický případ. Správná a přesná formulace problému je první a nezbytnou etapou každého systémového výzkumu. Je dobře známo, že úspěšná formulace problému se může rovnat polovině řešení.</p>
+<p>Etapa 2. <strong>Definice systému</strong></p>
+<ul>
+  <li>Specifikace úkolů.</li>
+  <li>Určení pozice pozorovatele.</li>
+  <li>Definice objektu.</li>
+  <li>Identifikace prvků (určení mezí dekompozice systému).</li>
+  <li>Identifikace subsystémů.</li>
+  <li>Definice prostředí.</li>
+</ul>
+<p>K konstrukci <a href="/cs/system.html" class="text-link">systému</a> musí být problém rozložen na množinu jasně formulovaných úkolů. V případě velkého systému tyto úkoly tvoří hierarchii; v komplexním systému tvoří spektrum — to znamená, že k jedinému objektu budou řešeny zcela odlišné úkoly v různých jazycích. Pozice pozorovatele zásadně určuje kritérium řešení problému. Definice objektu je jen na první pohled snadný úkol; v některých případech představuje největší obtíž celého studia.</p>
+<p>Etapa 3. <strong>Analýza struktury systému</strong></p>
+<ul>
+  <li>Určení úrovní hierarchie (ve velkých systémech).</li>
+  <li>Určení aspektů a jazyků (v komplexních systémech).</li>
+  <li>Určení procesů a funkcí (v dynamických systémech).</li>
+  <li>Identifikace a specifikace řídicích procesů a informačních kanálů.</li>
+  <li>Specifikace subsystémů.</li>
+  <li>Specifikace rutinních procesů (aktuální operace) a procesů rozvoje (cílově orientovaných).</li>
+</ul>
+<p>Libovolná identifikace subsystémů a jejich procesů nevyhnutelně odsuzuje systémový výzkum k neúspěchu. Zatímco v technických systémech — alespoň v jejich materiální části — je struktura subsystémů zřetelně rozpoznatelná, v systémech ekonomického řízení nejsou všechny strukturální vztahy jen nezjevné, ale také silně skryté za vztahy administrativní podřízenosti. Při řešení aktuálních problémů ekonomického řízení zastírají rutinní procedury, a to objektivně — z hlediska kvantitativního rozložení úsilí — i subjektivně — v myslích personálu organizace — cíle a procesy rozvoje. Identifikace těchto cílů a procesů a jejich odlišení od rutinních operací vyžaduje nejen přísnou logickou analýzu, ale i účinnou komunikaci s řídícím personálem.</p>
+<p>Etapa 4. <strong>Formulace celkového cíle a kritéria systému</strong></p>
+<ul>
+  <li>Identifikace cílů ukládaných nadřazeným systémem.</li>
+  <li>Identifikace cílů a omezení prostředí.</li>
+  <li>Formulace celkového cíle.</li>
+  <li>Určení kritéria.</li>
+  <li>Dekompozice cílů a kritérií na subsystémy.</li>
+  <li>Syntéza celkového kritéria z kritérií subsystémů.</li>
+</ul>
+<p>Formulace celkového cíle organizace a zejména konstrukce kritéria účinnosti systému nijak není možná průzkumem veřejného mínění; představuje komplexní logickou proceduru v rámci konceptů teorie systémů, která nicméně vyžaduje jemnou znalost konkrétní ekonomiky a techniky zkoumaného objektu.</p>
+<p>Etapa 5. <strong>Dekompozice cílů, identifikace požadavků na zdroje a procesy</strong></p>
+<ul>
+  <li>Formulace cílů nejvyšší úrovně.</li>
+  <li>Formulace cílů aktuálních procesů.</li>
+  <li>Formulace cílů účinnosti.</li>
+  <li>Formulace cílů rozvoje.</li>
+  <li>Formulace vnějších cílů a omezení.</li>
+  <li>Identifikace požadavků na zdroje a procesy.</li>
+</ul>
+<p>V velkých a komplexních ekonomických subjektech (a právě s takovými subjekty systémová analýza pracuje) je celkový cíl systému od konkrétních prostředků jeho dosažení tak vzdálen, že výběr řešení vyžaduje rozsáhlou, pracnou činnost spojující cíl s prostředky jeho realizace prostřednictvím dekompozice cílů. Tato důležitá a pracná činnost je zpravidla jádrem systémové analýzy. Z ní vzešla metoda stromu cílů, která je hlavním — ne-li jediným — instrumentálním počinem systémové analýzy.</p>
+<p>Etapa 6. <strong>Identifikace zdrojů a procesů; syntéza cílů zdola nahoru</strong></p>
+<ul>
+  <li>Hodnocení existující technologie a kapacity.</li>
+  <li>Hodnocení současného stavu zdrojů.</li>
+  <li>Hodnocení realizovaných a plánovaných projektů.</li>
+  <li>Hodnocení možností interakce s jinými systémy.</li>
+  <li>Hodnocení sociálních činitelů.</li>
+  <li>Syntéza cílů zdola nahoru.</li>
+</ul>
+<p>V značném počtu případů, zejména při práci s neproduktivními a zvláště neekonomickými systémy (zdravotnictví, vzdělávání a celá řada dalších), není možné vyjádřit cíl a kritérium účinnosti rozvoje explicitně pomocí logického uvažování. Cesta analýzy od „přirozených lidských potřeb“ je pro výzkumníka nepřijatelná kvůli jejich neustálému vývoji a proměně. V takových případech je nutno v určité míře postupovat tradiční cestou: od analýzy současné situace a dosažené úrovně, přes sekvenční prognózování.</p>
+<p>Etapa 7. <strong>Prognózování a analýza budoucích podmínek</strong></p>
+<ul>
+  <li>Analýza stabilních trendů vývoje systému.</li>
+  <li>Prognózování vývoje a proměny prostředí.</li>
+  <li>Předpověď vzniku nových činitelů silně ovlivňujících vývoj systému.</li>
+  <li>Analýza budoucích zdrojů.</li>
+  <li>Komplexní analýza interakce budoucích činitelů rozvoje.</li>
+  <li>Analýza možných posunů cílů a kritérií.</li>
+</ul>
+<p>Systémová analýza se zpravidla zabývá vyhlídkami rozvoje, někdy dosti vzdálenými. Proto má největší význam jakákoli informace o budoucnosti — o budoucích situacích, zdrojích, vědeckých a technických objevech a vynálezech, které zásadně promění ekonomické systémy a v nich probíhající procesy, jakož i budoucí systémy společenských hodnot, které významně ovlivní změny rovnováhy a v řadě případů proměnu cílů a kritérií. Z toho důvodu je prognózování — získávání informací o budoucnosti vědeckými metodami — nejdůležitější a nepochybně nejsložitější částí systémové analýzy.</p>
+<p>Etapa 8. <strong>Hodnocení cílů a prostředků</strong></p>
+<ul>
+  <li>Výpočet hodnocení podle kritérií.</li>
+  <li>Hodnocení vzájemné závislosti cílů.</li>
+  <li>Hodnocení relativní důležitosti cílů.</li>
+  <li>Hodnocení nedostatku zdrojů a nákladů.</li>
+  <li>Hodnocení vlivu vnějších činitelů.</li>
+  <li>Výpočet komplexních vypočtených hodnocení.</li>
+</ul>
+<p>Celá řada sociálních, politických, morálních, etických a dalších činitelů, které nelze v systémové analýze zanedbávat — protože někdy vyvíjejí rozhodující vliv na formulaci cílů a výběr prostředků jejich realizace, stejně jako na hodnocení zdrojů — nemůže v zásadě být měřena kvantitativně. Jediným způsobem, jak je zohlednit, je získání subjektivních hodnocení expertů a specialistů, a to jak k danému problému, tak k širokému okruhu vzájemně souvisejících problémů. Protože systémová analýza se zpravidla zabývá nestrukturovanými či slabě strukturovanými problémy — to jest problémy postrádajícími kvantitativní hodnocení — je získávání expertních hodnocení a jejich zpracování u většiny problémů nezbytnou etapou systémové analýzy.</p>
+<p>Etapa 9. <strong>Výběr alternativ</strong></p>
+<ul>
+  <li>Analýza cílů z hlediska slučitelnosti.</li>
+  <li>Ověření cílů z hlediska úplnosti.</li>
+  <li>Eliminace nadbytečných cílů.</li>
+  <li>Plánování alternativ dosažení jednotlivých cílů.</li>
+  <li>Hodnocení a porovnání alternativ.</li>
+  <li>Kombinování množiny vzájemně propojených alternativ.</li>
+</ul>
+<p>Nesoulad mezi potřebami a prostředky jejich uspokojování tvoří zákon a nejdůležitější podnět ekonomického rozvoje. Protože pojem cíle je neoddělitelný od pojmu prostředků jeho dosažení, centrálním bodem rozhodování v systémové analýze je prořezávání cílů — eliminace cílů považovaných za nedůležité nebo postrádajících prostředky dosažení — a výběr konkrétních alternativ dosažení vzájemně propojené množiny nejdůležitějších cílů.</p>
+<p>V systémových výzkumech „inženýrského“ typu a relativně malého rozsahu se „výběr alternativ“ považuje za nejdůležitější, ne-li jediný, úkol systémové analýzy. V problémech ekonomického řízení představuje prořezávání stromu cílů a výběr vzájemně propojené množiny alternativ důležitý úkol, zvláště když vědeckotechnický pokrok spolu se měnícími se podmínkami prostředí generuje obrovské množství alternativních opatření k dosažení souboru ekonomických cílů. Tato opatření se musí vejít do zdrojových omezení, neboť zákon plánovaného rozvoje národního hospodářství ukládá přísná procentuální rozdělení zdrojů na podporu jednotlivých subsystémů národního hospodářství.</p>
+<p>Etapa 10. <strong>Diagnostika existujícího systému</strong></p>
+<ul>
+  <li>Modelování technologického a ekonomického procesu.</li>
+  <li>Výpočet potenciální a skutečné kapacity.</li>
+  <li>Analýza ztrát kapacity.</li>
+  <li>Identifikace nedostatků v organizaci výroby a řízení.</li>
+  <li>Identifikace a analýza opatření ke zlepšení organizace.</li>
+</ul>
+<p>Problémy řízení národního hospodářství, které se řeší metodami systémové analýzy, nevznikají ve vakuu, nýbrž v reálně existujících řídicích orgánech, obvykle v jejich vzájemně propojených komplexech. Úkolem systémové analýzy je většinou nikoli vytvoření nového řídicího orgánu, nýbrž zlepšení existujících a jejich orientace na řešení problému. V takových případech je potřebná diagnostická analýza řídicích orgánů za účelem identifikace jejich možností, nedostatků a úzkých míst ve shromažďování a zpracování informací a při rozhodování, s cílem tyto nedostatky odstranit a systém lépe orientovat.</p>
+<p>Nový systém bude efektivně zaveden, usnadní-li práci řídicího orgánu, pomůže-li řešit naléhavé problémy a přispěje-li k dosažení bezprostředních cílů. Proto je identifikace aktuálních problémů řízení a bezprostředních cílů rovněž předmětem diagnostického průzkumu a analýzy řídicích orgánů. Tento průzkum zahrnuje hromadné dotazování personálu daného řídicího orgánu, jeho protějšků, nadřízených organizací a podřízených organizací, jimiž se identifikují potřebné informace, jež jsou následně analyzovány. To poskytuje základ pro sestavení dobře zdůvodněného organizačního plánu zavedení nově navrženého systému.</p>
+<p>Etapa 11. <strong>Sestavení komplexního programu rozvoje</strong></p>
+<ul>
+  <li>Formulace opatření, projektů a programů.</li>
+  <li>Určení priority cílů a opatření k jejich dosažení.</li>
+  <li>Rozdělení oblastí činnosti.</li>
+  <li>Rozdělení oblastí pravomocí.</li>
+  <li>Vypracování komplexního plánu opatření v rámci zdrojových a časových omezení.</li>
+  <li>Přiřazení odpovědným organizacím, vedoucím a realizujícím stranám.</li>
+</ul>
+<p>Jak bylo uvedeno dříve, výsledky systémové analýzy se získávají v rámci systémových konceptů, a aby bylo možné přejít k praktickému plánování opatření, musí být přeloženy do jazyka ekonomických kategorií. Výsledkem řešení problémů systémové analýzy u velkých otázek národního hospodářství — včetně plánů vědeckého výzkumu, vývoje, kapitálových investic a výstavby, rozvoji odvětví a území — jsou komplexní programy rozvoje. Tyto programy jsou rozloženy v čase, přiřazeny různým realizujícím stranám; ustavuje se struktura řízení a koordinace a vytváří systém odpovědnosti.</p>
+<p>Etapa 12. <strong>Navrhování organizace pro dosažení cíle</strong></p>
+<ul>
+  <li>Definice cílů organizace.</li>
+  <li>Formulace funkcí organizace.</li>
+  <li>Navrhování organizační struktury.</li>
+  <li>Navrhování informačních mechanismů.</li>
+  <li>Navrhování režimů činnosti.</li>
+  <li>Navrhování mechanismů materiální a morální stimulace.</li>
+</ul>
+<p>V některých případech vyžaduje realizace takových komplexních programů vytvoření stálého či dočasného řídicího orgánu; v jiných je cílem systémové analýzy přenavržení daného řídicího orgánu. Systémová analýza má řadu specifických metod a technik pro navrhování účinných řídicích orgánů orientovaných na cíl — to jest zaměřených na vytvoření a využívání konkrétního systému v rámci národního hospodářství.</p>
+</div>
+      </article>
+    </div>
+
+<div class="links">
+  <div class="links-section">
+    <h2>Metodiky systémové analýzy</h2>
+    <ul>
+      <li><a href="/cs/methodology_sa.html">Metodika systémové analýzy</a></li>
+      <li><a href="/cs/quade_method.html">Quadeova metodika systémové analýzy</a></li>
+      <li><a href="/cs/optner_method.html">Optnerova metodika systémové analýzy</a></li>
+      <li><a href="/cs/young_method.html">Youngova metodika systémové analýzy</a></li>
+      <li><a href="/cs/golubkov_method.html">Golubkovova metodika systémové analýzy</a></li>
+    </ul>
+  </div>
+  <div class="links-section">
+    <h2>Literatura</h2>
+    <ul>
+      <li><a href="/assets/systems_analysis_chernyak.pdf">Stáhnout knihu: Systems Analysis in Economic Management. Chernyak</a></li>
+      <li><a href="/cs/systems_analysis_book.html">Stáhnout literaturu k systémové analýze</a></li>
+    </ul>
+  </div>
+  <div class="links-section">
+    <h2>Související články</h2>
+    <ul>
+      <li><a href="/cs/systems_analysis.html">Systémová analýza</a></li>
+      <li><a href="/cs/decision_theory.html">Teorie rozhodování</a></li>
+      <li><a href="/cs/decision_making.html">Rozhodování</a></li>
+      <li><a href="/cs/choice.html">Rozhodnutí a výběr</a></li>
+      <li><a href="/cs/management.html">Řízení</a></li>
+    </ul>
+  </div>
+</div>
+  </main>
+
+  <nav class="breadcrumbs" aria-label="Popis navigace">
+    <a href="/cs/">Hlavní strana</a> <span aria-hidden="true">/</span>
+    <a href="#top" id="scroll-to-top" class="breadcrumb-current" aria-current="page">Černjakova metodika</a>
+  </nav>
+
+  <footer class="footer">
+    <button type="button" class="theme-toggle theme-toggle-mobile" id="theme-toggle-mobile" aria-label="Změnit motiv"></button>
+    <span class="footer-info">systems-analysis.info 2026</span> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://t.me/systems_analysis_en">Telegram</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="https://www.youtube.com/@systems_analysis">YouTube</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/chernyak_method.html">English</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/languages.html">Languages</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <a href="/cs/map.html">sitemap</a> <span class="footer-sep" aria-hidden="true">&middot;</span> <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Změnit motiv"></button>
+  </footer>
+
+</div>
+
+<script src="../js/main.js"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112335795','ym');
+
+    ym(112335795, 'init', {ssr:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/112335795" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HBP7T426JN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HBP7T426JN');
+</script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ye96gtm77k");
+</script>
+</body>
+</html>
