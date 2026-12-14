@@ -33,6 +33,7 @@ Generated list of XML sitemap paths for systems-analysis.info.
 - [`/ro/sitemap.xml`](https://systems-analysis.info/ro/sitemap.xml)
 - [`/ru/sitemap.xml`](https://systems-analysis.info/ru/sitemap.xml)
 - [`/sitemap/sitemap.xml`](https://systems-analysis.info/sitemap/sitemap.xml)
+- [`/sv/sitemap.xml`](https://systems-analysis.info/sv/sitemap.xml)
 - [`/th/sitemap.xml`](https://systems-analysis.info/th/sitemap.xml)
 - [`/tl/sitemap.xml`](https://systems-analysis.info/tl/sitemap.xml)
 - [`/tr/sitemap.xml`](https://systems-analysis.info/tr/sitemap.xml)
