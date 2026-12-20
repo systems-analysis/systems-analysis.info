@@ -727,6 +727,8 @@ https://systems-analysis.info/wiki/Gemini_4_Argon
 https://systems-analysis.info/wiki/Gemini_4_Carbon
 https://systems-analysis.info/wiki/Gemini_4_Hydrogen
 https://systems-analysis.info/wiki/Gemini_4_Neon
+https://systems-analysis.info/wiki/Gemini_Helium
+https://systems-analysis.info/wiki/Gemini_Titanium
 https://systems-analysis.info/wiki/Gemma
 https://systems-analysis.info/wiki/Gemma_1.1
 https://systems-analysis.info/wiki/Gemma_2
@@ -1211,10 +1213,12 @@ https://systems-analysis.info/eng/Chinchilla_(language_model)
 https://systems-analysis.info/eng/Choice_(decision-making)
 https://systems-analysis.info/eng/Class
 https://systems-analysis.info/eng/Classical_methodologies_of_systems_analysis
+https://systems-analysis.info/eng/Classification
 https://systems-analysis.info/eng/Classification_of_system_modeling_methods
 https://systems-analysis.info/eng/Classification_of_systems
 https://systems-analysis.info/eng/Claude_(Anthropic)
 https://systems-analysis.info/eng/Closed_system_(systems_theory)
+https://systems-analysis.info/eng/Cognition
 https://systems-analysis.info/eng/Cognitive_bias
 https://systems-analysis.info/eng/Cohere_Inc.
 https://systems-analysis.info/eng/Collective_choice
@@ -1264,6 +1268,7 @@ https://systems-analysis.info/eng/Direct_Preference_Optimization_(DPO)
 https://systems-analysis.info/eng/Dynamic_programming
 https://systems-analysis.info/eng/Dynamic_properties
 https://systems-analysis.info/eng/ERNIE_(Baidu)
+https://systems-analysis.info/eng/Element
 https://systems-analysis.info/eng/Elo_ranking_of_language_models
 https://systems-analysis.info/eng/Embedding_(NLP)
 https://systems-analysis.info/eng/Emergence
@@ -1340,6 +1345,7 @@ https://systems-analysis.info/eng/Jais_(language_model)
 https://systems-analysis.info/eng/Jamba_(language_model)
 https://systems-analysis.info/eng/Judgment
 https://systems-analysis.info/eng/Kimi_(Moonshot_AI)
+https://systems-analysis.info/eng/Knowledge
 https://systems-analysis.info/eng/LLM-as-a-Judge
 https://systems-analysis.info/eng/LLM_benchmarks
 https://systems-analysis.info/eng/LLM_cost_optimization
@@ -1367,6 +1373,7 @@ https://systems-analysis.info/eng/Literature_index
 https://systems-analysis.info/eng/LiveBench
 https://systems-analysis.info/eng/LiveCodeBench
 https://systems-analysis.info/eng/Logical_Consequence
+https://systems-analysis.info/eng/Logical_division
 https://systems-analysis.info/eng/LongBench
 https://systems-analysis.info/eng/Low-Rank_Adaptation_(LoRA)
 https://systems-analysis.info/eng/MAI_(Microsoft)
@@ -1400,7 +1407,9 @@ https://systems-analysis.info/eng/Mathematics:_Section_catalog
 https://systems-analysis.info/eng/Maximax_criterion
 https://systems-analysis.info/eng/Maximin_criterion_(Wald_criterion)
 https://systems-analysis.info/eng/Meaning
+https://systems-analysis.info/eng/Measure
 https://systems-analysis.info/eng/MedQA
+https://systems-analysis.info/eng/Membership
 https://systems-analysis.info/eng/Meta_Prompting
 https://systems-analysis.info/eng/Metasystem
 https://systems-analysis.info/eng/Methodology_and_epistemology:_Section_catalog
@@ -1521,6 +1530,7 @@ https://systems-analysis.info/eng/Semantics
 https://systems-analysis.info/eng/Sense
 https://systems-analysis.info/eng/Sensitivity_analysis
 https://systems-analysis.info/eng/Sentence
+https://systems-analysis.info/eng/Set
 https://systems-analysis.info/eng/Sign
 https://systems-analysis.info/eng/SimpleQA
 https://systems-analysis.info/eng/SimpleQA_Verified
@@ -1607,6 +1617,7 @@ https://systems-analysis.info/eng/The_2022_AI_Index_Report
 https://systems-analysis.info/eng/The_2023_AI_Index_Report
 https://systems-analysis.info/eng/The_2024_AI_Index_Report
 https://systems-analysis.info/eng/Theoretical_foundations_of_large_language_models
+https://systems-analysis.info/eng/Thinking
 https://systems-analysis.info/eng/Token_(LLM)
 https://systems-analysis.info/eng/Tokenization_(NLP)
 https://systems-analysis.info/eng/Toolformer
@@ -1619,6 +1630,7 @@ https://systems-analysis.info/eng/Truth
 https://systems-analysis.info/eng/TruthfulQA_Benchmark
 https://systems-analysis.info/eng/Uncertainty
 https://systems-analysis.info/eng/Uncertainty_in_a_system
+https://systems-analysis.info/eng/Understanding
 https://systems-analysis.info/eng/Utility_theory
 https://systems-analysis.info/eng/Utterance
 https://systems-analysis.info/eng/Validity
@@ -1665,6 +1677,7 @@ https://systems-analysis.info/int/%C4%90%E1%BB%99ng_l%E1%BB%B1c_h%E1%BB%8Dc_h%E1
 https://systems-analysis.info/int/%C4%90o_l%C6%B0%E1%BB%9Dng_hi%E1%BB%87u_su%E1%BA%A5t_LLM
 https://systems-analysis.info/int/%C4%B0deal_ve_Maddi_Modeller
 https://systems-analysis.info/int/%C5%98%C3%ADzen%C3%AD
+https://systems-analysis.info/int/%C5%98%C3%ADzen%C3%AD:_S%C3%A9mantick%C3%A1_s%C3%AD%C5%A5
 https://systems-analysis.info/int/%C5%98%C3%ADzen%C3%AD_rizik
 https://systems-analysis.info/int/%C5%9Acie%C5%BCka_krytyczna
 https://systems-analysis.info/int/%C5%BDivotn%C3%AD_cyklus_syst%C3%A9mu
@@ -1731,6 +1744,7 @@ https://systems-analysis.info/int/%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D0%
 https://systems-analysis.info/int/%D0%9B%D0%B8%D0%BD%D0%B5%D0%B9%D0%BD%D0%BE_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8%D1%80%D0%B0%D0%BD%D0%B5
 https://systems-analysis.info/int/%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB
 https://systems-analysis.info/int/%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%80%D0%B0%D0%BD%D0%B5
+https://systems-analysis.info/int/%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%80%D0%B0%D0%BD%D0%B5:_%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BC%D1%80%D0%B5%D0%B6%D0%B0
 https://systems-analysis.info/int/%D0%9C%D0%B0%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB_%D0%B7%D0%B0_%D0%B2%D0%B7%D0%B5%D0%BC%D0%B0%D0%BD%D0%B5_%D0%BD%D0%B0_%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F
 https://systems-analysis.info/int/%D0%9C%D0%B5%D1%82%D0%B0%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0
 https://systems-analysis.info/int/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BA%D0%B0_%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%B8%D1%8F_%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7
@@ -1834,6 +1848,7 @@ https://systems-analysis.info/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%
 https://systems-analysis.info/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%B8_%D0%B8%D0%B7%D1%81%D0%BB%D0%B5%D0%B4%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F._%D0%98%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_1988
 https://systems-analysis.info/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%BE%D1%81%D1%82
 https://systems-analysis.info/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%BE_%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE
+https://systems-analysis.info/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%BE_%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE:_%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BC%D1%80%D0%B5%D0%B6%D0%B0
 https://systems-analysis.info/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%BE_%D0%BC%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B5
 https://systems-analysis.info/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%BE_%D0%BC%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B5:_%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BC%D1%80%D0%B5%D0%B6%D0%B0
 https://systems-analysis.info/int/%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BD%D0%B0_%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%B8
@@ -1853,6 +1868,7 @@ https://systems-analysis.info/int/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BD%D0
 https://systems-analysis.info/int/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BD%D0%B0_%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0
 https://systems-analysis.info/int/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8%D1%82%D0%B5
 https://systems-analysis.info/int/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5
+https://systems-analysis.info/int/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5:_%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BC%D1%80%D0%B5%D0%B6%D0%B0
 https://systems-analysis.info/int/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BD%D0%B0_%D1%80%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D0%B5%D1%82%D0%B5
 https://systems-analysis.info/int/%D0%A3%D1%81%D1%82%D0%BE%D0%B9%D1%87%D0%B8%D0%B2%D0%BE%D1%81%D1%82_%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8%D1%82%D0%B5
 https://systems-analysis.info/int/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8_%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8
@@ -2519,6 +2535,7 @@ https://systems-analysis.info/int/Begreppet_system
 https://systems-analysis.info/int/Begriff
 https://systems-analysis.info/int/Begrip_van_het_systeem
 https://systems-analysis.info/int/Beheer
+https://systems-analysis.info/int/Beheer:_Semantisch_netwerk
 https://systems-analysis.info/int/Belirsizlik
 https://systems-analysis.info/int/Belirsizlik_Ko%C5%9Fullar%C4%B1nda_Karar_Verme
 https://systems-analysis.info/int/Bemenetek_%C3%A9s_kimenetek_(rendszerelm%C3%A9let)
@@ -4503,6 +4520,7 @@ https://systems-analysis.info/int/Gestion:_R%C3%A9seau_s%C3%A9mantique
 https://systems-analysis.info/int/Gestion_de_projet
 https://systems-analysis.info/int/Gestion_des_risques
 https://systems-analysis.info/int/Gestione
+https://systems-analysis.info/int/Gestione:_Rete_semantica
 https://systems-analysis.info/int/Gestione_dei_rischi
 https://systems-analysis.info/int/Gevoeligheidsanalyse
 https://systems-analysis.info/int/Gi%E1%BA%A3m_thi%E1%BB%83u_l%E1%BB%97i_trong_c%C3%A1c_m%C3%B4_h%C3%ACnh_ng%C3%B4n_ng%E1%BB%AF_l%E1%BB%9Bn
@@ -5041,6 +5059,7 @@ https://systems-analysis.info/int/Ierarhie
 https://systems-analysis.info/int/Iklog_ng_Buhay_ng_Sistema
 https://systems-analysis.info/int/Il_problema_nel_contesto_dell%27analisi_di_sistema
 https://systems-analysis.info/int/In%C5%BCynieria_systemowa
+https://systems-analysis.info/int/In%C5%BCynieria_systemowa:_Sie%C4%87_semantyczna
 https://systems-analysis.info/int/In-Context_Learning_%E2%80%94_%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%85_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D9%82
 https://systems-analysis.info/int/In-Context_Learning_%E2%80%94_%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E5%AD%A6%E7%BF%92
 https://systems-analysis.info/int/In-Context_Learning_%E2%80%94_%E4%B8%8A%E4%B8%8B%E6%96%87%E5%AD%A6%E4%B9%A0
@@ -5085,6 +5104,7 @@ https://systems-analysis.info/int/Ing%C3%A9nierie_des_syst%C3%A8mes:_Catalogue_d
 https://systems-analysis.info/int/Ing%C3%A9nierie_des_syst%C3%A8mes:_R%C3%A9seau_s%C3%A9mantique
 https://systems-analysis.info/int/Ingangen_en_uitgangen_(systeemtheorie)
 https://systems-analysis.info/int/Ingegneria_di_sistema
+https://systems-analysis.info/int/Ingegneria_di_sistema:_Rete_semantica
 https://systems-analysis.info/int/Ingenier%C3%ADa_de_prompts
 https://systems-analysis.info/int/Ingenier%C3%ADa_de_prompts:_Cat%C3%A1logo_de_la_secci%C3%B3n
 https://systems-analysis.info/int/Ingenier%C3%ADa_de_sistemas
@@ -5092,8 +5112,10 @@ https://systems-analysis.info/int/Ingenier%C3%ADa_de_sistemas:_Cat%C3%A1logo_de_
 https://systems-analysis.info/int/Ingenier%C3%ADa_de_sistemas:_Literatura
 https://systems-analysis.info/int/Ingenier%C3%ADa_de_sistemas:_Red_sem%C3%A1ntica
 https://systems-analysis.info/int/Ingineria_sistemelor
+https://systems-analysis.info/int/Ingineria_sistemelor:_Re%C8%9Bea_semantic%C4%83
 https://systems-analysis.info/int/Ingressi_e_uscite_(teoria_dei_sistemi)
 https://systems-analysis.info/int/Inhenyeriya_ng_sistema
+https://systems-analysis.info/int/Inhenyeriya_ng_sistema:_Semantikong_Network
 https://systems-analysis.info/int/Inputs_and_outputs_(systems_theory)_%E2%80%94_%CE%95%CE%AF%CF%83%CE%BF%CE%B4%CE%BF%CE%B9_%CE%BA%CE%B1%CE%B9_%CE%AD%CE%BE%CE%BF%CE%B4%CE%BF%CE%B9
 https://systems-analysis.info/int/Inputs_and_outputs_(systems_theory)_%E2%80%94_%D7%9B%D7%A0%D7%99%D7%A1%D7%95%D7%AA_%D7%95%D7%99%D7%A6%D7%99%D7%90%D7%95%D7%AA
 https://systems-analysis.info/int/Inputs_and_outputs_(systems_theory)_%E2%80%94_%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D9%85%D8%AE%D8%B1%D8%AC%D8%A7%D8%AA
@@ -5133,6 +5155,7 @@ https://systems-analysis.info/int/Investigaci%C3%B3n_de_operaciones:_Cat%C3%A1lo
 https://systems-analysis.info/int/Investigaci%C3%B3n_de_operaciones:_Literatura
 https://systems-analysis.info/int/Investigaci%C3%B3n_de_operaciones:_Red_sem%C3%A1ntica
 https://systems-analysis.info/int/Ir%C3%A1ny%C3%ADt%C3%A1s
+https://systems-analysis.info/int/Ir%C3%A1ny%C3%ADt%C3%A1s:_Szemantikus_h%C3%A1l%C3%B3
 https://systems-analysis.info/int/Istraktura_ng_Sistema
 https://systems-analysis.info/int/Itim_na_kahon
 https://systems-analysis.info/int/J%C3%A4mf%C3%B6relse_av_alternativ
@@ -5223,6 +5246,7 @@ https://systems-analysis.info/int/K%C3%A4nslighetsanalys
 https://systems-analysis.info/int/K%C3%B6vetelm%C3%A9nyek
 https://systems-analysis.info/int/K%C4%B1s%C4%B1tlamalar
 https://systems-analysis.info/int/K%E1%BB%B9_thu%E1%BA%ADt_h%E1%BB%87_th%E1%BB%91ng
+https://systems-analysis.info/int/K%E1%BB%B9_thu%E1%BA%ADt_h%E1%BB%87_th%E1%BB%91ng:_M%E1%BA%A1ng_ng%E1%BB%AF_ngh%C4%A9a
 https://systems-analysis.info/int/Kalagayan_ng_Sistema
 https://systems-analysis.info/int/Kalite_Standartlar%C4%B1
 https://systems-analysis.info/int/Kansrekening
@@ -5814,6 +5838,7 @@ https://systems-analysis.info/int/M%C3%A9triques_de_qualit%C3%A9_des_LLM
 https://systems-analysis.info/int/M%C3%B4_h%C3%ACnh
 https://systems-analysis.info/int/M%C3%B4_h%C3%ACnh_h%C3%B3a_(khoa_h%E1%BB%8Dc)
 https://systems-analysis.info/int/M%C3%B4_h%C3%ACnh_h%C3%B3a_to%C3%A1n_h%E1%BB%8Dc
+https://systems-analysis.info/int/M%C3%B4_h%C3%ACnh_h%C3%B3a_to%C3%A1n_h%E1%BB%8Dc:_M%E1%BA%A1ng_ng%E1%BB%AF_ngh%C4%A9a
 https://systems-analysis.info/int/M%C3%B4_h%C3%ACnh_h%E1%BB%87_th%E1%BB%91ng
 https://systems-analysis.info/int/M%C3%B4_h%C3%ACnh_l%C3%BD_t%C6%B0%E1%BB%9Fng_v%C3%A0_m%C3%B4_h%C3%ACnh_v%E1%BA%ADt_ch%E1%BA%A5t
 https://systems-analysis.info/int/M%C3%B4_h%C3%ACnh_m%E1%BA%A1ng_(v%E1%BA%ADn_tr%C3%B9_h%E1%BB%8Dc)
@@ -6005,12 +6030,21 @@ https://systems-analysis.info/int/Malalaking_Modelong_Pangwika_ng_Google
 https://systems-analysis.info/int/Malalaking_Modelong_Pangwika_ng_OpenAI
 https://systems-analysis.info/int/Management
 https://systems-analysis.info/int/Management:_Abschnittskatalog
+https://systems-analysis.info/int/Management:_Re%C8%9Bea_semantic%C4%83
 https://systems-analysis.info/int/Management:_Section_Index_%E2%80%94_%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9._%D9%81%D9%87%D8%B1%D8%B3_%D8%A7%D9%84%D9%82%D8%B3%D9%85
 https://systems-analysis.info/int/Management:_Section_Index_%E2%80%94_%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88_-_%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
 https://systems-analysis.info/int/Management:_Section_Index_%E2%80%94_%E7%AE%A1%E7%90%86._%E7%AB%A0%E8%8A%82%E7%9B%AE%E5%BD%95
+https://systems-analysis.info/int/Management:_Semantic_network_%E2%80%94_%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7._%CE%A3%CE%B7%CE%BC%CE%B1%CF%83%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CF%8C_%CE%B4%CE%AF%CE%BA%CF%84%CF%85%CE%BF
+https://systems-analysis.info/int/Management:_Semantic_network_%E2%80%94_%D7%A0%D7%99%D7%94%D7%95%D7%9C._%D7%A8%D7%A9%D7%AA_%D7%A1%D7%9E%D7%A0%D7%98%D7%99%D7%AA
 https://systems-analysis.info/int/Management:_Semantic_network_%E2%80%94_%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9._%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%AF%D9%84%D8%A7%D9%84%D9%8A%D8%A9
+https://systems-analysis.info/int/Management:_Semantic_network_%E2%80%94_%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D9%85%DB%94_%D8%B3%DB%8C%D9%85%D8%A7%D9%86%D9%B9%DA%A9_%D9%86%DB%8C%D9%B9_%D9%88%D8%B1%DA%A9
+https://systems-analysis.info/int/Management:_Semantic_network_%E2%80%94_%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA._%D8%B4%D8%A8%DA%A9%D9%87_%D9%85%D8%B9%D9%86%D8%A7%DB%8C%DB%8C
+https://systems-analysis.info/int/Management:_Semantic_network_%E2%80%94_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8._%E0%A4%B8%E0%A4%BF%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A4%BF%E0%A4%95_%E0%A4%A8%E0%A5%87%E0%A4%9F%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%95
+https://systems-analysis.info/int/Management:_Semantic_network_%E2%80%94_%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%AA%E0%A6%A8%E0%A6%BE._%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95_%E0%A6%A8%E0%A7%87%E0%A6%9F%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95
+https://systems-analysis.info/int/Management:_Semantic_network_%E2%80%94_%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3._%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2
 https://systems-analysis.info/int/Management:_Semantic_network_%E2%80%94_%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%80%82%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF
 https://systems-analysis.info/int/Management:_Semantic_network_%E2%80%94_%E7%AE%A1%E7%90%86%E3%80%82%E8%AF%AD%E4%B9%89%E7%BD%91%E7%BB%9C
+https://systems-analysis.info/int/Management:_Semantic_network_%E2%80%94_%EA%B4%80%EB%A6%AC._%EC%8B%9C%EB%A7%A8%ED%8B%B1_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC
 https://systems-analysis.info/int/Management:_Semantisches_Netz
 https://systems-analysis.info/int/Management_%E2%80%94_%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7
 https://systems-analysis.info/int/Management_%E2%80%94_%D7%A0%D7%99%D7%94%D7%95%D7%9C
@@ -6026,6 +6060,7 @@ https://systems-analysis.info/int/Management_(%E7%AE%A1%E7%90%86)
 https://systems-analysis.info/int/Management_(RO)
 https://systems-analysis.info/int/Managementul_riscurilor
 https://systems-analysis.info/int/Manajemen
+https://systems-analysis.info/int/Manajemen:_Jaringan_semantik
 https://systems-analysis.info/int/Manajemen_Risiko
 https://systems-analysis.info/int/Masalah
 https://systems-analysis.info/int/Masalah_Keputusan
@@ -6035,14 +6070,19 @@ https://systems-analysis.info/int/Masukan_dan_Keluaran_(Teori_Sistem)
 https://systems-analysis.info/int/Matem%C3%A1tica:_Cat%C3%A1logo_da_se%C3%A7%C3%A3o
 https://systems-analysis.info/int/Matem%C3%A1ticas:_Cat%C3%A1logo_de_la_secci%C3%B3n
 https://systems-analysis.info/int/Matematick%C3%A9_modelov%C3%A1n%C3%AD
+https://systems-analysis.info/int/Matematick%C3%A9_modelov%C3%A1n%C3%AD:_S%C3%A9mantick%C3%A1_s%C3%AD%C5%A5
 https://systems-analysis.info/int/Matematick%C3%BD_model
 https://systems-analysis.info/int/Matematikai_modell
 https://systems-analysis.info/int/Matematikai_modellez%C3%A9s
+https://systems-analysis.info/int/Matematikai_modellez%C3%A9s:_Szemantikus_h%C3%A1l%C3%B3
 https://systems-analysis.info/int/Matematikong_Pagmomodelo
+https://systems-analysis.info/int/Matematikong_Pagmomodelo:_Semantikong_Network
 https://systems-analysis.info/int/Matematiksel_Model
 https://systems-analysis.info/int/Matematiksel_Modelleme
+https://systems-analysis.info/int/Matematiksel_Modelleme:_Semantik_a%C4%9F
 https://systems-analysis.info/int/Matematisk_modell
 https://systems-analysis.info/int/Matematisk_modellering
+https://systems-analysis.info/int/Matematisk_modellering:_Semantiskt_n%C3%A4tverk
 https://systems-analysis.info/int/Math%C3%A9matiques:_Catalogue_de_la_section
 https://systems-analysis.info/int/Mathematical_model_%E2%80%94_%CE%9C%CE%B1%CE%B8%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CF%8C_%CE%BC%CE%BF%CE%BD%CF%84%CE%AD%CE%BB%CE%BF
 https://systems-analysis.info/int/Mathematical_model_%E2%80%94_%D7%9E%D7%95%D7%93%D7%9C_%D7%9E%D7%AA%D7%9E%D7%98%D7%99
@@ -6061,9 +6101,17 @@ https://systems-analysis.info/int/Mathematical_modeling:_Literature_%E2%80%94_%E
 https://systems-analysis.info/int/Mathematical_modeling:_Section_catalog_%E2%80%94_%D8%A7%D9%84%D9%86%D9%85%D8%B0%D8%AC%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9._%D9%81%D9%87%D8%B1%D8%B3_%D8%A7%D9%84%D9%82%D8%B3%D9%85
 https://systems-analysis.info/int/Mathematical_modeling:_Section_catalog_%E2%80%94_%E6%95%B0%E5%AD%A6%E3%83%A2%E3%83%87%E3%83%AA%E3%83%B3%E3%82%B0_-_%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0
 https://systems-analysis.info/int/Mathematical_modeling:_Section_catalog_%E2%80%94_%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1._%E7%AB%A0%E8%8A%82%E7%9B%AE%E5%BD%95
+https://systems-analysis.info/int/Mathematical_modeling:_Semantic_network_%E2%80%94_%CE%9C%CE%B1%CE%B8%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AE_%CE%9C%CE%BF%CE%BD%CF%84%CE%B5%CE%BB%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7._%CE%A3%CE%B7%CE%BC%CE%B1%CF%83%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CF%8C_%CE%B4%CE%AF%CE%BA%CF%84%CF%85%CE%BF
+https://systems-analysis.info/int/Mathematical_modeling:_Semantic_network_%E2%80%94_%D7%9E%D7%95%D7%93%D7%9C%D7%99%D7%A0%D7%92_%D7%9E%D7%AA%D7%9E%D7%98%D7%99._%D7%A8%D7%A9%D7%AA_%D7%A1%D7%9E%D7%A0%D7%98%D7%99%D7%AA
 https://systems-analysis.info/int/Mathematical_modeling:_Semantic_network_%E2%80%94_%D8%A7%D9%84%D9%86%D9%85%D8%B0%D8%AC%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9._%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%AF%D9%84%D8%A7%D9%84%D9%8A%D8%A9
+https://systems-analysis.info/int/Mathematical_modeling:_Semantic_network_%E2%80%94_%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C%D8%A7%D8%AA%DB%8C_%D9%85%D8%A7%DA%88%D9%84_%D8%B3%D8%A7%D8%B2%DB%8C%DB%94_%D8%B3%DB%8C%D9%85%D8%A7%D9%86%D9%B9%DA%A9_%D9%86%DB%8C%D9%B9_%D9%88%D8%B1%DA%A9
+https://systems-analysis.info/int/Mathematical_modeling:_Semantic_network_%E2%80%94_%D9%85%D8%AF%D9%84%E2%80%8C%D8%B3%D8%A7%D8%B2%DB%8C_%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C._%D8%B4%D8%A8%DA%A9%D9%87_%D9%85%D8%B9%D9%86%D8%A7%DB%8C%DB%8C
+https://systems-analysis.info/int/Mathematical_modeling:_Semantic_network_%E2%80%94_%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%AE%E0%A5%89%E0%A4%A1%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97._%E0%A4%B8%E0%A4%BF%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A4%BF%E0%A4%95_%E0%A4%A8%E0%A5%87%E0%A4%9F%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%95
+https://systems-analysis.info/int/Mathematical_modeling:_Semantic_network_%E2%80%94_%E0%A6%97%E0%A6%BE%E0%A6%A3%E0%A6%BF%E0%A6%A4%E0%A6%BF%E0%A6%95_%E0%A6%AE%E0%A6%A1%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%82._%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95_%E0%A6%A8%E0%A7%87%E0%A6%9F%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95
+https://systems-analysis.info/int/Mathematical_modeling:_Semantic_network_%E2%80%94_%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%88%E0%B8%B3%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%93%E0%B8%B4%E0%B8%95%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C._%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2
 https://systems-analysis.info/int/Mathematical_modeling:_Semantic_network_%E2%80%94_%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1._%E8%AF%AD%E4%B9%89%E7%BD%91%E7%BB%9C
 https://systems-analysis.info/int/Mathematical_modeling:_Semantic_network_%E2%80%94_%E6%95%B0%E5%AD%A6%E7%9A%84%E3%83%A2%E3%83%87%E3%83%AA%E3%83%B3%E3%82%B0%E3%80%82%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF
+https://systems-analysis.info/int/Mathematical_modeling:_Semantic_network_%E2%80%94_%EC%88%98%ED%95%99%EC%A0%81_%EB%AA%A8%EB%8D%B8%EB%A7%81._%EC%8B%9C%EB%A7%A8%ED%8B%B1_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC
 https://systems-analysis.info/int/Mathematical_modeling_%E2%80%94_%CE%9C%CE%B1%CE%B8%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AE_%CE%9C%CE%BF%CE%BD%CF%84%CE%B5%CE%BB%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7
 https://systems-analysis.info/int/Mathematical_modeling_%E2%80%94_%D7%9E%D7%95%D7%93%D7%9C%D7%99%D7%A0%D7%92_%D7%9E%D7%AA%D7%9E%D7%98%D7%99
 https://systems-analysis.info/int/Mathematical_modeling_%E2%80%94_%D8%A7%D9%84%D9%86%D9%85%D8%B0%D8%AC%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9
@@ -6080,6 +6128,7 @@ https://systems-analysis.info/int/Mathematics:_Section_catalog_%E2%80%94_%E6%95%
 https://systems-analysis.info/int/Mathematics:_Section_catalog_%E2%80%94_%E6%95%B0%E5%AD%A6_-_%E6%9D%BF%E5%9D%97%E7%9B%AE%E5%BD%95
 https://systems-analysis.info/int/Mathematik:_Abschnittskatalog
 https://systems-analysis.info/int/Mathematisch_modelleren
+https://systems-analysis.info/int/Mathematisch_modelleren:_Semantisch_netwerk
 https://systems-analysis.info/int/Mathematische_Modellierung
 https://systems-analysis.info/int/Mathematische_Modellierung:_Abschnittskatalog
 https://systems-analysis.info/int/Mathematische_Modellierung:_Semantisches_Netz
@@ -6397,6 +6446,7 @@ https://systems-analysis.info/int/Modelagem_de_Simula%C3%A7%C3%A3o
 https://systems-analysis.info/int/Modelagem_matem%C3%A1tica:_Rede_sem%C3%A2ntica
 https://systems-analysis.info/int/Modelare_(%C8%99tiin%C8%9Bific%C4%83)
 https://systems-analysis.info/int/Modelare_matematic%C4%83
+https://systems-analysis.info/int/Modelare_matematic%C4%83:_Re%C8%9Bea_semantic%C4%83
 https://systems-analysis.info/int/Modelare_prin_simulare
 https://systems-analysis.info/int/Modele_ale_cercet%C4%83rii_opera%C8%9Bionale
 https://systems-analysis.info/int/Modele_bada%C5%84_operacyjnych
@@ -6436,6 +6486,7 @@ https://systems-analysis.info/int/Modell
 https://systems-analysis.info/int/Modell_(HU)
 https://systems-analysis.info/int/Modell_(SV)
 https://systems-analysis.info/int/Modellazione_matematica
+https://systems-analysis.info/int/Modellazione_matematica:_Rete_semantica
 https://systems-analysis.info/int/Modellazione_per_simulazione
 https://systems-analysis.info/int/Modelle_des_Operations_Research
 https://systems-analysis.info/int/Modelleme_(Bilimsel)
@@ -6481,6 +6532,7 @@ https://systems-analysis.info/int/Modelos_open-weight_y_closed-weight
 https://systems-analysis.info/int/Modelov%C3%A1n%C3%AD_(v%C4%9Bdeck%C3%A9)
 https://systems-analysis.info/int/Modelowanie_(naukowe)
 https://systems-analysis.info/int/Modelowanie_matematyczne
+https://systems-analysis.info/int/Modelowanie_matematyczne:_Sie%C4%87_semantyczna
 https://systems-analysis.info/int/Modelowanie_symulacyjne
 https://systems-analysis.info/int/Modelul_matricial_de_luare_a_deciziilor
 https://systems-analysis.info/int/Modelul_sistemului
@@ -7264,6 +7316,7 @@ https://systems-analysis.info/int/Pagtatakda_ng_Layunin
 https://systems-analysis.info/int/Pagtatasa_ng_LLM
 https://systems-analysis.info/int/Pagtatasa_ng_mga_Alternatibo
 https://systems-analysis.info/int/Pamamahala
+https://systems-analysis.info/int/Pamamahala:_Semantikong_Network
 https://systems-analysis.info/int/Pamamahala_ng_Panganib
 https://systems-analysis.info/int/Pamamaraang_Delphi
 https://systems-analysis.info/int/Pamamaraang_PERT
@@ -7307,6 +7360,7 @@ https://systems-analysis.info/int/Pemikiran_Sistem
 https://systems-analysis.info/int/Pemikiran_Sistem:_Jaringan_semantik
 https://systems-analysis.info/int/Pemodelan_(Ilmiah)
 https://systems-analysis.info/int/Pemodelan_Matematis
+https://systems-analysis.info/int/Pemodelan_Matematis:_Jaringan_semantik
 https://systems-analysis.info/int/Pemodelan_Simulasi
 https://systems-analysis.info/int/Pemrograman_Bilangan_Bulat
 https://systems-analysis.info/int/Pemrograman_Dinamis
@@ -7950,6 +8004,7 @@ https://systems-analysis.info/int/Puno_ng_Desisyon
 https://systems-analysis.info/int/Qu%C3%A1_tr%C3%ACnh
 https://systems-analysis.info/int/Qu%C3%A1_tr%C3%ACnh_m%C3%B4_h%C3%ACnh_h%C3%B3a
 https://systems-analysis.info/int/Qu%E1%BA%A3n_l%C3%BD
+https://systems-analysis.info/int/Qu%E1%BA%A3n_l%C3%BD:_M%E1%BA%A1ng_ng%E1%BB%AF_ngh%C4%A9a
 https://systems-analysis.info/int/Qu%E1%BA%A3n_l%C3%BD_r%E1%BB%A7i_ro
 https://systems-analysis.info/int/Qualit%C3%A4tsmetriken_f%C3%BCr_LLMs
 https://systems-analysis.info/int/Qualit%C3%A4tsstandards
@@ -8195,6 +8250,7 @@ https://systems-analysis.info/int/Reinforcement_learning_from_human_feedback_(RL
 https://systems-analysis.info/int/Reinforcement_learning_from_human_feedback_(RLHF)_(UR)
 https://systems-analysis.info/int/Reinforcement_learning_from_human_feedback_(RLHF)_(VI)
 https://systems-analysis.info/int/Rekayasa_Sistem
+https://systems-analysis.info/int/Rekayasa_Sistem:_Jaringan_semantik
 https://systems-analysis.info/int/Rela%C3%A7%C3%A3o_sem%C3%A2ntica
 https://systems-analysis.info/int/Rela%C8%9Bie_semantic%C4%83
 https://systems-analysis.info/int/Rela%C8%9Bii_%C3%AEn_sisteme
@@ -8244,6 +8300,7 @@ https://systems-analysis.info/int/Rendszerkutat%C3%A1sok._1985-%C3%B6s_kiad%C3%A
 https://systems-analysis.info/int/Rendszerkutat%C3%A1sok._1988-as_kiad%C3%A1s
 https://systems-analysis.info/int/Rendszerle%C3%ADr%C3%B3_nyelv
 https://systems-analysis.info/int/Rendszerm%C3%A9rn%C3%B6ks%C3%A9g
+https://systems-analysis.info/int/Rendszerm%C3%A9rn%C3%B6ks%C3%A9g:_Szemantikus_h%C3%A1l%C3%B3
 https://systems-analysis.info/int/Rendszermodell
 https://systems-analysis.info/int/Rendszermodellek_formaliz%C3%A1l%C3%A1sa
 https://systems-analysis.info/int/Rendszermodellez%C3%A9si_m%C3%B3dszerek_oszt%C3%A1lyoz%C3%A1sa
@@ -8655,6 +8712,7 @@ https://systems-analysis.info/int/Sistem_Durumu
 https://systems-analysis.info/int/Sistem_Eleman%C4%B1
 https://systems-analysis.info/int/Sistem_Kavram%C4%B1
 https://systems-analysis.info/int/Sistem_M%C3%BChendisli%C4%9Fi
+https://systems-analysis.info/int/Sistem_M%C3%BChendisli%C4%9Fi:_Semantik_a%C4%9F
 https://systems-analysis.info/int/Sistem_M%C3%BChendisli%C4%9Fi_Standartlar%C4%B1
 https://systems-analysis.info/int/Sistem_Modeli
 https://systems-analysis.info/int/Sistem_Modelleme_Y%C3%B6ntemlerinin_S%C4%B1n%C4%B1fland%C4%B1rmalar%C4%B1
@@ -8883,6 +8941,7 @@ https://systems-analysis.info/int/Strukturyzacja_system%C3%B3w
 https://systems-analysis.info/int/Struttura_del_sistema
 https://systems-analysis.info/int/Strutturazione_dei_sistemi
 https://systems-analysis.info/int/Styrning
+https://systems-analysis.info/int/Styrning:_Semantiskt_n%C3%A4tverk
 https://systems-analysis.info/int/Subsistem
 https://systems-analysis.info/int/Subsistem_(RO)
 https://systems-analysis.info/int/Subsistema
@@ -8962,6 +9021,7 @@ https://systems-analysis.info/int/Syst%C3%A9mov%C3%A1_celistvost
 https://systems-analysis.info/int/Syst%C3%A9mov%C3%A1_dynamika
 https://systems-analysis.info/int/Syst%C3%A9mov%C3%A1_slo%C5%BEitost
 https://systems-analysis.info/int/Syst%C3%A9mov%C3%A9_in%C5%BEen%C3%BDrstv%C3%AD
+https://systems-analysis.info/int/Syst%C3%A9mov%C3%A9_in%C5%BEen%C3%BDrstv%C3%AD:_S%C3%A9mantick%C3%A1_s%C3%AD%C5%A5
 https://systems-analysis.info/int/Syst%C3%A9mov%C3%A9_my%C5%A1len%C3%AD
 https://systems-analysis.info/int/Syst%C3%A9mov%C3%A9_my%C5%A1len%C3%AD:_S%C3%A9mantick%C3%A1_s%C3%AD%C5%A5
 https://systems-analysis.info/int/Syst%C3%A9mov%C3%A9_v%C3%BDzkumy._Ro%C4%8Denka
@@ -9026,6 +9086,7 @@ https://systems-analysis.info/int/Systeemonderzoek._Uitgave_1983
 https://systems-analysis.info/int/Systeemonderzoek._Uitgave_1985
 https://systems-analysis.info/int/Systeemonderzoek._Uitgave_1988
 https://systems-analysis.info/int/Systeemtechniek
+https://systems-analysis.info/int/Systeemtechniek:_Semantisch_netwerk
 https://systems-analysis.info/int/Systeemtheorie
 https://systems-analysis.info/int/System
 https://systems-analysis.info/int/System-Engineering:_Abschnittskatalog
@@ -9683,9 +9744,17 @@ https://systems-analysis.info/int/Systems_engineering:_Literature_%E2%80%94_%E7%
 https://systems-analysis.info/int/Systems_engineering:_Section_catalog_%E2%80%94_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D9%86%D8%B8%D9%85._%D9%81%D9%87%D8%B1%D8%B3_%D8%A7%D9%84%D9%82%D8%B3%D9%85
 https://systems-analysis.info/int/Systems_engineering:_Section_catalog_%E2%80%94_%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%B7%A5%E5%AD%A6_-_%E9%96%A2%E9%80%A3%E3%83%9A%E3%83%BC%E3%82%B8%E4%B8%80%E8%A6%A7
 https://systems-analysis.info/int/Systems_engineering:_Section_catalog_%E2%80%94_%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E7%AB%A0%E8%8A%82%E7%9B%AE%E5%BD%95
+https://systems-analysis.info/int/Systems_engineering:_Semantic_network_%E2%80%94_%CE%9C%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%AE_%CE%A3%CF%85%CF%83%CF%84%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD._%CE%A3%CE%B7%CE%BC%CE%B1%CF%83%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CF%8C_%CE%B4%CE%AF%CE%BA%CF%84%CF%85%CE%BF
+https://systems-analysis.info/int/Systems_engineering:_Semantic_network_%E2%80%94_%D7%94%D7%A0%D7%93%D7%A1%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA._%D7%A8%D7%A9%D7%AA_%D7%A1%D7%9E%D7%A0%D7%98%D7%99%D7%AA
+https://systems-analysis.info/int/Systems_engineering:_Semantic_network_%E2%80%94_%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C_%D8%B3%DB%8C%D8%B3%D8%AA%D9%85%E2%80%8C%D9%87%D8%A7._%D8%B4%D8%A8%DA%A9%D9%87_%D9%85%D8%B9%D9%86%D8%A7%DB%8C%DB%8C
+https://systems-analysis.info/int/Systems_engineering:_Semantic_network_%E2%80%94_%D9%86%D8%B8%D8%A7%D9%85%DB%8C_%D8%A7%D9%86%D8%AC%DB%8C%D9%86%DB%8C%D8%A6%D8%B1%D9%86%DA%AF%DB%94_%D8%B3%DB%8C%D9%85%D8%A7%D9%86%D9%B9%DA%A9_%D9%86%DB%8C%D9%B9_%D9%88%D8%B1%DA%A9
 https://systems-analysis.info/int/Systems_engineering:_Semantic_network_%E2%80%94_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D9%86%D8%B8%D9%85._%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%AF%D9%84%D8%A7%D9%84%D9%8A%D8%A9
+https://systems-analysis.info/int/Systems_engineering:_Semantic_network_%E2%80%94_%E0%A4%B8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%AE_%E0%A4%87%E0%A4%82%E0%A4%9C%E0%A5%80%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%97._%E0%A4%B8%E0%A4%BF%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A4%BF%E0%A4%95_%E0%A4%A8%E0%A5%87%E0%A4%9F%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%95
+https://systems-analysis.info/int/Systems_engineering:_Semantic_network_%E2%80%94_%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%AE_%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%82._%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95_%E0%A6%A8%E0%A7%87%E0%A6%9F%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95
+https://systems-analysis.info/int/Systems_engineering:_Semantic_network_%E2%80%94_%E0%B8%A7%E0%B8%B4%E0%B8%A8%E0%B8%A7%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A._%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2
 https://systems-analysis.info/int/Systems_engineering:_Semantic_network_%E2%80%94_%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%B7%A5%E5%AD%A6%EF%BC%9A%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF
 https://systems-analysis.info/int/Systems_engineering:_Semantic_network_%E2%80%94_%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%EF%BC%9A%E8%AF%AD%E4%B9%89%E7%BD%91%E7%BB%9C
+https://systems-analysis.info/int/Systems_engineering:_Semantic_network_%E2%80%94_%EC%8B%9C%EC%8A%A4%ED%85%9C_%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81._%EC%8B%9C%EB%A7%A8%ED%8B%B1_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC
 https://systems-analysis.info/int/Systems_engineering_%E2%80%94_%CE%9C%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%AE_%CE%A3%CF%85%CF%83%CF%84%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD
 https://systems-analysis.info/int/Systems_engineering_%E2%80%94_%D7%94%D7%A0%D7%93%D7%A1%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA
 https://systems-analysis.info/int/Systems_engineering_%E2%80%94_%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C_%D8%B3%DB%8C%D8%B3%D8%AA%D9%85%E2%80%8C%D9%87%D8%A7
@@ -9759,6 +9828,7 @@ https://systems-analysis.info/int/Systemt%C3%A4nkande
 https://systems-analysis.info/int/Systemt%C3%A4nkande:_Semantiskt_n%C3%A4tverk
 https://systems-analysis.info/int/Systemt%C3%A4nkandets_utveckling
 https://systems-analysis.info/int/Systemteknik
+https://systems-analysis.info/int/Systemteknik:_Semantiskt_n%C3%A4tverk
 https://systems-analysis.info/int/Systemteori
 https://systems-analysis.info/int/Systemtheorie
 https://systems-analysis.info/int/Systemtillst%C3%A5nd
@@ -10482,6 +10552,7 @@ https://systems-analysis.info/int/X%C3%A1c_%C4%91%E1%BB%8Bnh_m%E1%BB%A5c_ti%C3%A
 https://systems-analysis.info/int/X%E1%BA%BFp_h%E1%BA%A1ng_ELO_c%C3%A1c_m%C3%B4_h%C3%ACnh
 https://systems-analysis.info/int/Y%C3%AAu_c%E1%BA%A7u
 https://systems-analysis.info/int/Y%C3%B6netim
+https://systems-analysis.info/int/Y%C3%B6netim:_Semantik_a%C4%9F
 https://systems-analysis.info/int/Y%C3%B6neylem_Ara%C5%9Ft%C4%B1rmas%C4%B1
 https://systems-analysis.info/int/Y%C3%B6neylem_Ara%C5%9Ft%C4%B1rmas%C4%B1:_Semantik_a%C4%9F
 https://systems-analysis.info/int/Y%C3%B6neylem_Ara%C5%9Ft%C4%B1rmas%C4%B1_G%C3%B6revleri
@@ -10545,6 +10616,7 @@ https://systems-analysis.info/int/Zachowanie_systemu
 https://systems-analysis.info/int/Zadania_bada%C5%84_operacyjnych
 https://systems-analysis.info/int/Zamkni%C4%99ty_system_(teoria_system%C3%B3w)
 https://systems-analysis.info/int/Zarz%C4%85dzanie
+https://systems-analysis.info/int/Zarz%C4%85dzanie:_Sie%C4%87_semantyczna
 https://systems-analysis.info/int/Zarz%C4%85dzanie_ryzykiem
 https://systems-analysis.info/int/Zelforganiserende_systemen
 https://systems-analysis.info/int/Ziel
@@ -10660,10 +10732,12 @@ https://systems-analysis.info/wikidata/Chinchilla_(language_model)
 https://systems-analysis.info/wikidata/Choice_(decision-making)
 https://systems-analysis.info/wikidata/Class
 https://systems-analysis.info/wikidata/Classical_methodologies_of_systems_analysis
+https://systems-analysis.info/wikidata/Classification
 https://systems-analysis.info/wikidata/Classification_of_system_modeling_methods
 https://systems-analysis.info/wikidata/Classification_of_systems
 https://systems-analysis.info/wikidata/Claude_(Anthropic)
 https://systems-analysis.info/wikidata/Closed_system_(systems_theory)
+https://systems-analysis.info/wikidata/Cognition
 https://systems-analysis.info/wikidata/Cognitive_bias
 https://systems-analysis.info/wikidata/Cohere_Inc.
 https://systems-analysis.info/wikidata/Collective_choice
@@ -10713,6 +10787,7 @@ https://systems-analysis.info/wikidata/Direct_Preference_Optimization_(DPO)
 https://systems-analysis.info/wikidata/Dynamic_programming
 https://systems-analysis.info/wikidata/Dynamic_properties
 https://systems-analysis.info/wikidata/ERNIE_(Baidu)
+https://systems-analysis.info/wikidata/Element
 https://systems-analysis.info/wikidata/Elo_ranking_of_language_models
 https://systems-analysis.info/wikidata/Embedding_(NLP)
 https://systems-analysis.info/wikidata/Emergence
@@ -10789,6 +10864,7 @@ https://systems-analysis.info/wikidata/Jais_(language_model)
 https://systems-analysis.info/wikidata/Jamba_(language_model)
 https://systems-analysis.info/wikidata/Judgment
 https://systems-analysis.info/wikidata/Kimi_(Moonshot_AI)
+https://systems-analysis.info/wikidata/Knowledge
 https://systems-analysis.info/wikidata/LLM-as-a-Judge
 https://systems-analysis.info/wikidata/LLM_benchmarks
 https://systems-analysis.info/wikidata/LLM_cost_optimization
@@ -10816,6 +10892,7 @@ https://systems-analysis.info/wikidata/Literature_index
 https://systems-analysis.info/wikidata/LiveBench
 https://systems-analysis.info/wikidata/LiveCodeBench
 https://systems-analysis.info/wikidata/Logical_Consequence
+https://systems-analysis.info/wikidata/Logical_division
 https://systems-analysis.info/wikidata/LongBench
 https://systems-analysis.info/wikidata/Low-Rank_Adaptation_(LoRA)
 https://systems-analysis.info/wikidata/MAI_(Microsoft)
@@ -10849,7 +10926,9 @@ https://systems-analysis.info/wikidata/Mathematics:_Section_catalog
 https://systems-analysis.info/wikidata/Maximax_criterion
 https://systems-analysis.info/wikidata/Maximin_criterion_(Wald_criterion)
 https://systems-analysis.info/wikidata/Meaning
+https://systems-analysis.info/wikidata/Measure
 https://systems-analysis.info/wikidata/MedQA
+https://systems-analysis.info/wikidata/Membership
 https://systems-analysis.info/wikidata/Meta_Prompting
 https://systems-analysis.info/wikidata/Metasystem
 https://systems-analysis.info/wikidata/Methodology_and_epistemology:_Section_catalog
@@ -10920,6 +10999,7 @@ https://systems-analysis.info/wikidata/Probability_theory
 https://systems-analysis.info/wikidata/Problem
 https://systems-analysis.info/wikidata/Problem_in_the_context_of_systems_analysis
 https://systems-analysis.info/wikidata/Process
+https://systems-analysis.info/wikidata/Process_(systems_analysis)
 https://systems-analysis.info/wikidata/Program_of_Thoughts_Prompting
 https://systems-analysis.info/wikidata/Project_management
 https://systems-analysis.info/wikidata/Project_management_standards
@@ -10970,6 +11050,7 @@ https://systems-analysis.info/wikidata/Semantics
 https://systems-analysis.info/wikidata/Sense
 https://systems-analysis.info/wikidata/Sensitivity_analysis
 https://systems-analysis.info/wikidata/Sentence
+https://systems-analysis.info/wikidata/Set
 https://systems-analysis.info/wikidata/Sign
 https://systems-analysis.info/wikidata/SimpleQA
 https://systems-analysis.info/wikidata/SimpleQA_Verified
@@ -11056,6 +11137,7 @@ https://systems-analysis.info/wikidata/The_2022_AI_Index_Report
 https://systems-analysis.info/wikidata/The_2023_AI_Index_Report
 https://systems-analysis.info/wikidata/The_2024_AI_Index_Report
 https://systems-analysis.info/wikidata/Theoretical_foundations_of_large_language_models
+https://systems-analysis.info/wikidata/Thinking
 https://systems-analysis.info/wikidata/Token_(LLM)
 https://systems-analysis.info/wikidata/Tokenization_(NLP)
 https://systems-analysis.info/wikidata/Toolformer
@@ -11068,6 +11150,7 @@ https://systems-analysis.info/wikidata/Truth
 https://systems-analysis.info/wikidata/TruthfulQA_Benchmark
 https://systems-analysis.info/wikidata/Uncertainty
 https://systems-analysis.info/wikidata/Uncertainty_in_a_system
+https://systems-analysis.info/wikidata/Understanding
 https://systems-analysis.info/wikidata/Utility_theory
 https://systems-analysis.info/wikidata/Utterance
 https://systems-analysis.info/wikidata/Validity
@@ -12057,10 +12140,12 @@ https://systems-analysis.info/md/eng/Chinchilla_(language_model).md
 https://systems-analysis.info/md/eng/Choice_(decision-making).md
 https://systems-analysis.info/md/eng/Class.md
 https://systems-analysis.info/md/eng/Classical_methodologies_of_systems_analysis.md
+https://systems-analysis.info/md/eng/Classification.md
 https://systems-analysis.info/md/eng/Classification_of_system_modeling_methods.md
 https://systems-analysis.info/md/eng/Classification_of_systems.md
 https://systems-analysis.info/md/eng/Claude_(Anthropic).md
 https://systems-analysis.info/md/eng/Closed_system_(systems_theory).md
+https://systems-analysis.info/md/eng/Cognition.md
 https://systems-analysis.info/md/eng/Cognitive_bias.md
 https://systems-analysis.info/md/eng/Cohere_Inc.md
 https://systems-analysis.info/md/eng/Collective_choice.md
@@ -12110,6 +12195,7 @@ https://systems-analysis.info/md/eng/Direct_Preference_Optimization_(DPO).md
 https://systems-analysis.info/md/eng/Dynamic_programming.md
 https://systems-analysis.info/md/eng/Dynamic_properties.md
 https://systems-analysis.info/md/eng/ERNIE_(Baidu).md
+https://systems-analysis.info/md/eng/Element.md
 https://systems-analysis.info/md/eng/Elo_ranking_of_language_models.md
 https://systems-analysis.info/md/eng/Embedding_(NLP).md
 https://systems-analysis.info/md/eng/Emergence.md
@@ -12186,6 +12272,7 @@ https://systems-analysis.info/md/eng/Jais_(language_model).md
 https://systems-analysis.info/md/eng/Jamba_(language_model).md
 https://systems-analysis.info/md/eng/Judgment.md
 https://systems-analysis.info/md/eng/Kimi_(Moonshot_AI).md
+https://systems-analysis.info/md/eng/Knowledge.md
 https://systems-analysis.info/md/eng/LLM-as-a-Judge.md
 https://systems-analysis.info/md/eng/LLM_benchmarks.md
 https://systems-analysis.info/md/eng/LLM_cost_optimization.md
@@ -12213,6 +12300,7 @@ https://systems-analysis.info/md/eng/Literature_index.md
 https://systems-analysis.info/md/eng/LiveBench.md
 https://systems-analysis.info/md/eng/LiveCodeBench.md
 https://systems-analysis.info/md/eng/Logical_Consequence.md
+https://systems-analysis.info/md/eng/Logical_division.md
 https://systems-analysis.info/md/eng/LongBench.md
 https://systems-analysis.info/md/eng/Low-Rank_Adaptation_(LoRA).md
 https://systems-analysis.info/md/eng/MAI_(Microsoft).md
@@ -12246,7 +12334,9 @@ https://systems-analysis.info/md/eng/Mathematics__Section_catalog.md
 https://systems-analysis.info/md/eng/Maximax_criterion.md
 https://systems-analysis.info/md/eng/Maximin_criterion_(Wald_criterion).md
 https://systems-analysis.info/md/eng/Meaning.md
+https://systems-analysis.info/md/eng/Measure.md
 https://systems-analysis.info/md/eng/MedQA.md
+https://systems-analysis.info/md/eng/Membership.md
 https://systems-analysis.info/md/eng/Meta_Prompting.md
 https://systems-analysis.info/md/eng/Metasystem.md
 https://systems-analysis.info/md/eng/Methodology_and_epistemology__Section_catalog.md
@@ -12367,6 +12457,7 @@ https://systems-analysis.info/md/eng/Semantics.md
 https://systems-analysis.info/md/eng/Sense.md
 https://systems-analysis.info/md/eng/Sensitivity_analysis.md
 https://systems-analysis.info/md/eng/Sentence.md
+https://systems-analysis.info/md/eng/Set.md
 https://systems-analysis.info/md/eng/Sign.md
 https://systems-analysis.info/md/eng/SimpleQA.md
 https://systems-analysis.info/md/eng/SimpleQA_Verified.md
@@ -12453,6 +12544,7 @@ https://systems-analysis.info/md/eng/The_2022_AI_Index_Report.md
 https://systems-analysis.info/md/eng/The_2023_AI_Index_Report.md
 https://systems-analysis.info/md/eng/The_2024_AI_Index_Report.md
 https://systems-analysis.info/md/eng/Theoretical_foundations_of_large_language_models.md
+https://systems-analysis.info/md/eng/Thinking.md
 https://systems-analysis.info/md/eng/Token_(LLM).md
 https://systems-analysis.info/md/eng/Tokenization_(NLP).md
 https://systems-analysis.info/md/eng/Toolformer.md
@@ -12465,6 +12557,7 @@ https://systems-analysis.info/md/eng/Truth.md
 https://systems-analysis.info/md/eng/TruthfulQA_Benchmark.md
 https://systems-analysis.info/md/eng/Uncertainty.md
 https://systems-analysis.info/md/eng/Uncertainty_in_a_system.md
+https://systems-analysis.info/md/eng/Understanding.md
 https://systems-analysis.info/md/eng/Utility_theory.md
 https://systems-analysis.info/md/eng/Utterance.md
 https://systems-analysis.info/md/eng/Validity.md
@@ -12511,6 +12604,7 @@ https://systems-analysis.info/md/int/%C4%90%E1%BB%99ng_l%E1%BB%B1c_h%E1%BB%8Dc_h
 https://systems-analysis.info/md/int/%C4%90o_l%C6%B0%E1%BB%9Dng_hi%E1%BB%87u_su%E1%BA%A5t_LLM.md
 https://systems-analysis.info/md/int/%C4%B0deal_ve_Maddi_Modeller.md
 https://systems-analysis.info/md/int/%C5%98%C3%ADzen%C3%AD.md
+https://systems-analysis.info/md/int/%C5%98%C3%ADzen%C3%AD__S%C3%A9mantick%C3%A1_s%C3%AD%C5%A5.md
 https://systems-analysis.info/md/int/%C5%98%C3%ADzen%C3%AD_rizik.md
 https://systems-analysis.info/md/int/%C5%9Acie%C5%BCka_krytyczna.md
 https://systems-analysis.info/md/int/%C5%BDivotn%C3%AD_cyklus_syst%C3%A9mu.md
@@ -12577,6 +12671,7 @@ https://systems-analysis.info/md/int/%D0%9A%D1%80%D0%B8%D1%82%D0%B8%D1%87%D0%B5%
 https://systems-analysis.info/md/int/%D0%9B%D0%B8%D0%BD%D0%B5%D0%B9%D0%BD%D0%BE_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8%D1%80%D0%B0%D0%BD%D0%B5.md
 https://systems-analysis.info/md/int/%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB.md
 https://systems-analysis.info/md/int/%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%80%D0%B0%D0%BD%D0%B5.md
+https://systems-analysis.info/md/int/%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%80%D0%B0%D0%BD%D0%B5__%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BC%D1%80%D0%B5%D0%B6%D0%B0.md
 https://systems-analysis.info/md/int/%D0%9C%D0%B0%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB_%D0%B7%D0%B0_%D0%B2%D0%B7%D0%B5%D0%BC%D0%B0%D0%BD%D0%B5_%D0%BD%D0%B0_%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F.md
 https://systems-analysis.info/md/int/%D0%9C%D0%B5%D1%82%D0%B0%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0.md
 https://systems-analysis.info/md/int/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BA%D0%B0_%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%B8%D1%8F_%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7.md
@@ -12680,6 +12775,7 @@ https://systems-analysis.info/md/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%
 https://systems-analysis.info/md/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%B8_%D0%B8%D0%B7%D1%81%D0%BB%D0%B5%D0%B4%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F._%D0%98%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_1988.md
 https://systems-analysis.info/md/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%BE%D1%81%D1%82.md
 https://systems-analysis.info/md/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%BE_%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE.md
+https://systems-analysis.info/md/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%BE_%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE__%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BC%D1%80%D0%B5%D0%B6%D0%B0.md
 https://systems-analysis.info/md/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%BE_%D0%BC%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B5.md
 https://systems-analysis.info/md/int/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D0%BE_%D0%BC%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B5__%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BC%D1%80%D0%B5%D0%B6%D0%B0.md
 https://systems-analysis.info/md/int/%D0%A1%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BD%D0%B0_%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%B8.md
@@ -12700,6 +12796,7 @@ https://systems-analysis.info/md/int/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BD
 https://systems-analysis.info/md/int/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8%D1%82%D0%B5.md
 https://systems-analysis.info/md/int/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5.md
 https://systems-analysis.info/md/int/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BD%D0%B0_%D1%80%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D0%B5%D1%82%D0%B5.md
+https://systems-analysis.info/md/int/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5__%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BC%D1%80%D0%B5%D0%B6%D0%B0.md
 https://systems-analysis.info/md/int/%D0%A3%D1%81%D1%82%D0%BE%D0%B9%D1%87%D0%B8%D0%B2%D0%BE%D1%81%D1%82_%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8%D1%82%D0%B5.md
 https://systems-analysis.info/md/int/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8_%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8.md
 https://systems-analysis.info/md/int/%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D1%8F.md
@@ -13365,6 +13462,7 @@ https://systems-analysis.info/md/int/Begreppet_system.md
 https://systems-analysis.info/md/int/Begriff.md
 https://systems-analysis.info/md/int/Begrip_van_het_systeem.md
 https://systems-analysis.info/md/int/Beheer.md
+https://systems-analysis.info/md/int/Beheer__Semantisch_netwerk.md
 https://systems-analysis.info/md/int/Belirsizlik.md
 https://systems-analysis.info/md/int/Belirsizlik_Ko%C5%9Fullar%C4%B1nda_Karar_Verme.md
 https://systems-analysis.info/md/int/Bemenetek_%C3%A9s_kimenetek_(rendszerelm%C3%A9let).md
@@ -15243,6 +15341,7 @@ https://systems-analysis.info/md/int/Gestion__R%C3%A9seau_s%C3%A9mantique.md
 https://systems-analysis.info/md/int/Gestion_de_projet.md
 https://systems-analysis.info/md/int/Gestion_des_risques.md
 https://systems-analysis.info/md/int/Gestione.md
+https://systems-analysis.info/md/int/Gestione__Rete_semantica.md
 https://systems-analysis.info/md/int/Gestione_dei_rischi.md
 https://systems-analysis.info/md/int/Gevoeligheidsanalyse.md
 https://systems-analysis.info/md/int/Gi%E1%BA%A3m_thi%E1%BB%83u_l%E1%BB%97i_trong_c%C3%A1c_m%C3%B4_h%C3%ACnh_ng%C3%B4n_ng%E1%BB%AF_l%E1%BB%9Bn.md
@@ -15781,6 +15880,7 @@ https://systems-analysis.info/md/int/Ierarhie.md
 https://systems-analysis.info/md/int/Iklog_ng_Buhay_ng_Sistema.md
 https://systems-analysis.info/md/int/Il_problema_nel_contesto_dell%27analisi_di_sistema.md
 https://systems-analysis.info/md/int/In%C5%BCynieria_systemowa.md
+https://systems-analysis.info/md/int/In%C5%BCynieria_systemowa__Sie%C4%87_semantyczna.md
 https://systems-analysis.info/md/int/In-Context_Learning_%E2%80%94_%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%85_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D9%82.md
 https://systems-analysis.info/md/int/In-Context_Learning_%E2%80%94_%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E5%AD%A6%E7%BF%92.md
 https://systems-analysis.info/md/int/In-Context_Learning_%E2%80%94_%E4%B8%8A%E4%B8%8B%E6%96%87%E5%AD%A6%E4%B9%A0.md
@@ -15825,6 +15925,7 @@ https://systems-analysis.info/md/int/Ing%C3%A9nierie_des_syst%C3%A8mes__Catalogu
 https://systems-analysis.info/md/int/Ing%C3%A9nierie_des_syst%C3%A8mes__R%C3%A9seau_s%C3%A9mantique.md
 https://systems-analysis.info/md/int/Ingangen_en_uitgangen_(systeemtheorie).md
 https://systems-analysis.info/md/int/Ingegneria_di_sistema.md
+https://systems-analysis.info/md/int/Ingegneria_di_sistema__Rete_semantica.md
 https://systems-analysis.info/md/int/Ingenier%C3%ADa_de_prompts.md
 https://systems-analysis.info/md/int/Ingenier%C3%ADa_de_prompts__Cat%C3%A1logo_de_la_secci%C3%B3n.md
 https://systems-analysis.info/md/int/Ingenier%C3%ADa_de_sistemas.md
@@ -15832,8 +15933,10 @@ https://systems-analysis.info/md/int/Ingenier%C3%ADa_de_sistemas__Cat%C3%A1logo_
 https://systems-analysis.info/md/int/Ingenier%C3%ADa_de_sistemas__Literatura.md
 https://systems-analysis.info/md/int/Ingenier%C3%ADa_de_sistemas__Red_sem%C3%A1ntica.md
 https://systems-analysis.info/md/int/Ingineria_sistemelor.md
+https://systems-analysis.info/md/int/Ingineria_sistemelor__Re%C8%9Bea_semantic%C4%83.md
 https://systems-analysis.info/md/int/Ingressi_e_uscite_(teoria_dei_sistemi).md
 https://systems-analysis.info/md/int/Inhenyeriya_ng_sistema.md
+https://systems-analysis.info/md/int/Inhenyeriya_ng_sistema__Semantikong_Network.md
 https://systems-analysis.info/md/int/Inputs_and_outputs_(systems_theory)_%E2%80%94_%CE%95%CE%AF%CF%83%CE%BF%CE%B4%CE%BF%CE%B9_%CE%BA%CE%B1%CE%B9_%CE%AD%CE%BE%CE%BF%CE%B4%CE%BF%CE%B9.md
 https://systems-analysis.info/md/int/Inputs_and_outputs_(systems_theory)_%E2%80%94_%D7%9B%D7%A0%D7%99%D7%A1%D7%95%D7%AA_%D7%95%D7%99%D7%A6%D7%99%D7%90%D7%95%D7%AA.md
 https://systems-analysis.info/md/int/Inputs_and_outputs_(systems_theory)_%E2%80%94_%D8%A7%D9%84%D9%85%D8%AF%D8%AE%D9%84%D8%A7%D8%AA_%D9%88%D8%A7%D9%84%D9%85%D8%AE%D8%B1%D8%AC%D8%A7%D8%AA.md
@@ -15873,6 +15976,7 @@ https://systems-analysis.info/md/int/Investigaci%C3%B3n_de_operaciones__Cat%C3%A
 https://systems-analysis.info/md/int/Investigaci%C3%B3n_de_operaciones__Literatura.md
 https://systems-analysis.info/md/int/Investigaci%C3%B3n_de_operaciones__Red_sem%C3%A1ntica.md
 https://systems-analysis.info/md/int/Ir%C3%A1ny%C3%ADt%C3%A1s.md
+https://systems-analysis.info/md/int/Ir%C3%A1ny%C3%ADt%C3%A1s__Szemantikus_h%C3%A1l%C3%B3.md
 https://systems-analysis.info/md/int/Istraktura_ng_Sistema.md
 https://systems-analysis.info/md/int/Itim_na_kahon.md
 https://systems-analysis.info/md/int/J%C3%A4mf%C3%B6relse_av_alternativ.md
@@ -15963,6 +16067,7 @@ https://systems-analysis.info/md/int/K%C3%A4nslighetsanalys.md
 https://systems-analysis.info/md/int/K%C3%B6vetelm%C3%A9nyek.md
 https://systems-analysis.info/md/int/K%C4%B1s%C4%B1tlamalar.md
 https://systems-analysis.info/md/int/K%E1%BB%B9_thu%E1%BA%ADt_h%E1%BB%87_th%E1%BB%91ng.md
+https://systems-analysis.info/md/int/K%E1%BB%B9_thu%E1%BA%ADt_h%E1%BB%87_th%E1%BB%91ng__M%E1%BA%A1ng_ng%E1%BB%AF_ngh%C4%A9a.md
 https://systems-analysis.info/md/int/Kalagayan_ng_Sistema.md
 https://systems-analysis.info/md/int/Kalite_Standartlar%C4%B1.md
 https://systems-analysis.info/md/int/Kansrekening.md
@@ -16554,6 +16659,7 @@ https://systems-analysis.info/md/int/M%C3%A9triques_de_qualit%C3%A9_des_LLM.md
 https://systems-analysis.info/md/int/M%C3%B4_h%C3%ACnh.md
 https://systems-analysis.info/md/int/M%C3%B4_h%C3%ACnh_h%C3%B3a_(khoa_h%E1%BB%8Dc).md
 https://systems-analysis.info/md/int/M%C3%B4_h%C3%ACnh_h%C3%B3a_to%C3%A1n_h%E1%BB%8Dc.md
+https://systems-analysis.info/md/int/M%C3%B4_h%C3%ACnh_h%C3%B3a_to%C3%A1n_h%E1%BB%8Dc__M%E1%BA%A1ng_ng%E1%BB%AF_ngh%C4%A9a.md
 https://systems-analysis.info/md/int/M%C3%B4_h%C3%ACnh_h%E1%BB%87_th%E1%BB%91ng.md
 https://systems-analysis.info/md/int/M%C3%B4_h%C3%ACnh_l%C3%BD_t%C6%B0%E1%BB%9Fng_v%C3%A0_m%C3%B4_h%C3%ACnh_v%E1%BA%ADt_ch%E1%BA%A5t.md
 https://systems-analysis.info/md/int/M%C3%B4_h%C3%ACnh_m%E1%BA%A1ng_(v%E1%BA%ADn_tr%C3%B9_h%E1%BB%8Dc).md
@@ -16757,16 +16863,26 @@ https://systems-analysis.info/md/int/Management_%E2%80%94_%EA%B4%80%EB%A6%AC.md
 https://systems-analysis.info/md/int/Management_(%E7%AE%A1%E7%90%86).md
 https://systems-analysis.info/md/int/Management_(RO).md
 https://systems-analysis.info/md/int/Management__Abschnittskatalog.md
+https://systems-analysis.info/md/int/Management__Re%C8%9Bea_semantic%C4%83.md
 https://systems-analysis.info/md/int/Management__Section_Index_%E2%80%94_%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9._%D9%81%D9%87%D8%B1%D8%B3_%D8%A7%D9%84%D9%82%D8%B3%D9%85.md
 https://systems-analysis.info/md/int/Management__Section_Index_%E2%80%94_%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88_-_%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0.md
 https://systems-analysis.info/md/int/Management__Section_Index_%E2%80%94_%E7%AE%A1%E7%90%86._%E7%AB%A0%E8%8A%82%E7%9B%AE%E5%BD%95.md
+https://systems-analysis.info/md/int/Management__Semantic_network_%E2%80%94_%CE%94%CE%B9%CE%B1%CF%87%CE%B5%CE%AF%CF%81%CE%B9%CF%83%CE%B7._%CE%A3%CE%B7%CE%BC%CE%B1%CF%83%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CF%8C_%CE%B4%CE%AF%CE%BA%CF%84%CF%85%CE%BF.md
+https://systems-analysis.info/md/int/Management__Semantic_network_%E2%80%94_%D7%A0%D7%99%D7%94%D7%95%D7%9C._%D7%A8%D7%A9%D7%AA_%D7%A1%D7%9E%D7%A0%D7%98%D7%99%D7%AA.md
 https://systems-analysis.info/md/int/Management__Semantic_network_%E2%80%94_%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9._%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%AF%D9%84%D8%A7%D9%84%D9%8A%D8%A9.md
+https://systems-analysis.info/md/int/Management__Semantic_network_%E2%80%94_%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D9%85%DB%94_%D8%B3%DB%8C%D9%85%D8%A7%D9%86%D9%B9%DA%A9_%D9%86%DB%8C%D9%B9_%D9%88%D8%B1%DA%A9.md
+https://systems-analysis.info/md/int/Management__Semantic_network_%E2%80%94_%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA._%D8%B4%D8%A8%DA%A9%D9%87_%D9%85%D8%B9%D9%86%D8%A7%DB%8C%DB%8C.md
+https://systems-analysis.info/md/int/Management__Semantic_network_%E2%80%94_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8._%E0%A4%B8%E0%A4%BF%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A4%BF%E0%A4%95_%E0%A4%A8%E0%A5%87%E0%A4%9F%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%95.md
+https://systems-analysis.info/md/int/Management__Semantic_network_%E2%80%94_%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%AA%E0%A6%A8%E0%A6%BE._%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95_%E0%A6%A8%E0%A7%87%E0%A6%9F%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95.md
+https://systems-analysis.info/md/int/Management__Semantic_network_%E2%80%94_%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3._%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2.md
 https://systems-analysis.info/md/int/Management__Semantic_network_%E2%80%94_%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E3%80%82%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF.md
 https://systems-analysis.info/md/int/Management__Semantic_network_%E2%80%94_%E7%AE%A1%E7%90%86%E3%80%82%E8%AF%AD%E4%B9%89%E7%BD%91%E7%BB%9C.md
+https://systems-analysis.info/md/int/Management__Semantic_network_%E2%80%94_%EA%B4%80%EB%A6%AC._%EC%8B%9C%EB%A7%A8%ED%8B%B1_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC.md
 https://systems-analysis.info/md/int/Management__Semantisches_Netz.md
 https://systems-analysis.info/md/int/Managementul_riscurilor.md
 https://systems-analysis.info/md/int/Manajemen.md
 https://systems-analysis.info/md/int/Manajemen_Risiko.md
+https://systems-analysis.info/md/int/Manajemen__Jaringan_semantik.md
 https://systems-analysis.info/md/int/Masalah.md
 https://systems-analysis.info/md/int/Masalah_Keputusan.md
 https://systems-analysis.info/md/int/Masalah_dalam_Konteks_Analisis_Sistem.md
@@ -16775,14 +16891,19 @@ https://systems-analysis.info/md/int/Masukan_dan_Keluaran_(Teori_Sistem).md
 https://systems-analysis.info/md/int/Matem%C3%A1tica__Cat%C3%A1logo_da_se%C3%A7%C3%A3o.md
 https://systems-analysis.info/md/int/Matem%C3%A1ticas__Cat%C3%A1logo_de_la_secci%C3%B3n.md
 https://systems-analysis.info/md/int/Matematick%C3%A9_modelov%C3%A1n%C3%AD.md
+https://systems-analysis.info/md/int/Matematick%C3%A9_modelov%C3%A1n%C3%AD__S%C3%A9mantick%C3%A1_s%C3%AD%C5%A5.md
 https://systems-analysis.info/md/int/Matematick%C3%BD_model.md
 https://systems-analysis.info/md/int/Matematikai_modell.md
 https://systems-analysis.info/md/int/Matematikai_modellez%C3%A9s.md
+https://systems-analysis.info/md/int/Matematikai_modellez%C3%A9s__Szemantikus_h%C3%A1l%C3%B3.md
 https://systems-analysis.info/md/int/Matematikong_Pagmomodelo.md
+https://systems-analysis.info/md/int/Matematikong_Pagmomodelo__Semantikong_Network.md
 https://systems-analysis.info/md/int/Matematiksel_Model.md
 https://systems-analysis.info/md/int/Matematiksel_Modelleme.md
+https://systems-analysis.info/md/int/Matematiksel_Modelleme__Semantik_a%C4%9F.md
 https://systems-analysis.info/md/int/Matematisk_modell.md
 https://systems-analysis.info/md/int/Matematisk_modellering.md
+https://systems-analysis.info/md/int/Matematisk_modellering__Semantiskt_n%C3%A4tverk.md
 https://systems-analysis.info/md/int/Math%C3%A9matiques__Catalogue_de_la_section.md
 https://systems-analysis.info/md/int/Mathematical_model_%E2%80%94_%CE%9C%CE%B1%CE%B8%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CF%8C_%CE%BC%CE%BF%CE%BD%CF%84%CE%AD%CE%BB%CE%BF.md
 https://systems-analysis.info/md/int/Mathematical_model_%E2%80%94_%D7%9E%D7%95%D7%93%D7%9C_%D7%9E%D7%AA%D7%9E%D7%98%D7%99.md
@@ -16812,14 +16933,23 @@ https://systems-analysis.info/md/int/Mathematical_modeling__Literature_%E2%80%94
 https://systems-analysis.info/md/int/Mathematical_modeling__Section_catalog_%E2%80%94_%D8%A7%D9%84%D9%86%D9%85%D8%B0%D8%AC%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9._%D9%81%D9%87%D8%B1%D8%B3_%D8%A7%D9%84%D9%82%D8%B3%D9%85.md
 https://systems-analysis.info/md/int/Mathematical_modeling__Section_catalog_%E2%80%94_%E6%95%B0%E5%AD%A6%E3%83%A2%E3%83%87%E3%83%AA%E3%83%B3%E3%82%B0_-_%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0.md
 https://systems-analysis.info/md/int/Mathematical_modeling__Section_catalog_%E2%80%94_%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1._%E7%AB%A0%E8%8A%82%E7%9B%AE%E5%BD%95.md
+https://systems-analysis.info/md/int/Mathematical_modeling__Semantic_network_%E2%80%94_%CE%9C%CE%B1%CE%B8%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AE_%CE%9C%CE%BF%CE%BD%CF%84%CE%B5%CE%BB%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7._%CE%A3%CE%B7%CE%BC%CE%B1%CF%83%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CF%8C_%CE%B4%CE%AF%CE%BA%CF%84%CF%85%CE%BF.md
+https://systems-analysis.info/md/int/Mathematical_modeling__Semantic_network_%E2%80%94_%D7%9E%D7%95%D7%93%D7%9C%D7%99%D7%A0%D7%92_%D7%9E%D7%AA%D7%9E%D7%98%D7%99._%D7%A8%D7%A9%D7%AA_%D7%A1%D7%9E%D7%A0%D7%98%D7%99%D7%AA.md
 https://systems-analysis.info/md/int/Mathematical_modeling__Semantic_network_%E2%80%94_%D8%A7%D9%84%D9%86%D9%85%D8%B0%D8%AC%D8%A9_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9._%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%AF%D9%84%D8%A7%D9%84%D9%8A%D8%A9.md
+https://systems-analysis.info/md/int/Mathematical_modeling__Semantic_network_%E2%80%94_%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C%D8%A7%D8%AA%DB%8C_%D9%85%D8%A7%DA%88%D9%84_%D8%B3%D8%A7%D8%B2%DB%8C%DB%94_%D8%B3%DB%8C%D9%85%D8%A7%D9%86%D9%B9%DA%A9_%D9%86%DB%8C%D9%B9_%D9%88%D8%B1%DA%A9.md
+https://systems-analysis.info/md/int/Mathematical_modeling__Semantic_network_%E2%80%94_%D9%85%D8%AF%D9%84%E2%80%8C%D8%B3%D8%A7%D8%B2%DB%8C_%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C._%D8%B4%D8%A8%DA%A9%D9%87_%D9%85%D8%B9%D9%86%D8%A7%DB%8C%DB%8C.md
+https://systems-analysis.info/md/int/Mathematical_modeling__Semantic_network_%E2%80%94_%E0%A4%97%E0%A4%A3%E0%A4%BF%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%AE%E0%A5%89%E0%A4%A1%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97._%E0%A4%B8%E0%A4%BF%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A4%BF%E0%A4%95_%E0%A4%A8%E0%A5%87%E0%A4%9F%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%95.md
+https://systems-analysis.info/md/int/Mathematical_modeling__Semantic_network_%E2%80%94_%E0%A6%97%E0%A6%BE%E0%A6%A3%E0%A6%BF%E0%A6%A4%E0%A6%BF%E0%A6%95_%E0%A6%AE%E0%A6%A1%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%82._%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95_%E0%A6%A8%E0%A7%87%E0%A6%9F%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95.md
+https://systems-analysis.info/md/int/Mathematical_modeling__Semantic_network_%E2%80%94_%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%88%E0%B8%B3%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B8%93%E0%B8%B4%E0%B8%95%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C._%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2.md
 https://systems-analysis.info/md/int/Mathematical_modeling__Semantic_network_%E2%80%94_%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1._%E8%AF%AD%E4%B9%89%E7%BD%91%E7%BB%9C.md
 https://systems-analysis.info/md/int/Mathematical_modeling__Semantic_network_%E2%80%94_%E6%95%B0%E5%AD%A6%E7%9A%84%E3%83%A2%E3%83%87%E3%83%AA%E3%83%B3%E3%82%B0%E3%80%82%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF.md
+https://systems-analysis.info/md/int/Mathematical_modeling__Semantic_network_%E2%80%94_%EC%88%98%ED%95%99%EC%A0%81_%EB%AA%A8%EB%8D%B8%EB%A7%81._%EC%8B%9C%EB%A7%A8%ED%8B%B1_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC.md
 https://systems-analysis.info/md/int/Mathematics__Section_catalog_%E2%80%94_%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA._%D9%81%D9%87%D8%B1%D8%B3_%D8%A7%D9%84%D9%82%D8%B3%D9%85.md
 https://systems-analysis.info/md/int/Mathematics__Section_catalog_%E2%80%94_%E6%95%B0%E5%AD%A6_-_%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E7%9B%AE%E6%AC%A1.md
 https://systems-analysis.info/md/int/Mathematics__Section_catalog_%E2%80%94_%E6%95%B0%E5%AD%A6_-_%E6%9D%BF%E5%9D%97%E7%9B%AE%E5%BD%95.md
 https://systems-analysis.info/md/int/Mathematik__Abschnittskatalog.md
 https://systems-analysis.info/md/int/Mathematisch_modelleren.md
+https://systems-analysis.info/md/int/Mathematisch_modelleren__Semantisch_netwerk.md
 https://systems-analysis.info/md/int/Mathematische_Modellierung.md
 https://systems-analysis.info/md/int/Mathematische_Modellierung__Abschnittskatalog.md
 https://systems-analysis.info/md/int/Mathematische_Modellierung__Semantisches_Netz.md
@@ -17137,6 +17267,7 @@ https://systems-analysis.info/md/int/Modelagem_de_Simula%C3%A7%C3%A3o.md
 https://systems-analysis.info/md/int/Modelagem_matem%C3%A1tica__Rede_sem%C3%A2ntica.md
 https://systems-analysis.info/md/int/Modelare_(%C8%99tiin%C8%9Bific%C4%83).md
 https://systems-analysis.info/md/int/Modelare_matematic%C4%83.md
+https://systems-analysis.info/md/int/Modelare_matematic%C4%83__Re%C8%9Bea_semantic%C4%83.md
 https://systems-analysis.info/md/int/Modelare_prin_simulare.md
 https://systems-analysis.info/md/int/Modele_ale_cercet%C4%83rii_opera%C8%9Bionale.md
 https://systems-analysis.info/md/int/Modele_bada%C5%84_operacyjnych.md
@@ -17176,6 +17307,7 @@ https://systems-analysis.info/md/int/Modell.md
 https://systems-analysis.info/md/int/Modell_(HU).md
 https://systems-analysis.info/md/int/Modell_(SV).md
 https://systems-analysis.info/md/int/Modellazione_matematica.md
+https://systems-analysis.info/md/int/Modellazione_matematica__Rete_semantica.md
 https://systems-analysis.info/md/int/Modellazione_per_simulazione.md
 https://systems-analysis.info/md/int/Modelle_des_Operations_Research.md
 https://systems-analysis.info/md/int/Modelleme_(Bilimsel).md
@@ -17221,6 +17353,7 @@ https://systems-analysis.info/md/int/Modelos_open-weight_y_closed-weight.md
 https://systems-analysis.info/md/int/Modelov%C3%A1n%C3%AD_(v%C4%9Bdeck%C3%A9).md
 https://systems-analysis.info/md/int/Modelowanie_(naukowe).md
 https://systems-analysis.info/md/int/Modelowanie_matematyczne.md
+https://systems-analysis.info/md/int/Modelowanie_matematyczne__Sie%C4%87_semantyczna.md
 https://systems-analysis.info/md/int/Modelowanie_symulacyjne.md
 https://systems-analysis.info/md/int/Modelul_matricial_de_luare_a_deciziilor.md
 https://systems-analysis.info/md/int/Modelul_sistemului.md
@@ -18004,6 +18137,7 @@ https://systems-analysis.info/md/int/Pagtatakda_ng_Layunin.md
 https://systems-analysis.info/md/int/Pagtatasa_ng_LLM.md
 https://systems-analysis.info/md/int/Pagtatasa_ng_mga_Alternatibo.md
 https://systems-analysis.info/md/int/Pamamahala.md
+https://systems-analysis.info/md/int/Pamamahala__Semantikong_Network.md
 https://systems-analysis.info/md/int/Pamamahala_ng_Panganib.md
 https://systems-analysis.info/md/int/Pamamaraang_Delphi.md
 https://systems-analysis.info/md/int/Pamamaraang_PERT.md
@@ -18047,6 +18181,7 @@ https://systems-analysis.info/md/int/Pemikiran_Sistem.md
 https://systems-analysis.info/md/int/Pemikiran_Sistem__Jaringan_semantik.md
 https://systems-analysis.info/md/int/Pemodelan_(Ilmiah).md
 https://systems-analysis.info/md/int/Pemodelan_Matematis.md
+https://systems-analysis.info/md/int/Pemodelan_Matematis__Jaringan_semantik.md
 https://systems-analysis.info/md/int/Pemodelan_Simulasi.md
 https://systems-analysis.info/md/int/Pemrograman_Bilangan_Bulat.md
 https://systems-analysis.info/md/int/Pemrograman_Dinamis.md
@@ -18690,6 +18825,7 @@ https://systems-analysis.info/md/int/Puno_ng_Desisyon.md
 https://systems-analysis.info/md/int/Qu%C3%A1_tr%C3%ACnh.md
 https://systems-analysis.info/md/int/Qu%C3%A1_tr%C3%ACnh_m%C3%B4_h%C3%ACnh_h%C3%B3a.md
 https://systems-analysis.info/md/int/Qu%E1%BA%A3n_l%C3%BD.md
+https://systems-analysis.info/md/int/Qu%E1%BA%A3n_l%C3%BD__M%E1%BA%A1ng_ng%E1%BB%AF_ngh%C4%A9a.md
 https://systems-analysis.info/md/int/Qu%E1%BA%A3n_l%C3%BD_r%E1%BB%A7i_ro.md
 https://systems-analysis.info/md/int/Qualit%C3%A4tsmetriken_f%C3%BCr_LLMs.md
 https://systems-analysis.info/md/int/Qualit%C3%A4tsstandards.md
@@ -18935,6 +19071,7 @@ https://systems-analysis.info/md/int/Reinforcement_learning_from_human_feedback_
 https://systems-analysis.info/md/int/Reinforcement_learning_from_human_feedback_(RLHF)_(UR).md
 https://systems-analysis.info/md/int/Reinforcement_learning_from_human_feedback_(RLHF)_(VI).md
 https://systems-analysis.info/md/int/Rekayasa_Sistem.md
+https://systems-analysis.info/md/int/Rekayasa_Sistem__Jaringan_semantik.md
 https://systems-analysis.info/md/int/Rela%C3%A7%C3%A3o_sem%C3%A2ntica.md
 https://systems-analysis.info/md/int/Rela%C8%9Bie_semantic%C4%83.md
 https://systems-analysis.info/md/int/Rela%C8%9Bii_%C3%AEn_sisteme.md
@@ -18984,6 +19121,7 @@ https://systems-analysis.info/md/int/Rendszerkutat%C3%A1sok._1985-%C3%B6s_kiad%C
 https://systems-analysis.info/md/int/Rendszerkutat%C3%A1sok._1988-as_kiad%C3%A1s.md
 https://systems-analysis.info/md/int/Rendszerle%C3%ADr%C3%B3_nyelv.md
 https://systems-analysis.info/md/int/Rendszerm%C3%A9rn%C3%B6ks%C3%A9g.md
+https://systems-analysis.info/md/int/Rendszerm%C3%A9rn%C3%B6ks%C3%A9g__Szemantikus_h%C3%A1l%C3%B3.md
 https://systems-analysis.info/md/int/Rendszermodell.md
 https://systems-analysis.info/md/int/Rendszermodellek_formaliz%C3%A1l%C3%A1sa.md
 https://systems-analysis.info/md/int/Rendszermodellez%C3%A9si_m%C3%B3dszerek_oszt%C3%A1lyoz%C3%A1sa.md
@@ -19393,6 +19531,7 @@ https://systems-analysis.info/md/int/Sistem_Eleman%C4%B1.md
 https://systems-analysis.info/md/int/Sistem_Kavram%C4%B1.md
 https://systems-analysis.info/md/int/Sistem_M%C3%BChendisli%C4%9Fi.md
 https://systems-analysis.info/md/int/Sistem_M%C3%BChendisli%C4%9Fi_Standartlar%C4%B1.md
+https://systems-analysis.info/md/int/Sistem_M%C3%BChendisli%C4%9Fi__Semantik_a%C4%9F.md
 https://systems-analysis.info/md/int/Sistem_Modeli.md
 https://systems-analysis.info/md/int/Sistem_Modelleme_Y%C3%B6ntemlerinin_S%C4%B1n%C4%B1fland%C4%B1rmalar%C4%B1.md
 https://systems-analysis.info/md/int/Sistem_Modellerinin_Formalizasyonu.md
@@ -19623,6 +19762,7 @@ https://systems-analysis.info/md/int/Strukturyzacja_system%C3%B3w.md
 https://systems-analysis.info/md/int/Struttura_del_sistema.md
 https://systems-analysis.info/md/int/Strutturazione_dei_sistemi.md
 https://systems-analysis.info/md/int/Styrning.md
+https://systems-analysis.info/md/int/Styrning__Semantiskt_n%C3%A4tverk.md
 https://systems-analysis.info/md/int/Subsistem.md
 https://systems-analysis.info/md/int/Subsistem_(RO).md
 https://systems-analysis.info/md/int/Subsistema.md
@@ -19702,6 +19842,7 @@ https://systems-analysis.info/md/int/Syst%C3%A9mov%C3%A1_celistvost.md
 https://systems-analysis.info/md/int/Syst%C3%A9mov%C3%A1_dynamika.md
 https://systems-analysis.info/md/int/Syst%C3%A9mov%C3%A1_slo%C5%BEitost.md
 https://systems-analysis.info/md/int/Syst%C3%A9mov%C3%A9_in%C5%BEen%C3%BDrstv%C3%AD.md
+https://systems-analysis.info/md/int/Syst%C3%A9mov%C3%A9_in%C5%BEen%C3%BDrstv%C3%AD__S%C3%A9mantick%C3%A1_s%C3%AD%C5%A5.md
 https://systems-analysis.info/md/int/Syst%C3%A9mov%C3%A9_my%C5%A1len%C3%AD.md
 https://systems-analysis.info/md/int/Syst%C3%A9mov%C3%A9_my%C5%A1len%C3%AD__S%C3%A9mantick%C3%A1_s%C3%AD%C5%A5.md
 https://systems-analysis.info/md/int/Syst%C3%A9mov%C3%A9_v%C3%BDzkumy._Ro%C4%8Denka.md
@@ -19766,6 +19907,7 @@ https://systems-analysis.info/md/int/Systeemonderzoek._Uitgave_1983.md
 https://systems-analysis.info/md/int/Systeemonderzoek._Uitgave_1985.md
 https://systems-analysis.info/md/int/Systeemonderzoek._Uitgave_1988.md
 https://systems-analysis.info/md/int/Systeemtechniek.md
+https://systems-analysis.info/md/int/Systeemtechniek__Semantisch_netwerk.md
 https://systems-analysis.info/md/int/Systeemtheorie.md
 https://systems-analysis.info/md/int/System-Engineering__Abschnittskatalog.md
 https://systems-analysis.info/md/int/System.md
@@ -20434,9 +20576,17 @@ https://systems-analysis.info/md/int/Systems_engineering__Literature_%E2%80%94_%
 https://systems-analysis.info/md/int/Systems_engineering__Section_catalog_%E2%80%94_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D9%86%D8%B8%D9%85._%D9%81%D9%87%D8%B1%D8%B3_%D8%A7%D9%84%D9%82%D8%B3%D9%85.md
 https://systems-analysis.info/md/int/Systems_engineering__Section_catalog_%E2%80%94_%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%B7%A5%E5%AD%A6_-_%E9%96%A2%E9%80%A3%E3%83%9A%E3%83%BC%E3%82%B8%E4%B8%80%E8%A6%A7.md
 https://systems-analysis.info/md/int/Systems_engineering__Section_catalog_%E2%80%94_%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E7%AB%A0%E8%8A%82%E7%9B%AE%E5%BD%95.md
+https://systems-analysis.info/md/int/Systems_engineering__Semantic_network_%E2%80%94_%CE%9C%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%AE_%CE%A3%CF%85%CF%83%CF%84%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD._%CE%A3%CE%B7%CE%BC%CE%B1%CF%83%CE%B9%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CE%BA%CF%8C_%CE%B4%CE%AF%CE%BA%CF%84%CF%85%CE%BF.md
+https://systems-analysis.info/md/int/Systems_engineering__Semantic_network_%E2%80%94_%D7%94%D7%A0%D7%93%D7%A1%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA._%D7%A8%D7%A9%D7%AA_%D7%A1%D7%9E%D7%A0%D7%98%D7%99%D7%AA.md
+https://systems-analysis.info/md/int/Systems_engineering__Semantic_network_%E2%80%94_%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C_%D8%B3%DB%8C%D8%B3%D8%AA%D9%85%E2%80%8C%D9%87%D8%A7._%D8%B4%D8%A8%DA%A9%D9%87_%D9%85%D8%B9%D9%86%D8%A7%DB%8C%DB%8C.md
+https://systems-analysis.info/md/int/Systems_engineering__Semantic_network_%E2%80%94_%D9%86%D8%B8%D8%A7%D9%85%DB%8C_%D8%A7%D9%86%D8%AC%DB%8C%D9%86%DB%8C%D8%A6%D8%B1%D9%86%DA%AF%DB%94_%D8%B3%DB%8C%D9%85%D8%A7%D9%86%D9%B9%DA%A9_%D9%86%DB%8C%D9%B9_%D9%88%D8%B1%DA%A9.md
 https://systems-analysis.info/md/int/Systems_engineering__Semantic_network_%E2%80%94_%D9%87%D9%86%D8%AF%D8%B3%D8%A9_%D8%A7%D9%84%D9%86%D8%B8%D9%85._%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%AF%D9%84%D8%A7%D9%84%D9%8A%D8%A9.md
+https://systems-analysis.info/md/int/Systems_engineering__Semantic_network_%E2%80%94_%E0%A4%B8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%AE_%E0%A4%87%E0%A4%82%E0%A4%9C%E0%A5%80%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%97._%E0%A4%B8%E0%A4%BF%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A4%BF%E0%A4%95_%E0%A4%A8%E0%A5%87%E0%A4%9F%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%95.md
+https://systems-analysis.info/md/int/Systems_engineering__Semantic_network_%E2%80%94_%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%AE_%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%82._%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95_%E0%A6%A8%E0%A7%87%E0%A6%9F%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95.md
+https://systems-analysis.info/md/int/Systems_engineering__Semantic_network_%E2%80%94_%E0%B8%A7%E0%B8%B4%E0%B8%A8%E0%B8%A7%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A._%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2.md
 https://systems-analysis.info/md/int/Systems_engineering__Semantic_network_%E2%80%94_%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%B7%A5%E5%AD%A6%EF%BC%9A%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF.md
 https://systems-analysis.info/md/int/Systems_engineering__Semantic_network_%E2%80%94_%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%EF%BC%9A%E8%AF%AD%E4%B9%89%E7%BD%91%E7%BB%9C.md
+https://systems-analysis.info/md/int/Systems_engineering__Semantic_network_%E2%80%94_%EC%8B%9C%EC%8A%A4%ED%85%9C_%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81._%EC%8B%9C%EB%A7%A8%ED%8B%B1_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC.md
 https://systems-analysis.info/md/int/Systems_engineering_standards_%E2%80%94_%CE%A0%CF%81%CF%8C%CF%84%CF%85%CF%80%CE%B1_%CE%A3%CF%85%CF%83%CF%84%CE%B7%CE%BC%CE%B9%CE%BA%CE%AE%CF%82_%CE%9C%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%AE%CF%82.md
 https://systems-analysis.info/md/int/Systems_engineering_standards_%E2%80%94_%D7%AA%D7%A7%D7%A0%D7%99_%D7%94%D7%A0%D7%93%D7%A1%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA.md
 https://systems-analysis.info/md/int/Systems_engineering_standards_%E2%80%94_%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF%D9%87%D8%A7%DB%8C_%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C_%D8%B3%DB%8C%D8%B3%D8%AA%D9%85.md
@@ -20499,6 +20649,7 @@ https://systems-analysis.info/md/int/Systemt%C3%A4nkande.md
 https://systems-analysis.info/md/int/Systemt%C3%A4nkande__Semantiskt_n%C3%A4tverk.md
 https://systems-analysis.info/md/int/Systemt%C3%A4nkandets_utveckling.md
 https://systems-analysis.info/md/int/Systemteknik.md
+https://systems-analysis.info/md/int/Systemteknik__Semantiskt_n%C3%A4tverk.md
 https://systems-analysis.info/md/int/Systemteori.md
 https://systems-analysis.info/md/int/Systemtheorie.md
 https://systems-analysis.info/md/int/Systemtillst%C3%A5nd.md
@@ -21222,6 +21373,7 @@ https://systems-analysis.info/md/int/X%C3%A1c_%C4%91%E1%BB%8Bnh_m%E1%BB%A5c_ti%C
 https://systems-analysis.info/md/int/X%E1%BA%BFp_h%E1%BA%A1ng_ELO_c%C3%A1c_m%C3%B4_h%C3%ACnh.md
 https://systems-analysis.info/md/int/Y%C3%AAu_c%E1%BA%A7u.md
 https://systems-analysis.info/md/int/Y%C3%B6netim.md
+https://systems-analysis.info/md/int/Y%C3%B6netim__Semantik_a%C4%9F.md
 https://systems-analysis.info/md/int/Y%C3%B6neylem_Ara%C5%9Ft%C4%B1rmas%C4%B1.md
 https://systems-analysis.info/md/int/Y%C3%B6neylem_Ara%C5%9Ft%C4%B1rmas%C4%B1_G%C3%B6revleri.md
 https://systems-analysis.info/md/int/Y%C3%B6neylem_Ara%C5%9Ft%C4%B1rmas%C4%B1_Metodolojisi.md
@@ -21285,6 +21437,7 @@ https://systems-analysis.info/md/int/Zachowanie_systemu.md
 https://systems-analysis.info/md/int/Zadania_bada%C5%84_operacyjnych.md
 https://systems-analysis.info/md/int/Zamkni%C4%99ty_system_(teoria_system%C3%B3w).md
 https://systems-analysis.info/md/int/Zarz%C4%85dzanie.md
+https://systems-analysis.info/md/int/Zarz%C4%85dzanie__Sie%C4%87_semantyczna.md
 https://systems-analysis.info/md/int/Zarz%C4%85dzanie_ryzykiem.md
 https://systems-analysis.info/md/int/Zelforganiserende_systemen.md
 https://systems-analysis.info/md/int/Ziel.md
@@ -21835,6 +21988,8 @@ https://systems-analysis.info/md/wiki/Gemini_4_Argon.md
 https://systems-analysis.info/md/wiki/Gemini_4_Carbon.md
 https://systems-analysis.info/md/wiki/Gemini_4_Hydrogen.md
 https://systems-analysis.info/md/wiki/Gemini_4_Neon.md
+https://systems-analysis.info/md/wiki/Gemini_Helium.md
+https://systems-analysis.info/md/wiki/Gemini_Titanium.md
 https://systems-analysis.info/md/wiki/Gemma.md
 https://systems-analysis.info/md/wiki/Gemma_1.1.md
 https://systems-analysis.info/md/wiki/Gemma_2.md
@@ -22265,10 +22420,12 @@ https://systems-analysis.info/md/wikidata/Chinchilla_(language_model).md
 https://systems-analysis.info/md/wikidata/Choice_(decision-making).md
 https://systems-analysis.info/md/wikidata/Class.md
 https://systems-analysis.info/md/wikidata/Classical_methodologies_of_systems_analysis.md
+https://systems-analysis.info/md/wikidata/Classification.md
 https://systems-analysis.info/md/wikidata/Classification_of_system_modeling_methods.md
 https://systems-analysis.info/md/wikidata/Classification_of_systems.md
 https://systems-analysis.info/md/wikidata/Claude_(Anthropic).md
 https://systems-analysis.info/md/wikidata/Closed_system_(systems_theory).md
+https://systems-analysis.info/md/wikidata/Cognition.md
 https://systems-analysis.info/md/wikidata/Cognitive_bias.md
 https://systems-analysis.info/md/wikidata/Cohere_Inc.md
 https://systems-analysis.info/md/wikidata/Collective_choice.md
@@ -22318,6 +22475,7 @@ https://systems-analysis.info/md/wikidata/Direct_Preference_Optimization_(DPO).m
 https://systems-analysis.info/md/wikidata/Dynamic_programming.md
 https://systems-analysis.info/md/wikidata/Dynamic_properties.md
 https://systems-analysis.info/md/wikidata/ERNIE_(Baidu).md
+https://systems-analysis.info/md/wikidata/Element.md
 https://systems-analysis.info/md/wikidata/Elo_ranking_of_language_models.md
 https://systems-analysis.info/md/wikidata/Embedding_(NLP).md
 https://systems-analysis.info/md/wikidata/Emergence.md
@@ -22394,6 +22552,7 @@ https://systems-analysis.info/md/wikidata/Jais_(language_model).md
 https://systems-analysis.info/md/wikidata/Jamba_(language_model).md
 https://systems-analysis.info/md/wikidata/Judgment.md
 https://systems-analysis.info/md/wikidata/Kimi_(Moonshot_AI).md
+https://systems-analysis.info/md/wikidata/Knowledge.md
 https://systems-analysis.info/md/wikidata/LLM-as-a-Judge.md
 https://systems-analysis.info/md/wikidata/LLM_benchmarks.md
 https://systems-analysis.info/md/wikidata/LLM_cost_optimization.md
@@ -22421,6 +22580,7 @@ https://systems-analysis.info/md/wikidata/Literature_index.md
 https://systems-analysis.info/md/wikidata/LiveBench.md
 https://systems-analysis.info/md/wikidata/LiveCodeBench.md
 https://systems-analysis.info/md/wikidata/Logical_Consequence.md
+https://systems-analysis.info/md/wikidata/Logical_division.md
 https://systems-analysis.info/md/wikidata/LongBench.md
 https://systems-analysis.info/md/wikidata/Low-Rank_Adaptation_(LoRA).md
 https://systems-analysis.info/md/wikidata/MAI_(Microsoft).md
@@ -22454,7 +22614,9 @@ https://systems-analysis.info/md/wikidata/Mathematics__Section_catalog.md
 https://systems-analysis.info/md/wikidata/Maximax_criterion.md
 https://systems-analysis.info/md/wikidata/Maximin_criterion_(Wald_criterion).md
 https://systems-analysis.info/md/wikidata/Meaning.md
+https://systems-analysis.info/md/wikidata/Measure.md
 https://systems-analysis.info/md/wikidata/MedQA.md
+https://systems-analysis.info/md/wikidata/Membership.md
 https://systems-analysis.info/md/wikidata/Meta_Prompting.md
 https://systems-analysis.info/md/wikidata/Metasystem.md
 https://systems-analysis.info/md/wikidata/Methodology_and_epistemology__Section_catalog.md
@@ -22525,6 +22687,7 @@ https://systems-analysis.info/md/wikidata/Probability_theory.md
 https://systems-analysis.info/md/wikidata/Problem.md
 https://systems-analysis.info/md/wikidata/Problem_in_the_context_of_systems_analysis.md
 https://systems-analysis.info/md/wikidata/Process.md
+https://systems-analysis.info/md/wikidata/Process_(systems_analysis).md
 https://systems-analysis.info/md/wikidata/Program_of_Thoughts_Prompting.md
 https://systems-analysis.info/md/wikidata/Project_management.md
 https://systems-analysis.info/md/wikidata/Project_management_standards.md
@@ -22575,6 +22738,7 @@ https://systems-analysis.info/md/wikidata/Semantics.md
 https://systems-analysis.info/md/wikidata/Sense.md
 https://systems-analysis.info/md/wikidata/Sensitivity_analysis.md
 https://systems-analysis.info/md/wikidata/Sentence.md
+https://systems-analysis.info/md/wikidata/Set.md
 https://systems-analysis.info/md/wikidata/Sign.md
 https://systems-analysis.info/md/wikidata/SimpleQA.md
 https://systems-analysis.info/md/wikidata/SimpleQA_Verified.md
@@ -22661,6 +22825,7 @@ https://systems-analysis.info/md/wikidata/The_2022_AI_Index_Report.md
 https://systems-analysis.info/md/wikidata/The_2023_AI_Index_Report.md
 https://systems-analysis.info/md/wikidata/The_2024_AI_Index_Report.md
 https://systems-analysis.info/md/wikidata/Theoretical_foundations_of_large_language_models.md
+https://systems-analysis.info/md/wikidata/Thinking.md
 https://systems-analysis.info/md/wikidata/Token_(LLM).md
 https://systems-analysis.info/md/wikidata/Tokenization_(NLP).md
 https://systems-analysis.info/md/wikidata/Toolformer.md
@@ -22673,6 +22838,7 @@ https://systems-analysis.info/md/wikidata/Truth.md
 https://systems-analysis.info/md/wikidata/TruthfulQA_Benchmark.md
 https://systems-analysis.info/md/wikidata/Uncertainty.md
 https://systems-analysis.info/md/wikidata/Uncertainty_in_a_system.md
+https://systems-analysis.info/md/wikidata/Understanding.md
 https://systems-analysis.info/md/wikidata/Utility_theory.md
 https://systems-analysis.info/md/wikidata/Utterance.md
 https://systems-analysis.info/md/wikidata/Validity.md
